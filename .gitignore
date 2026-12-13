@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+# the PageIndex comparison: its virtualenv and the PDFs build-pdfs.py renders from kb-docs
+pageindex-eval/py312/
+pageindex-eval/docs/
