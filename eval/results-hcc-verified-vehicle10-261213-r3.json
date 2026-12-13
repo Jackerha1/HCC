@@ -1,0 +1,160 @@
+{
+ "passed": 9,
+ "total": 10,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi vừa bán xe máy cho người khác. Trong bao lâu tôi phải làm thủ tục thu hồi đăng ký, biển số?",
+     "answer": "Trong thời hạn 30 ngày kể từ ngày làm giấy tờ chuyển quyền sở hữu xe, bạn phải làm thủ tục thu hồi đăng ký, biển số (điểm b khoản 5 Điều 6 Thông tư 79/2024/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Người mua xe cũ cần nộp những giấy tờ gì để đăng ký sang tên?",
+     "answer": "Để đăng ký sang tên xe cũ (xe đã đăng ký), người mua xe cần nộp bổ sung hồ sơ đăng ký xe gồm các giấy tờ sau:\n\n- Giấy khai đăng ký xe (điểm b khoản 7 Điều 33 Thông tư 79/2024/TT-BCA).\n- Giấy tờ của chủ xe theo quy định tại Điều 10 Thông tư 79/2024/TT-BCA (điểm b khoản 7 Điều 33 Thông tư 79/2024/TT-BCA).\n- Chứng từ nộp lệ phí trước bạ xe theo quy định (điểm b khoản 7 Điều 33 Thông tư 79/2024/TT-BCA).\n- Chứng nhận thu hồi chứng nhận đăng ký xe, biển số xe (điểm b khoản 7 Điều 33 Thông tư 79/2024/TT-BCA).\n\nLưu ý: Người mua xe phải thực hiện thu hồi chứng nhận đăng ký xe, biển số xe theo quy định tại Điều 16 Thông tư 79/2024/TT-BCA. Trường hợp không còn chứng nhận đăng ký xe thì phải có văn bản xác nhận của cơ quan thi hành án (điểm b khoản 7 Điều 33 Thông tư 79/2024/TT-BCA) hoặc văn bản xác nhận của tổ chức tín dụng (điểm c khoản 7 Điều 33 Thông tư 79/2024/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.1,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Chủ xe cũ làm thủ tục thu hồi khi bán xe thì phải nộp những gì?",
+     "answer": "Khi làm thủ tục thu hồi khi bán xe, chủ xe cũ phải nộp thành phần hồ sơ gồm:\n\n- Giấy khai thu hồi chứng nhận đăng ký xe, biển số xe (điểm a khoản 1 Điều 16 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA)).\n- Giấy tờ của chủ xe theo quy định tại Điều 10 Thông tư này (điểm b khoản 1 Điều 16 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA)).\n- 02 bản chà số máy, số khung của xe; trừ trường hợp thực hiện thủ tục thu hồi trên môi trường điện tử và cấp chứng nhận thu hồi điện tử thì không yêu cầu (điểm c khoản 1 Điều 16 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA)).\n- Bản sao chứng từ chuyển quyền sở hữu xe theo quy định (điểm d khoản 1 Điều 16 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA)).\n- Chứng nhận đăng ký xe, biển số xe. Trường hợp mất chứng nhận đăng ký xe hoặc mất biển số xe thì phải ghi rõ lý do trong giấy khai thu hồi chứng nhận đăng ký xe, biển số xe (điểm đ khoản 1 Điều 16 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.9,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Làm thủ tục sang tên xe thì bao lâu được cấp chứng nhận đăng ký xe mới?",
+     "answer": "Thời hạn được cấp chứng nhận đăng ký xe mới khi làm thủ tục sang tên (thay đổi chủ xe) là không quá 02 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ (điểm a khoản 1 Điều 7 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi bị mất giấy đăng ký xe máy, xin cấp lại thì mất bao lâu?",
+     "answer": "Thời hạn giải quyết cấp lại giấy đăng ký xe máy là không quá 02 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ (điểm b khoản 1 Điều 7 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 10.0,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Lệ phí cấp đổi chứng nhận đăng ký xe kèm theo biển số cho xe mô tô là bao nhiêu?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung về lệ phí cấp đổi chứng nhận đăng ký xe kèm theo biển số cho xe mô tô.\n\nNguồn: Thông tư 155/2025/TT-BTC.",
+     "ok": false,
+     "missing": [
+      [
+       "70.000"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi ở Hà Nội, đăng ký mới xe máy trị giá 30 triệu đồng thì lệ phí cấp chứng nhận đăng ký và biển số là bao nhiêu?",
+     "answer": "Lệ phí cấp chứng nhận đăng ký và biển số cho xe máy của bạn là 1.400.000 đồng.\n\nGiải thích chi tiết:\n- Bạn cư trú tại Hà Nội (Khu vực I), nên nộp lệ phí theo mức thu quy định tương ứng với khu vực đó (khoản 2 Điều 5 Thông tư 155/2025/TT-BTC).\n- Với xe có trị giá trên 15.000.000 đồng đến 40.000.000 đồng tại Khu vực I, mức thu lệ phí cấp mới chứng nhận đăng ký xe và biển số xe cơ giới là 1.400.000 đồng (Thông tư 155/2025/TT-BTC).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Khi tính lệ phí đăng ký xe thì Đà Nẵng thuộc khu vực nào?",
+     "answer": "Khi tính lệ phí đăng ký xe, Đà Nẵng thuộc Khu vực II (điểm b khoản 2 Điều 4 Thông tư 155/2025/TT-BTC).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Người dân đăng ký xe máy ở đâu? Có phải lên Công an huyện như trước không?",
+     "answer": "Người dân có thể lựa chọn đăng ký xe tại các cơ quan sau:\n\n- Phòng Cảnh sát giao thông (khoản 9 Điều 3 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi điểm b khoản 1 Điều 1 Thông tư 51/2025/TT-BCA)).\n- Công an xã, phường, đặc khu (gọi chung là Công an cấp xã) trong tỉnh, thành phố (khoản 9 Điều 3 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi điểm b khoản 1 Điều 1 Thông tư 51/2025/TT-BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bán xe rồi thì biển số định danh của tôi được giữ lại bao lâu?",
+     "answer": "Biển số định danh của bạn được giữ lại trong thời hạn 05 năm.\n\nChi tiết như sau:\n- Khi chuyển quyền sở hữu xe, biển số định danh của chủ xe được cơ quan đăng ký xe thu hồi và giữ lại trong thời hạn 05 năm để cấp lại khi chủ xe đăng ký cho xe khác thuộc quyền sở hữu của mình (điểm d khoản 3 Điều 3 Thông tư 79/2024/TT-BCA).\n- Trường hợp này không áp dụng đối với chuyển nhượng, trao đổi, tặng cho, để thừa kế xe gắn với biển số xe trúng đấu giá (điểm d khoản 3 Điều 3 Thông tư 79/2024/TT-BCA).\n- Quá thời hạn 05 năm kể từ ngày thu hồi, nếu chủ xe chưa đăng ký thì số biển số định danh đó được chuyển vào kho biển số xe để đăng ký, cấp cho tổ chức, cá nhân khác theo quy định (điểm d khoản 3 Điều 3 Thông tư 79/2024/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.8,
+     "sources": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "base": "http://localhost:8000",
+    "sessions": 1,
+    "turns_per_session": 2,
+    "turns": 2,
+    "errors": 0,
+    "wall_seconds": 6.59,
+    "limit_seconds": 3.0,
+    "first_token": {
+      "min": 1.511250750045292,
+      "p50": 1.6473399375099689,
+      "p95": 1.7834291249746457,
+      "max": 1.7834291249746457
+    },
+    "total": {
+      "p50": 3.2962546040071175,
+      "p95": 4.54658704099711,
+      "max": 4.54658704099711
+    },
+    "pass": true
+  },
+  "turns": [
+    {
+      "first_token": 1.7834291249746457,
+      "total": 4.54658704099711,
+      "answer_chars": 990,
+      "conversation_id": "a1e2c95f-1abb-4be6-b5d8-15b9031eecd9",
+      "error": null,
+      "session": 0,
+      "turn": 0,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 1.511250750045292,
+      "total": 2.0459221670171246,
+      "answer_chars": 143,
+      "conversation_id": "a1e2c95f-1abb-4be6-b5d8-15b9031eecd9",
+      "error": null,
+      "session": 0,
+      "turn": 1,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    }
+  ]
+}

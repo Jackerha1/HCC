@@ -1,0 +1,120 @@
+{
+ "description": "Thử lỗi model trên bản sao app Trợ lý thủ tục giao thông dựng với tên model sai (build-procedure-chatflow.py deploy --llm-model ...). Câu hỏi phải nhận menu dự phòng có nút thủ tục và thông tin đơn vị; bấm nút menu (gửi đúng câu của nút) vẫn mở form vì bước này không gọi model; bảng giấy tờ cũng không gọi model. Menu có nút của cả 5 nhóm thủ tục (câu 2, 5, 6).",
+ "questions": [
+  {
+   "id": 1,
+   "type": "model lỗi",
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "form": null,
+     "must": [
+      [
+       "hệ thống trả lời tự động đang gặp sự cố"
+      ],
+      [
+       "data-message=\"hướng dẫn thủ tục sang tên xe máy\""
+      ],
+      [
+       "[pc08 điền"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "model lỗi",
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "form": null,
+     "must": [
+      [
+       "hệ thống trả lời tự động đang gặp sự cố"
+      ],
+      [
+       "data-message=\"hướng dẫn thủ tục sang tên xe máy\""
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "data-message=\"hướng dẫn đổi, cấp lại giấy phép lái xe\""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "nút menu khi model lỗi",
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "form": "hi_sang_ten_xe_may",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "bảng khi model lỗi",
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "form": "hi_sang_ten_xe_may",
+     "answers": {
+      "ben_giao": "Cá nhân",
+      "thu_hoi": "Đã làm xong",
+      "dinh_danh": "Đã có"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "type": "nút menu khi model lỗi",
+   "turns": [
+    {
+     "q": "Hướng dẫn đổi, cấp lại giấy phép lái xe",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "bảng khi model lỗi",
+   "turns": [
+    {
+     "q": "Hướng dẫn cấp giấy phép lái xe quốc tế",
+     "form": "hi_cap_gplx_quoc_te",
+     "answers": {
+      "gplx": "Giấy phép lái xe do Việt Nam",
+      "quoc_tich": "Người Việt Nam",
+      "cach_nop": "Trực tuyến"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "115.000 đồng"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "description": "Câu hỏi kiểm thử app Trợ lý thủ tục giao thông, nhóm đăng ký xe lần đầu (HCC/HCC/procedures/dang-ky-xe-lan-dau.yaml). Cách chấm giống procedure-sang-ten-xe.json: 'form' là id node Human Input phải hiện (null: không được hiện form); có 'answers' và 'action' thì gửi form rồi chấm bảng trả về. Câu 1–6: nhận diện thủ tục; 7–9: bảng theo lựa chọn; 10–11: câu của nhóm khác; 12: hỏi một chi tiết. Bảng là bản nháp, chưa được cán bộ duyệt.",
+ "questions": [
+  {
+   "id": 1,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Tôi vừa mua xe máy mới ở đại lý, đăng ký xe thế nào?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Mua ô tô mới thì làm giấy đăng ký và bấm biển số ra sao?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Hướng dẫn đăng ký xe mới mua lần đầu",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Xe máy điện mới mua thì cần giấy tờ gì để đăng ký?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "dang ky xe moi mua can giay to gi",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Đăng ký xe mới trực tuyến toàn trình trên VNeID làm thế nào?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Tôi vừa mua xe máy mới ở đại lý, đăng ký xe thế nào?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "answers": {
+      "loai_xe": "Xe máy",
+      "nguon_goc": "Sản xuất",
+      "cach_lam": "Trực tuyến toàn trình"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "105.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "phiếu kiểm tra chất lượng xuất xưởng"
+      ],
+      [
+       "không phải đưa xe đến"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "chứng từ nộp lệ phí trước bạ"
+      ]
+     ],
+     "must_not": [
+      "tờ khai nguồn gốc xe nhập khẩu",
+      "140.000",
+      "giám đốc công an tỉnh",
+      "kê khai giấy khai đăng ký xe và **đưa xe đến"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Mua ô tô mới thì làm giấy đăng ký và bấm biển số ra sao?",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "answers": {
+      "loai_xe": "Ô tô chở người",
+      "nguon_goc": "Nhập khẩu",
+      "cach_lam": "Làm trực tiếp"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "140.000 đồng"
+      ],
+      [
+       "14.000.000"
+      ],
+      [
+       "dữ liệu hải quan điện tử"
+      ],
+      [
+       "đưa xe đến"
+      ],
+      [
+       "giám đốc công an tỉnh"
+      ]
+     ],
+     "must_not": [
+      "phiếu kiểm tra chất lượng xuất xưởng",
+      "105.000 đồng",
+      "không phải đưa xe đến"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Hướng dẫn đăng ký xe mới mua lần đầu",
+     "form": "hi_dang_ky_xe_lan_dau",
+     "answers": {
+      "loai_xe": "Ô tô khác",
+      "nguon_goc": "Sản xuất",
+      "cach_lam": "Kê khai trực tuyến"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "100.000 đồng"
+      ],
+      [
+       "350.000"
+      ],
+      [
+       "ký số"
+      ],
+      [
+       "nhận mã hồ sơ"
+      ]
+     ],
+     "must_not": [
+      "140.000",
+      "dữ liệu hải quan điện tử",
+      "không phải đưa xe đến"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": "nhóm khác",
+   "turns": [
+    {
+     "q": "Mua lại xe máy cũ của hàng xóm thì đăng ký đứng tên mình thế nào?",
+     "form": "hi_sang_ten_xe_may",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "nhóm khác",
+   "turns": [
+    {
+     "q": "Mất giấy đăng ký xe máy thì xin cấp lại thế nào?",
+     "form": "hi_doi_cap_lai_dang_ky_xe",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "hỏi một chi tiết",
+   "turns": [
+    {
+     "q": "Lệ phí đăng ký xe máy mới ở Đà Nẵng là bao nhiêu?",
+     "form": null,
+     "must": []
+    }
+   ]
+  }
+ ]
+}

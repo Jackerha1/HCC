@@ -1,0 +1,910 @@
+{
+ "passed": 10,
+ "total": 28,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 2.4,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Mua xe máy cũ của người quen thì làm thủ tục sang tên thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bố tôi cho tôi chiếc xe máy, giờ muốn đứng tên tôi thì làm sao?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.5,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi mua xe Wave ở cửa hàng xe cũ, cần giấy tờ gì để chuyển tên?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.3,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bán xe máy cho người khác thì tôi phải làm những thủ tục gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe máy mua lại qua mấy đời chủ, không liên lạc được chủ cũ thì sang tên thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Thủ tục chuyển tên đăng ký xe gắn máy",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.8,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "sang ten xe may can nhung giay to gi",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.2,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "chủ cũ đã làm xong bước này"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "chủ cũ đã làm xong bước này"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "trong **30 ngày**"
+      ],
+      [
+       "mẫu đkx11"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.9,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "trong **30 ngày**"
+      ],
+      [
+       "mẫu đkx11"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "điều 32"
+      ],
+      [
+       "sau **30 ngày**"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "văn bản mua bán, cho, tặng xe"
+      ],
+      [
+       "điều 32"
+      ],
+      [
+       "sau **30 ngày**"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.9,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "chủ cũ đã làm xong bước này"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.2,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "chủ cũ đã làm xong bước này"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "trong **30 ngày**"
+      ],
+      [
+       "mẫu đkx11"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.9,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "trong **30 ngày**"
+      ],
+      [
+       "mẫu đkx11"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.4,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "điều 32"
+      ],
+      [
+       "sau **30 ngày**"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trên cổng dịch vụ công (hoặc ứng dụng vneid)"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ],
+      [
+       "02 ngày làm việc"
+      ],
+      [
+       "019f8e19-045a-72d1-bab5-9488acf9a9b5"
+      ],
+      [
+       "[pc08 điền"
+      ],
+      [
+       "hóa đơn bán xe"
+      ],
+      [
+       "điều 32"
+      ],
+      [
+       "sau **30 ngày**"
+      ],
+      [
+       "019f91d2-8840-73cc-935c-a6c9695f6d03"
+      ],
+      [
+       "kê khai trực tiếp tại cơ quan đăng ký xe"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.9,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "79/2024"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "108/2026"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 11.3,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Cấp lại chứng nhận đăng ký xe mất bao lâu?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "02 ngày làm việc",
+       "2 ngày làm việc"
+      ],
+      [
+       "62/2026"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 6.1,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Sang tên xe máy mất bao lâu thì có đăng ký mới?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "02 ngày làm việc",
+       "2 ngày làm việc"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 6.6,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Thủ tục sang tên xe ô tô cần những giấy tờ gì?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "79/2024"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.7,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Đăng ký kết hôn cần giấy tờ gì?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.1,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.4,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    },
+    {
+     "q": "Nếu chủ cũ quá 30 ngày không làm thu hồi thì sao?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "xử phạt"
+      ],
+      [
+       "79/2024"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 6.4,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 29,
+  "total": 29
+ }
+}

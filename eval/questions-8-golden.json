@@ -1,0 +1,171 @@
+{
+ "description": "8 câu golden cũ (2026-11-28), cùng định dạng với questions-30.json. Câu 4 chấm theo Thông tư 108/2026/TT-BCA từ 12/12/2026 (Thông tư 12/2025/TT-BCA hết hiệu lực 01/07/2026).",
+ "questions": [
+  {
+   "id": 1,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?",
+     "expected": "",
+     "must": [
+      [
+       "125"
+      ],
+      [
+       "11 kw"
+      ],
+      [
+       "điều 57"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?",
+     "expected": "",
+     "must": [
+      [
+       "18"
+      ],
+      [
+       "điều 59"
+      ],
+      [
+       "hạng b"
+      ]
+     ],
+     "must_not": [
+      "hạng b1 ("
+     ]
+    },
+    {
+     "q": "Còn hạng C thì bao nhiêu tuổi?",
+     "expected": "",
+     "must": [
+      [
+       "21"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?",
+     "expected": "",
+     "must": [
+      [
+       "196"
+      ],
+      [
+       "17/2026"
+      ],
+      [
+       "điều 2"
+      ]
+     ],
+     "must_not": [
+      "203"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "expected": "",
+     "must": [
+      [
+       "điều 21"
+      ],
+      [
+       "108/2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?",
+     "expected": "",
+     "must": [
+      [
+       "33.000"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?",
+     "expected": "",
+     "must": [
+      [
+       "điều 10"
+      ],
+      [
+       "94/2026"
+      ]
+     ],
+     "must_not": [
+      "160/2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "doc": "",
+   "source": "",
+   "type": "",
+   "turns": [
+    {
+     "q": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?",
+     "expected": "",
+     "must": [
+      [
+       "chưa quy định"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "passed": 12,
+ "total": 12,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi vừa mua xe máy mới ở đại lý, đăng ký xe thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.4,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Mua ô tô mới thì làm giấy đăng ký và bấm biển số ra sao?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn đăng ký xe mới mua lần đầu",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.4,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe máy điện mới mua thì cần giấy tờ gì để đăng ký?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "dang ky xe moi mua can giay to gi",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Đăng ký xe mới trực tuyến toàn trình trên VNeID làm thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi vừa mua xe máy mới ở đại lý, đăng ký xe thế nào?",
+     "answer": "**Đăng ký xe lần đầu**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị đăng ký loại xe nào? **Xe máy (xe mô tô, xe gắn máy, kể cả xe máy điện)**\n- Xe sản xuất, lắp ráp trong nước hay nhập khẩu? **Sản xuất, lắp ráp trong nước**\n- Anh/chị muốn làm theo cách nào? **Trực tuyến toàn trình bằng định danh điện tử mức 2, không mang xe đến**\n\n### Nơi làm và cách làm\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Làm trực tuyến toàn trình: anh/chị dùng tài khoản định danh điện tử mức độ 2 kê khai giấy khai đăng ký xe trên Cổng Dịch vụ công hoặc ứng dụng VNeID (không cần ký), nộp hồ sơ và **không phải đưa xe đến** để kiểm tra. *(Căn cứ: khoản 3 Điều 6, khoản 2 Điều 9, khoản 1 Điều 14 Thông tư 79/2024/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đăng ký xe lần đầu gồm: *(Căn cứ: Điều 8 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe (kê khai như trên); *(Căn cứ: khoản 1 Điều 8, Điều 9 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của anh/chị: tài khoản định danh điện tử mức độ 2; *(Căn cứ: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận nguồn gốc xe: dữ liệu điện tử phiếu kiểm tra chất lượng xuất xưởng (cơ quan đăng ký xe nhận từ cổng dịch vụ công hoặc cơ quan đăng kiểm); xe chưa có dữ liệu điện tử thì mang phiếu kiểm tra chất lượng xuất xưởng bản giấy; *(Căn cứ: điểm a, điểm b khoản 2 Điều 11 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận quyền sở hữu: hóa đơn bán xe (dữ liệu hóa đơn điện tử; xe chưa có dữ liệu hóa đơn điện tử thì mang hóa đơn giấy hoặc hóa đơn chuyển đổi từ hóa đơn điện tử sang hóa đơn giấy); *(Căn cứ: khoản 1 Điều 12 Thông tư 79/2024/TT-BCA)*\n  - Chứng từ nộp lệ phí trước bạ (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy nộp tiền vào ngân sách nhà nước). Lệ phí trước bạ phải nộp xong trước khi nộp hồ sơ. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n- Khi nhận kết quả, anh/chị nộp **phiếu kiểm tra chất lượng xuất xưởng** có dán bản chà số máy, số khung của xe, đóng dấu giáp lai của cơ sở sản xuất xe (không có bản giấy thì nộp bản in từ hệ thống dữ liệu điện tử). *(Căn cứ: khoản 3 Điều 6, điểm d khoản 1 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Không nộp các giấy tờ này, hoặc bản chà số máy, số khung không đúng với thông tin đã kê khai, thì anh/chị phải mang xe đến cơ quan đăng ký xe để kiểm tra và nhận kết quả. *(Căn cứ: điểm d khoản 1 Điều 14 Thông tư 79/2024/TT-BCA)*\n\n### Các bước\n\n- Kê khai, nộp hồ sơ trực tuyến và chọn hình thức nhận kết quả; *(Căn cứ: điểm a khoản 1 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm a khoản 3 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Bấm chọn biển số trên Cổng Dịch vụ công hoặc VNeID, nhận thông báo biển số được cấp và số tiền lệ phí, rồi nộp lệ phí qua tiện ích thanh toán trên cổng hoặc VNeID; *(Căn cứ: điểm b khoản 1 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Cán bộ kiểm tra dữ liệu (không kiểm tra thực tế xe), rồi trả chứng nhận đăng ký xe, biển số qua bưu chính hoặc tại cơ quan đăng ký xe. *(Căn cứ: điểm c khoản 1 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 12 Thông tư 13/2025/TT-BCA)*\n- Biển số: chưa có biển số định danh, hoặc biển định danh đang đăng ký cho xe khác, thì được cấp biển mới; có biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó. *(Căn cứ: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**. *(Căn cứ: điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số xe mô tô: **105.000 đồng** ở khu vực II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh). Ở Hà Nội, TP Hồ Chí Minh mức thu theo trị giá xe (giá tính lệ phí trước bạ): 700.000 đồng nếu đến 15 triệu đồng, 1.400.000 đồng nếu trên 15 đến 40 triệu đồng, 2.800.000 đồng nếu trên 40 triệu đồng. *(Căn cứ: khoản 2 Điều 4, khoản 2 và khoản 4 Điều 5 và điểm 4 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n- Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ sơ. Mức thu không có trong các văn bản trợ lý đang dùng. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.4,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Mua ô tô mới thì làm giấy đăng ký và bấm biển số ra sao?",
+     "answer": "**Đăng ký xe lần đầu**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị đăng ký loại xe nào? **Ô tô chở người từ 9 chỗ trở xuống (kể cả xe bán tải pick-up)**\n- Xe sản xuất, lắp ráp trong nước hay nhập khẩu? **Nhập khẩu**\n- Anh/chị muốn làm theo cách nào? **Làm trực tiếp tại cơ quan đăng ký xe**\n\n### Nơi làm và cách làm\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Việc Công an cấp xã đăng ký ô tô do Giám đốc Công an tỉnh, thành phố quyết định theo tình hình địa phương, nên anh/chị hỏi trước nơi nhận hồ sơ ô tô gần nhất. *(Căn cứ: khoản 5 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm c khoản 2 Điều 1 Thông tư 51/2025/TT-BCA)*\n- Đến cơ quan đăng ký xe, kê khai giấy khai đăng ký xe và **đưa xe đến** để kiểm tra. *(Căn cứ: khoản 3 Điều 9 Thông tư 79/2024/TT-BCA; khoản 3 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm c khoản 3 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đăng ký xe lần đầu gồm: *(Căn cứ: Điều 8 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe (kê khai như trên); *(Căn cứ: khoản 1 Điều 8, Điều 9 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của anh/chị: căn cước hoặc thẻ căn cước công dân, hộ chiếu (khi làm trên Cổng Dịch vụ công thì dùng tài khoản định danh điện tử mức độ 2); *(Căn cứ: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận nguồn gốc xe: dữ liệu hải quan điện tử (cơ quan đăng ký xe nhận từ cổng dịch vụ công hoặc cơ quan hải quan); xe không có dữ liệu hải quan điện tử thì mang tờ khai nguồn gốc xe nhập khẩu; *(Căn cứ: điểm a, điểm b khoản 1 Điều 11 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận quyền sở hữu: hóa đơn bán xe (dữ liệu hóa đơn điện tử; xe chưa có dữ liệu hóa đơn điện tử thì mang hóa đơn giấy hoặc hóa đơn chuyển đổi từ hóa đơn điện tử sang hóa đơn giấy); *(Căn cứ: khoản 1 Điều 12 Thông tư 79/2024/TT-BCA)*\n  - Chứng từ nộp lệ phí trước bạ (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy nộp tiền vào ngân sách nhà nước). Lệ phí trước bạ phải nộp xong trước khi nộp hồ sơ. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n\n### Các bước\n\n- Nộp giấy tờ, cán bộ kiểm tra hồ sơ và xe; hồ sơ hoặc xe chưa đúng quy định thì bổ sung theo phiếu hướng dẫn; *(Căn cứ: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Nhận giấy hẹn, nộp lệ phí đăng ký xe và nhận biển số; *(Căn cứ: điểm c khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: chưa có biển số định danh, hoặc biển định danh đang đăng ký cho xe khác, thì được cấp biển mới; có biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó. *(Căn cứ: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**. *(Căn cứ: điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số ô tô chở người từ 9 chỗ trở xuống: **140.000 đồng** ở khu vực II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh); ở Hà Nội, TP Hồ Chí Minh là 14.000.000 đồng. *(Căn cứ: khoản 2 Điều 4, khoản 2 Điều 5 và điểm 2 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n- Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ sơ. Mức thu không có trong các văn bản trợ lý đang dùng. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn đăng ký xe mới mua lần đầu",
+     "answer": "**Đăng ký xe lần đầu**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị đăng ký loại xe nào? **Ô tô khác (ô tô tải, ô tô khách trên 9 chỗ...)**\n- Xe sản xuất, lắp ráp trong nước hay nhập khẩu? **Sản xuất, lắp ráp trong nước**\n- Anh/chị muốn làm theo cách nào? **Kê khai trực tuyến, rồi mang xe đến cơ quan đăng ký**\n\n### Nơi làm và cách làm\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Việc Công an cấp xã đăng ký ô tô do Giám đốc Công an tỉnh, thành phố quyết định theo tình hình địa phương, nên anh/chị hỏi trước nơi nhận hồ sơ ô tô gần nhất. *(Căn cứ: khoản 5 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm c khoản 2 Điều 1 Thông tư 51/2025/TT-BCA)*\n- Kê khai giấy khai đăng ký xe trên Cổng Dịch vụ công và ký số (không có chữ ký số thì in giấy khai từ cổng, ký và ghi rõ họ tên), nhận mã hồ sơ và lịch hẹn qua tin nhắn hoặc thư điện tử, rồi **đưa xe đến** cơ quan đăng ký xe để kiểm tra. *(Căn cứ: khoản 1 Điều 9 Thông tư 79/2024/TT-BCA; điểm a khoản 2 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm b khoản 3 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đăng ký xe lần đầu gồm: *(Căn cứ: Điều 8 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe (kê khai như trên); *(Căn cứ: khoản 1 Điều 8, Điều 9 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của anh/chị: căn cước hoặc thẻ căn cước công dân, hộ chiếu (khi làm trên Cổng Dịch vụ công thì dùng tài khoản định danh điện tử mức độ 2); *(Căn cứ: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận nguồn gốc xe: dữ liệu điện tử phiếu kiểm tra chất lượng xuất xưởng (cơ quan đăng ký xe nhận từ cổng dịch vụ công hoặc cơ quan đăng kiểm); xe chưa có dữ liệu điện tử thì mang phiếu kiểm tra chất lượng xuất xưởng bản giấy; *(Căn cứ: điểm a, điểm b khoản 2 Điều 11 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận quyền sở hữu: hóa đơn bán xe (dữ liệu hóa đơn điện tử; xe chưa có dữ liệu hóa đơn điện tử thì mang hóa đơn giấy hoặc hóa đơn chuyển đổi từ hóa đơn điện tử sang hóa đơn giấy); *(Căn cứ: khoản 1 Điều 12 Thông tư 79/2024/TT-BCA)*\n  - Chứng từ nộp lệ phí trước bạ (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy nộp tiền vào ngân sách nhà nước). Lệ phí trước bạ phải nộp xong trước khi nộp hồ sơ. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n\n### Các bước\n\n- Nộp giấy tờ, cán bộ kiểm tra hồ sơ và xe; hồ sơ hoặc xe chưa đúng quy định thì bổ sung theo phiếu hướng dẫn; *(Căn cứ: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Nhận giấy hẹn, nộp lệ phí đăng ký xe và nhận biển số; *(Căn cứ: điểm c khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: chưa có biển số định danh, hoặc biển định danh đang đăng ký cho xe khác, thì được cấp biển mới; có biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó. *(Căn cứ: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**. *(Căn cứ: điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số ô tô (trừ ô tô chở người từ 9 chỗ trở xuống): **100.000 đồng** ở khu vực II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh); ở Hà Nội, TP Hồ Chí Minh là 350.000 đồng. *(Căn cứ: khoản 2 Điều 4, khoản 2 Điều 5 và điểm 1 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n- Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ sơ. Mức thu không có trong các văn bản trợ lý đang dùng. *(Căn cứ: Điều 13 Thông tư 79/2024/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.5,
+     "sources": [],
+     "form_expected": "hi_dang_ky_xe_lan_dau",
+     "form_shown": "hi_dang_ky_xe_lan_dau",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Mua lại xe máy cũ của hàng xóm thì đăng ký đứng tên mình thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Mất giấy đăng ký xe máy thì xin cấp lại thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Lệ phí đăng ký xe máy mới ở Đà Nẵng là bao nhiêu?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này vì các trích dẫn cung cấp không nêu rõ Đà Nẵng thuộc khu vực nào và không cung cấp đầy đủ bảng giá lệ phí cho xe mô tô (xe máy) mà chỉ hiển thị các mức phí cho xe ô tô (Thông tư 155/2025/TT-BTC).\n\nNguồn: Thông tư 155/2025/TT-BTC.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.3,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 12,
+  "total": 12
+ }
+}

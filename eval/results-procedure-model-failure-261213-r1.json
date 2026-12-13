@@ -1,0 +1,90 @@
+{
+ "passed": 3,
+ "total": 4,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "Xin lỗi, hệ thống trả lời tự động đang gặp sự cố nên tôi chưa trả lời được câu hỏi này. Anh/chị chọn một thủ tục dưới đây để xem hướng dẫn:\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn thủ tục sang tên xe máy\">Sang tên xe máy</button>\n\nHoặc liên hệ trực tiếp:\n\n- Đơn vị: [PC08 điền: tên đơn vị]\n- Địa chỉ: [PC08 điền]\n- Điện thoại: [PC08 điền]\n- Giờ làm việc: [PC08 điền]",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "answer": "Xin lỗi, hệ thống trả lời tự động đang gặp sự cố nên tôi chưa trả lời được câu hỏi này. Anh/chị chọn một thủ tục dưới đây để xem hướng dẫn:\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn thủ tục sang tên xe máy\">Sang tên xe máy</button>\n\nHoặc liên hệ trực tiếp:\n\n- Đơn vị: [PC08 điền: tên đơn vị]\n- Địa chỉ: [PC08 điền]\n- Điện thoại: [PC08 điền]\n- Giờ làm việc: [PC08 điền]",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.6,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.3,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "",
+     "ok": false,
+     "missing": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "70.000 đồng"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 0.4,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true,
+     "error": "form submit or resume failed: HTTP Error 400: Bad Request {\"code\": \"not_workflow_app\", \"message\": \"Please check if your app mode matches the right API route.\", \"status\": 400}"
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 4,
+  "total": 4
+ }
+}

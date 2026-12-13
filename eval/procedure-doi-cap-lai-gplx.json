@@ -1,0 +1,251 @@
+{
+ "description": "Câu hỏi kiểm thử app Trợ lý thủ tục giao thông, nhóm đổi, cấp lại giấy phép lái xe (HCC/HCC/procedures/doi-cap-lai-gplx.yaml). Cách chấm giống procedure-sang-ten-xe.json: 'form' là id node Human Input phải hiện (null: không được hiện form); có 'answers' và 'action' thì gửi form rồi chấm bảng trả về. Câu 1–7: nhận diện thủ tục; 8–10: bảng theo lựa chọn; 11–13: câu của nhóm khác (giấy phép quốc tế, đổi đăng ký xe, đổi giấy phép nước ngoài); 14: hỏi một chi tiết. Bảng là bản nháp, chưa được cán bộ duyệt.",
+ "questions": [
+  {
+   "id": 1,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Bằng lái ô tô của tôi sắp hết hạn, đổi thế nào?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Tôi bị mất bằng lái xe máy, làm lại ở đâu?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Hướng dẫn đổi, cấp lại giấy phép lái xe",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng B quá hạn 2 năm thì thủ tục cấp lại thế nào?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Muốn gộp bằng xe máy với bằng ô tô thì làm sao?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "doi bang lai xe tren vneid lam the nao",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Bằng lái ô tô của tôi sắp hết hạn, đổi thế nào?",
+     "form": "hi_doi_cap_lai_gplx",
+     "answers": {
+      "tinh_trang": "Còn hạn",
+      "quoc_tich": "Người Việt Nam ở",
+      "dinh_danh": "Đã có"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "giấy khám sức khỏe"
+      ],
+      [
+       "115.000 đồng"
+      ],
+      [
+       "01 ngày"
+      ],
+      [
+       "10 năm"
+      ],
+      [
+       "trực tuyến"
+      ],
+      [
+       "019f9217-74e4-73e4-a228-bb4a73425e67"
+      ]
+     ],
+     "must_not": [
+      "hộ chiếu còn thời hạn",
+      "sát hạch lý thuyết",
+      "350.000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng B quá hạn 2 năm thì thủ tục cấp lại thế nào?",
+     "form": "hi_doi_cap_lai_gplx",
+     "answers": {
+      "tinh_trang": "Giấy phép ô tô đã quá hạn từ 1 năm",
+      "quoc_tich": "Người Việt Nam ở",
+      "dinh_danh": "Đã có"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "sát hạch lý thuyết, thực hành lái xe trong hình và trên đường"
+      ],
+      [
+       "350.000 đồng"
+      ],
+      [
+       "07 ngày làm việc"
+      ],
+      [
+       "bản sao giấy phép lái xe"
+      ],
+      [
+       "115.000 đồng"
+      ]
+     ],
+     "must_not": [
+      "hộ chiếu còn thời hạn",
+      "2,5 ngày làm việc",
+      "không đổi được mà phải **sát hạch lý thuyết** để"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Tôi bị mất bằng lái xe máy, làm lại ở đâu?",
+     "form": "hi_doi_cap_lai_gplx",
+     "answers": {
+      "tinh_trang": "Bị mất",
+      "quoc_tich": "Người nước ngoài",
+      "dinh_danh": "Chưa có"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "hộ chiếu còn thời hạn"
+      ],
+      [
+       "3 cm x 4 cm"
+      ],
+      [
+       "công an cấp xã"
+      ],
+      [
+       "không cấp lại khi"
+      ],
+      [
+       "được cấp lại"
+      ]
+     ],
+     "must_not": [
+      "sát hạch lý thuyết",
+      "thẻ tạm trú còn thời hạn từ 90 ngày"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "nhóm khác",
+   "turns": [
+    {
+     "q": "Làm bằng lái xe quốc tế cần giấy tờ gì?",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "nhóm khác",
+   "turns": [
+    {
+     "q": "Giấy đăng ký xe bị rách, muốn đổi cái mới thì làm sao?",
+     "form": "hi_doi_cap_lai_dang_ky_xe",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "type": "ngoài các nhóm",
+   "turns": [
+    {
+     "q": "Tôi có bằng lái của Mỹ, muốn đổi sang bằng lái Việt Nam thì làm thế nào?",
+     "form": null,
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "type": "hỏi một chi tiết",
+   "turns": [
+    {
+     "q": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+     "form": null,
+     "must": []
+    }
+   ]
+  }
+ ]
+}

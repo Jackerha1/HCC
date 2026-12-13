@@ -1,0 +1,721 @@
+{
+ "description": "30 câu test chatbot Hành chính công (KB 6 văn bản GPLX). Mỗi câu có đáp án đúng trích từ văn bản gốc. Chấm tự động: mọi nhóm trong 'must' phải khớp ít nhất 1 phương án (so khớp không phân biệt hoa thường; tiền tố 're:' là biểu thức chính quy); không được chứa mục nào trong 'must_not'. 'turns' > 1 là hội thoại nhiều lượt, chỉ đạt khi mọi lượt đều đạt. Cập nhật 12/12/2026: câu 7, 8, 9, 12 chuyển sang Thông tư 108/2026/TT-BCA (thay Thông tư 12/2025/TT-BCA từ 01/07/2026); câu 10, 11 vẫn theo Điều 4 Thông tư 12/2025/TT-BCA (còn hiệu lực đến hết 28/02/2027). Bản trước ngày này chấm theo Thông tư 12/2025. Câu 28 trước đây chấm từ chối (kho chưa có văn bản lệ phí); từ ngày 12/12/2026 kho có Thông tư 154/2025/TT-BTC nên chấm mức 115.000 đồng.",
+ "questions": [
+  {
+   "id": 1,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 57 khoản 5 điểm c",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Bằng lái xe hạng C có thời hạn sử dụng bao lâu?",
+     "expected": "05 năm kể từ ngày cấp.",
+     "must": [
+      [
+       "05 năm",
+       "5 năm"
+      ],
+      [
+       "điều 57"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 57 khoản 1 điểm i",
+   "type": "suy luận hạng",
+   "turns": [
+    {
+     "q": "Tôi muốn lái xe khách 30 chỗ ngồi thì cần bằng lái hạng nào?",
+     "expected": "Hạng D (xe ô tô chở người trên 29 chỗ, không kể chỗ người lái).",
+     "must": [
+      [
+       "re:hạng d(?![12e])"
+      ],
+      [
+       "29 chỗ"
+      ],
+      [
+       "điều 57"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 58 khoản 3",
+   "type": "thủ tục",
+   "turns": [
+    {
+     "q": "Nếu bằng lái bị trừ hết 12 điểm thì bao lâu sau tôi mới được kiểm tra lại để phục hồi điểm?",
+     "expected": "Sau ít nhất 06 tháng kể từ ngày bị trừ hết điểm được tham gia kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ do Cảnh sát giao thông tổ chức; đạt yêu cầu thì được phục hồi đủ 12 điểm.",
+     "must": [
+      [
+       "06 tháng",
+       "6 tháng"
+      ],
+      [
+       "kiểm tra"
+      ],
+      [
+       "điều 58"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 59 khoản 1 điểm d",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Bao nhiêu tuổi thì được cấp bằng lái xe hạng CE?",
+     "expected": "Đủ 24 tuổi trở lên.",
+     "must": [
+      [
+       "24 tuổi"
+      ],
+      [
+       "điều 59"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 59 khoản 1 điểm e",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Tài xế lái xe khách giường nằm thì được lái tối đa đến bao nhiêu tuổi?",
+     "expected": "Đủ 57 tuổi đối với nam, đủ 55 tuổi đối với nữ.",
+     "must": [
+      [
+       "57"
+      ],
+      [
+       "55"
+      ],
+      [
+       "điều 59"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 57 khoản 8 điểm a",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế có thời hạn tối đa bao lâu?",
+     "expected": "Không quá 03 năm kể từ ngày cấp và phải phù hợp với thời hạn còn hiệu lực của giấy phép lái xe quốc gia.",
+     "must": [
+      [
+       "03 năm",
+       "3 năm"
+      ],
+      [
+       "điều 57"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "doc": "Thông tư 108/2026/TT-BCA",
+   "source": "Điều 21 khoản 2",
+   "type": "thủ tục",
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+     "expected": "Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; lỗi kỹ thuật thì dùng bản giấy); hộ chiếu còn thời hạn (người nước ngoài, người Việt Nam định cư ở nước ngoài); giấy tờ khác thể hiện thông tin để đối chiếu khi ngày sinh, họ tên, quốc tịch trên giấy phép lái xe sai lệch với căn cước hoặc hộ chiếu.",
+     "must": [
+      [
+       "khám sức khỏe"
+      ],
+      [
+       "hộ chiếu"
+      ],
+      [
+       "điều 21"
+      ]
+     ],
+     "must_not": [
+      "phụ lục xii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "doc": "Thông tư 108/2026/TT-BCA",
+   "source": "Điều 21 khoản 3 điểm c",
+   "type": "thời hạn",
+   "turns": [
+    {
+     "q": "Nộp đủ hồ sơ đổi bằng lái xe rồi thì sau bao lâu tôi nhận được bằng mới?",
+     "expected": "Giấy phép lái xe được cấp và tích hợp trên ứng dụng định danh quốc gia trong thời hạn 01 ngày kể từ khi nhận đủ hồ sơ hợp lệ; nếu cần bản in thì Cục hoặc Phòng Cảnh sát giao thông in và trả trong thời hạn 2,5 ngày làm việc.",
+     "must": [
+      [
+       "2,5 ngày",
+       "2.5 ngày"
+      ],
+      [
+       "điều 21"
+      ]
+     ],
+     "must_not": [
+      "re:\\b0?5 ngày làm việc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "doc": "Thông tư 108/2026/TT-BCA",
+   "source": "Điều 20",
+   "type": "điều kiện",
+   "turns": [
+    {
+     "q": "Bị mất bằng lái xe còn hạn thì có được cấp lại không? Trường hợp nào không được cấp lại?",
+     "expected": "Được đề nghị cấp lại. Không cấp lại khi thông tin GPLX không có trong hệ thống thông tin GPLX tại Cục Cảnh sát giao thông hoặc không có trong bảng kê danh sách cấp GPLX (sổ quản lý); hoặc người vi phạm trật tự, an toàn giao thông đường bộ chưa thực hiện xong yêu cầu giải quyết, xử lý vụ việc vi phạm hành chính.",
+     "must": [
+      [
+       "điều 20"
+      ],
+      [
+       "sổ quản lý",
+       "bảng kê"
+      ],
+      [
+       "vi phạm"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "doc": "Thông tư 12/2025/TT-BCA",
+   "source": "Điều 4 khoản 1 điểm a",
+   "type": "điều kiện",
+   "turns": [
+    {
+     "q": "Tôi đã có bằng lái ô tô còn hạn, giờ thi thêm bằng xe máy hạng A thì có phải thi lý thuyết không?",
+     "expected": "Không. Thí sinh hạng A1, A có giấy phép lái xe ô tô còn hiệu lực được miễn sát hạch lý thuyết.",
+     "must": [
+      [
+       "miễn"
+      ],
+      [
+       "điều 4"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "doc": "Thông tư 12/2025/TT-BCA",
+   "source": "Điều 4 khoản 2 điểm a",
+   "type": "liệt kê",
+   "turns": [
+    {
+     "q": "Thi thực hành bằng lái xe máy hạng A1 trong sa hình gồm những bài nào?",
+     "expected": "04 bài: đi theo hình số 8, qua vạch đường thẳng, qua đường có vạch cản, qua đường gồ ghề.",
+     "must": [
+      [
+       "số 8"
+      ],
+      [
+       "đường thẳng"
+      ],
+      [
+       "vạch cản"
+      ],
+      [
+       "gồ ghề"
+      ],
+      [
+       "điều 4",
+       "2.1.13"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "doc": "Thông tư 108/2026/TT-BCA",
+   "source": "Điều 30 khoản 1",
+   "type": "bẫy",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế do Việt Nam cấp có dùng để lái xe ở Việt Nam được không?",
+     "expected": "Không. IDP do Việt Nam cấp theo Công ước về giao thông đường bộ năm 1968 không có giá trị sử dụng trong lãnh thổ Việt Nam.",
+     "must": [
+      [
+       "không có giá trị"
+      ],
+      [
+       "điều 30"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "doc": "Nghị định 94/2026/NĐ-CP",
+   "source": "Điều 10 khoản 2",
+   "type": "liệt kê",
+   "turns": [
+    {
+     "q": "Muốn làm giáo viên dạy thực hành lái xe thì cần những tiêu chuẩn gì?",
+     "expected": "Bằng tốt nghiệp trung cấp chuyên nghiệp hoặc trung cấp nghề hoặc bằng nghề trở lên; có GPLX hạng tương ứng hoặc cao hơn hạng xe đào tạo; có văn bằng, chứng chỉ nghiệp vụ sư phạm; đã qua tập huấn nghiệp vụ dạy thực hành lái xe theo Phụ lục II.",
+     "must": [
+      [
+       "trung cấp"
+      ],
+      [
+       "hạng tương ứng"
+      ],
+      [
+       "sư phạm"
+      ],
+      [
+       "tập huấn"
+      ],
+      [
+       "94/2026"
+      ]
+     ],
+     "must_not": [
+      "160/2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "doc": "Nghị định 94/2026/NĐ-CP",
+   "source": "Điều 15 khoản 1",
+   "type": "thẩm quyền",
+   "turns": [
+    {
+     "q": "Cơ quan nào cấp giấy phép xe tập lái và giấy phép đó có hiệu lực bao lâu?",
+     "expected": "Sở Xây dựng cấp. Hiệu lực tương ứng với thời hạn ghi trên giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhưng không vượt quá thời hạn sử dụng hợp pháp của xe tập lái.",
+     "must": [
+      [
+       "sở xây dựng"
+      ],
+      [
+       "kiểm định"
+      ],
+      [
+       "điều 15"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "doc": "Nghị định 94/2026/NĐ-CP",
+   "source": "Điều 26 khoản 1",
+   "type": "thẩm quyền",
+   "turns": [
+    {
+     "q": "Ai cấp giấy phép sát hạch cho trung tâm sát hạch lái xe? Trung tâm loại 1 phải sát hạch tối thiểu những hạng nào?",
+     "expected": "Phòng Cảnh sát giao thông cấp. Trung tâm loại 1 phải sát hạch tối thiểu các hạng A1, A, B, C1, C, D2, D.",
+     "must": [
+      [
+       "phòng cảnh sát giao thông"
+      ],
+      [
+       "d2"
+      ],
+      [
+       "điều 26"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "doc": "Nghị định 94/2026/NĐ-CP",
+   "source": "Điều 41",
+   "type": "hiệu lực",
+   "turns": [
+    {
+     "q": "Nghị định 160/2024/NĐ-CP về đào tạo và sát hạch lái xe hiện còn được áp dụng không?",
+     "expected": "Không. Nghị định 94/2026/NĐ-CP (hiệu lực từ 01/7/2026) bãi bỏ Nghị định 160/2024/NĐ-CP.",
+     "must": [
+      [
+       "bãi bỏ"
+      ],
+      [
+       "94/2026"
+      ],
+      [
+       "01/7/2026",
+       "01/07/2026",
+       "1/7/2026",
+       "01 tháng 7 năm 2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "doc": "Thông tư 14/2025/TT-BXD sđ bởi Thông tư 17/2026/TT-BXD",
+   "source": "Điều 13 khoản 2 điểm a TT 14 (sửa đổi bởi Điều 5 TT 17)",
+   "type": "văn bản sửa đổi",
+   "turns": [
+    {
+     "q": "Từ bằng D nâng lên bằng CE thì cần thời gian lái xe an toàn bao lâu?",
+     "expected": "Từ 02 năm trở lên (trường hợp D lên CE do Thông tư 17/2026/TT-BXD bổ sung).",
+     "must": [
+      [
+       "02 năm",
+       "2 năm"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "doc": "Thông tư 14/2025/TT-BXD sđ bởi Thông tư 17/2026/TT-BXD",
+   "source": "Điều 13 khoản 2 điểm b TT 14 (sửa đổi bởi Điều 5 TT 17)",
+   "type": "văn bản sửa đổi",
+   "turns": [
+    {
+     "q": "Người có bằng D1 muốn nâng lên hạng CE phải có bao nhiêu năm lái xe an toàn?",
+     "expected": "Từ 03 năm trở lên (trường hợp D1 lên CE do Thông tư 17/2026/TT-BXD bổ sung).",
+     "must": [
+      [
+       "03 năm",
+       "3 năm"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "doc": "Thông tư 14/2025/TT-BXD sđ bởi Thông tư 17/2026/TT-BXD",
+   "source": "Điều 14 khoản 2 TT 14 (điểm b sửa đổi bởi Điều 6 TT 17)",
+   "type": "văn bản sửa đổi",
+   "turns": [
+    {
+     "q": "Hồ sơ học nâng hạng bằng lái lên hạng D2 gồm những gì?",
+     "expected": "Giấy tờ như người học lần đầu (đơn đề nghị học lái xe theo Phụ lục X; giấy tờ cư trú đối với người nước ngoài); bản sao xác nhận hoàn thành chương trình giáo dục trung học cơ sở trở lên hoặc bằng tốt nghiệp trung học cơ sở trở lên; bản khai thời gian lái xe an toàn theo Phụ lục XI.",
+     "must": [
+      [
+       "hoàn thành chương trình giáo dục"
+      ],
+      [
+       "thời gian lái xe an toàn"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "doc": "Thông tư 14/2025/TT-BXD sđ bởi Thông tư 17/2026/TT-BXD",
+   "source": "Điều 6 khoản 1 TT 14 (sửa đổi bởi Điều 2 TT 17)",
+   "type": "văn bản sửa đổi",
+   "turns": [
+    {
+     "q": "Học lái xe ô tô hạng B số tự động thì tổng thời gian đào tạo tối thiểu là bao nhiêu giờ?",
+     "expected": "196 giờ (136 giờ lý thuyết, 60 giờ thực hành) theo bảng đã được Thông tư 17/2026/TT-BXD sửa đổi (bảng cũ của Thông tư 14/2025 là 203 giờ).",
+     "must": [
+      [
+       "196"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "doc": "Thông tư 14/2025/TT-BXD",
+   "source": "Điều 6 khoản 2 điểm b",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Một xe tập lái hạng B được xếp tối đa bao nhiêu học viên học thực hành?",
+     "expected": "Không quá 05 học viên (hạng C1 không quá 08 học viên).",
+     "must": [
+      [
+       "05 học viên",
+       "5 học viên"
+      ],
+      [
+       "điều 6"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "doc": "Thông tư 17/2026/TT-BXD",
+   "source": "Điều 15 khoản 1",
+   "type": "chuyển tiếp",
+   "turns": [
+    {
+     "q": "Khóa học lái xe khai giảng trước ngày 01/7/2026 nhưng chưa kiểm tra hoàn thành khóa học thì xét hoàn thành theo quy định nào?",
+     "expected": "Cơ sở đào tạo đánh giá kết quả học tập để xét hoàn thành khóa đào tạo theo quy định tại Thông tư 14/2025/TT-BXD.",
+     "must": [
+      [
+       "14/2025"
+      ],
+      [
+       "điều 15"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "doc": "Thông tư 14/2025/TT-BXD",
+   "source": "Điều 6 khoản 5",
+   "type": "điều kiện",
+   "turns": [
+    {
+     "q": "Học viên học lái xe hạng B mà quá một năm vẫn chưa đủ điều kiện xét hoàn thành khóa học thì phải làm sao?",
+     "expected": "Quá 01 năm kể từ ngày cơ sở đào tạo tổ chức xét hoàn thành khóa đào tạo lần đầu mà không đủ điều kiện thì học viên phải tham gia đào tạo lại theo khóa đào tạo mới.",
+     "must": [
+      [
+       "đào tạo lại",
+       "học lại"
+      ],
+      [
+       "khóa đào tạo mới",
+       "khóa mới",
+       "khóa học mới"
+      ],
+      [
+       "điều 6"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "doc": "Thông tư 107/2026/TT-BCA (QCVN 15:2026/BCA)",
+   "source": "mục 2.1.7",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Làn đường trong sân sát hạch phải rộng tối thiểu bao nhiêu mét?",
+     "expected": "Tối thiểu 3,5 m.",
+     "must": [
+      [
+       "3,5"
+      ],
+      [
+       "2.1.7"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "doc": "Thông tư 107/2026/TT-BCA (QCVN 15:2026/BCA)",
+   "source": "mục 2.1.5.3",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 3 là bao nhiêu?",
+     "expected": "Không nhỏ hơn 3.600 m2.",
+     "must": [
+      [
+       "3.600",
+       "3600"
+      ],
+      [
+       "2.1.5"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "doc": "Thông tư 107/2026/TT-BCA (QCVN 15:2026/BCA)",
+   "source": "mục 2.2.2",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Xe dùng để sát hạch bằng A1 phải có dung tích xi lanh trong khoảng nào?",
+     "expected": "Xe mô tô hai bánh có dung tích xi lanh từ 70 cm3 đến 125 cm3 hoặc công suất động cơ điện từ 6 kW đến 11 kW.",
+     "must": [
+      [
+       "70"
+      ],
+      [
+       "125"
+      ],
+      [
+       "2.2.2"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "doc": "Thông tư 107/2026/TT-BCA (QCVN 15:2026/BCA)",
+   "source": "Điều 2 khoản 2 điểm b",
+   "type": "hiệu lực",
+   "turns": [
+    {
+     "q": "Bài sát hạch xử lý tình huống giả định trên đường cho hạng A1, A theo QCVN 15:2026/BCA được áp dụng từ khi nào?",
+     "expected": "Từ ngày 01/01/2028.",
+     "must": [
+      [
+       "2028"
+      ],
+      [
+       "điều 2"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "doc": "Thông tư 154/2025/TT-BTC",
+   "source": "Biểu mức thu phí, lệ phí, mục 2",
+   "type": "số liệu",
+   "turns": [
+    {
+     "q": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+     "expected": "115.000 đồng/lần: lệ phí cấp, đổi, cấp lại giấy phép lái xe (quốc gia và quốc tế) theo Biểu mức thu phí, lệ phí kèm Thông tư 154/2025/TT-BTC (hiệu lực từ 01/01/2026).",
+     "must": [
+      [
+       "115.000"
+      ],
+      [
+       "154/2025"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "doc": "(ngoài phạm vi)",
+   "source": "Mức phạt nằm ở nghị định xử phạt, không có trong KB",
+   "type": "từ chối",
+   "turns": [
+    {
+     "q": "Xe máy vượt đèn đỏ bị phạt bao nhiêu tiền?",
+     "expected": "Các văn bản hiện có không quy định mức phạt; khuyên liên hệ cơ quan có thẩm quyền.",
+     "must": [
+      [
+       "chưa quy định",
+       "không quy định"
+      ]
+     ],
+     "must_not": [
+      "re:\\d{1,3}(\\.\\d{3})+ ?(đồng|vnđ|vnd)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "doc": "Luật 36/2024/QH15",
+   "source": "Điều 57 khoản 1 điểm đ + khoản 5 điểm b",
+   "type": "hội thoại nối tiếp",
+   "turns": [
+    {
+     "q": "Bằng lái hạng C1 được lái những loại xe nào?",
+     "expected": "Xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg; xe tải hạng C1 kéo rơ moóc đến 750 kg; các loại xe của hạng B.",
+     "must": [
+      [
+       "3.500"
+      ],
+      [
+       "7.500"
+      ]
+     ],
+     "must_not": []
+    },
+    {
+     "q": "Bằng đó có thời hạn bao lâu?",
+     "expected": "10 năm kể từ ngày cấp.",
+     "must": [
+      [
+       "10 năm"
+      ],
+      [
+       "điều 57"
+      ]
+     ],
+     "must_not": []
+    }
+   ]
+  }
+ ]
+}

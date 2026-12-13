@@ -1,0 +1,343 @@
+[
+ {
+  "id": 1,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 12/2025/TT-BCA - Sá"
+  ]
+ },
+ {
+  "id": 2,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà"
+  ]
+ },
+ {
+  "id": 3,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 12/2025/TT-BCA - Sá"
+  ]
+ },
+ {
+  "id": 4,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà"
+  ]
+ },
+ {
+  "id": 5,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,"
+  ]
+ },
+ {
+  "id": 6,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá"
+  ]
+ },
+ {
+  "id": 7,
+  "ok": true,
+  "rank": 3,
+  "docs": [
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 8,
+  "ok": true,
+  "rank": 4,
+  "docs": [
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 9,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 10,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 11,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 12,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá"
+  ]
+ },
+ {
+  "id": 13,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà"
+  ]
+ },
+ {
+  "id": 14,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 15,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 16,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 17,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Luật 36/2024/QH15 - Trật tự,"
+  ]
+ },
+ {
+  "id": 18,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,"
+  ]
+ },
+ {
+  "id": 19,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Luật 36/2024/QH15 - Trật tự,"
+  ]
+ },
+ {
+  "id": 20,
+  "ok": true,
+  "rank": 3,
+  "docs": [
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà"
+  ]
+ },
+ {
+  "id": 21,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 17/2026/TT-BXD - Sử"
+  ]
+ },
+ {
+  "id": 22,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ },
+ {
+  "id": 23,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Thông tư 14/2025/TT-BXD - Đà"
+  ]
+ },
+ {
+  "id": 24,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 107/2026/TT-BCA - Q"
+  ]
+ },
+ {
+  "id": 25,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Thông tư 107/2026/TT-BCA - Q"
+  ]
+ },
+ {
+  "id": 26,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,"
+  ]
+ },
+ {
+  "id": 27,
+  "ok": true,
+  "rank": 1,
+  "docs": [
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Thông tư 107/2026/TT-BCA - Q",
+   "Thông tư 107/2026/TT-BCA - Q"
+  ]
+ },
+ {
+  "id": 28,
+  "ok": true,
+  "rank": null,
+  "docs": [
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá",
+   "Thông tư 12/2025/TT-BCA - Sá"
+  ]
+ },
+ {
+  "id": 29,
+  "ok": true,
+  "rank": null,
+  "docs": [
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 17/2026/TT-BXD - Sử",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Thông tư 107/2026/TT-BCA - Q"
+  ]
+ },
+ {
+  "id": 30,
+  "ok": false,
+  "rank": null,
+  "docs": [
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Luật 36/2024/QH15 - Trật tự,",
+   "Nghị định 94/2026/NĐ-CP - Đà",
+   "Nghị định 94/2026/NĐ-CP - Đà"
+  ]
+ }
+]

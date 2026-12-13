@@ -1,0 +1,118 @@
+{
+ "passed": 6,
+ "total": 6,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi mới mua lại xe máy cũ, cần sang tên thì phải làm gì?",
+     "answer": "Xin lỗi, hệ thống trả lời tự động đang gặp sự cố nên tôi chưa trả lời được câu hỏi này. Anh/chị chọn một thủ tục dưới đây để xem hướng dẫn:\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn thủ tục sang tên xe máy\">Sang tên xe máy</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đăng ký xe mới mua lần đầu\">Đăng ký xe lần đầu</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đổi, cấp lại đăng ký xe, biển số xe\">Đổi, cấp lại chứng nhận đăng ký xe, biển số xe</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đổi, cấp lại giấy phép lái xe\">Đổi, cấp lại giấy phép lái xe</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn cấp giấy phép lái xe quốc tế\">Cấp giấy phép lái xe quốc tế</button>\n\nHoặc liên hệ trực tiếp:\n\n- Đơn vị: [PC08 điền: tên đơn vị]\n- Địa chỉ: [PC08 điền]\n- Điện thoại: [PC08 điền]\n- Giờ làm việc: [PC08 điền]",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "answer": "Xin lỗi, hệ thống trả lời tự động đang gặp sự cố nên tôi chưa trả lời được câu hỏi này. Anh/chị chọn một thủ tục dưới đây để xem hướng dẫn:\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn thủ tục sang tên xe máy\">Sang tên xe máy</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đăng ký xe mới mua lần đầu\">Đăng ký xe lần đầu</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đổi, cấp lại đăng ký xe, biển số xe\">Đổi, cấp lại chứng nhận đăng ký xe, biển số xe</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn đổi, cấp lại giấy phép lái xe\">Đổi, cấp lại giấy phép lái xe</button>\n\n<button data-variant=\"primary\" data-message=\"Hướng dẫn cấp giấy phép lái xe quốc tế\">Cấp giấy phép lái xe quốc tế</button>\n\nHoặc liên hệ trực tiếp:\n\n- Đơn vị: [PC08 điền: tên đơn vị]\n- Địa chỉ: [PC08 điền]\n- Điện thoại: [PC08 điền]\n- Giờ làm việc: [PC08 điền]",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.7,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.6,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn thủ tục sang tên xe máy",
+     "answer": "**Sang tên xe máy**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị nhận xe từ ai? **Cá nhân (người bán, cho, tặng xe)**\n- Chủ cũ đã làm thủ tục thu hồi đăng ký, biển số xe chưa? **Đã làm xong, đã có chứng nhận thu hồi**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Đã có**\n\n### Bước 1. Thu hồi chứng nhận đăng ký xe, biển số xe của chủ cũ\n\n- Chủ cũ đã làm xong bước này. Anh/chị giữ **chứng nhận thu hồi chứng nhận đăng ký xe, biển số xe** để nộp ở bước 2. *(Căn cứ: điểm đ khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n\n### Bước 2. Anh/chị đăng ký sang tên\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. Anh/chị phải **đưa xe đến** để cán bộ kiểm tra. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA; khoản 2 Điều 6 Thông tư 79/2024/TT-BCA)*\n- Hồ sơ đăng ký sang tên gồm: *(Căn cứ: khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe: kê khai trên Cổng Dịch vụ công (hoặc ứng dụng VNeID) và ký số; không có chữ ký số thì in giấy khai từ cổng, ký và ghi rõ họ tên; *(Căn cứ: khoản 4 Điều 3, khoản 1 Điều 9 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của anh/chị: tài khoản định danh điện tử mức độ 2 (dùng khi kê khai trên Cổng Dịch vụ công hoặc VNeID), hoặc căn cước, thẻ căn cước công dân, hộ chiếu; *(Căn cứ: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng từ chuyển quyền sở hữu xe là văn bản mua bán, cho, tặng xe theo quy định của pháp luật; *(Căn cứ: khoản 2 Điều 12, điểm c khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n  - Chứng từ nộp lệ phí trước bạ xe (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy nộp tiền vào ngân sách nhà nước); *(Căn cứ: Điều 13, điểm d khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận thu hồi chứng nhận đăng ký xe, biển số xe (kết quả của bước 1). *(Căn cứ: điểm đ khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n- Các bước: *(Căn cứ: khoản 2 Điều 17 Thông tư 79/2024/TT-BCA, điểm c sửa đổi bởi khoản 5 Điều 7 Thông tư 62/2026/TT-BCA)*\n  - Kê khai giấy khai trên Cổng Dịch vụ công (hoặc VNeID), rồi đưa xe đến cơ quan đăng ký xe để kiểm tra và nộp giấy tờ;\n  - Nhận giấy hẹn, nộp lệ phí đăng ký xe và nhận biển số;\n  - Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số cấp theo biển số định danh của anh/chị: chưa có biển định danh, hoặc biển định danh đang gắn cho xe khác, thì được cấp biển mới; có biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó. Xe đang đeo biển 3 số hoặc 4 số thì đổi sang biển định danh. *(Căn cứ: điểm b khoản 2 Điều 14, khoản 2 Điều 17 Thông tư 79/2024/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp chứng nhận đăng ký xe khi sang tên: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**. *(Căn cứ: điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí cấp chứng nhận đăng ký xe kèm biển số khi sang tên xe mô tô: **70.000 đồng**/lần/xe, như nhau ở mọi khu vực. *(Căn cứ: điểm a khoản 4 Điều 4 và điểm 1.b mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n- Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ sơ. Mức thu không có trong các văn bản trợ lý đang dùng. *(Căn cứ: Điều 13, điểm d khoản 2 Điều 16 Thông tư 79/2024/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.7,
+     "sources": [],
+     "form_expected": "hi_sang_ten_xe_may",
+     "form_shown": "hi_sang_ten_xe_may",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn đổi, cấp lại giấy phép lái xe",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.3,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn cấp giấy phép lái xe quốc tế",
+     "answer": "**Cấp giấy phép lái xe quốc tế**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị đang có giấy phép lái xe quốc gia nào? **Giấy phép lái xe do Việt Nam cấp, còn giá trị sử dụng**\n- Anh/chị là **Người Việt Nam**\n- Anh/chị muốn nộp hồ sơ theo cách nào? **Trực tuyến trên Cổng Dịch vụ công quốc gia**\n\n### Điều kiện và giá trị sử dụng\n\n- Người Việt Nam, người nước ngoài có giấy phép lái xe quốc gia do Việt Nam cấp còn giá trị sử dụng được cấp giấy phép lái xe quốc tế (IDP). Hạng xe được điều khiển của IDP tương ứng với hạng của giấy phép lái xe quốc gia. *(Căn cứ: khoản 1 Điều 29, Điều 28 Thông tư 108/2026/TT-BCA)*\n- IDP có thời hạn **không quá 03 năm** kể từ ngày cấp và phải phù hợp với thời hạn còn hiệu lực của giấy phép lái xe quốc gia. *(Căn cứ: điểm a khoản 8 Điều 57 Luật 36/2024/QH15)*\n- IDP do Việt Nam cấp **không có giá trị sử dụng trong lãnh thổ Việt Nam**: khi lái xe ở Việt Nam anh/chị vẫn dùng giấy phép lái xe quốc gia. *(Căn cứ: khoản 1 Điều 30 Thông tư 108/2026/TT-BCA)*\n\n### Nơi nộp và cách nộp\n\n- Nộp **trực tuyến** trên Cổng Dịch vụ công quốc gia: kê khai theo hướng dẫn, chịu trách nhiệm về tính chính xác, hợp pháp của nội dung kê khai, và nộp lệ phí qua chức năng thanh toán của Cổng. *(Căn cứ: điểm a, điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA)*\n- IDP được in và trả tại Cục Cảnh sát giao thông, Phòng Cảnh sát giao thông hoặc qua bưu chính theo yêu cầu. *(Căn cứ: điểm d khoản 1, điểm d khoản 2 Điều 29 Thông tư 108/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Nộp trực tuyến: kê khai thông tin theo hướng dẫn trên Cổng Dịch vụ công quốc gia (thông tin giấy phép lái xe quốc gia do Việt Nam cấp). *(Căn cứ: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA)*\n- Hồ sơ không hợp lệ thì cơ quan tiếp nhận thông báo nội dung cần bổ sung, sửa đổi trong 02 ngày làm việc kể từ ngày tiếp nhận đề nghị. *(Căn cứ: điểm b khoản 1, điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Thời hạn cấp: văn bản chỉ ghi 2,5 ngày làm việc cho trường hợp dùng giấy phép nước ngoài; với giấy phép Việt Nam, ngày trả kết quả ghi trên phiếu hẹn. *(Căn cứ: điểm b khoản 1, điểm c khoản 2 Điều 29 Thông tư 108/2026/TT-BCA)*\n- Lệ phí cấp giấy phép lái xe quốc tế: **115.000 đồng**/lần. *(Căn cứ: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC)*\n\n### Trường hợp không cấp\n\n- Không cấp IDP khi giấy phép lái xe quốc gia bị tẩy xóa không còn đủ thông tin cần thiết, có sự khác biệt về nhận diện, hoặc không do cơ quan có thẩm quyền cấp. *(Căn cứ: điểm a, điểm b khoản 3 Điều 29 Thông tư 108/2026/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019d2bf7-bdae-722c-89a4-d9e6d20a86b1\">Mở thủ tục cấp giấy phép lái xe quốc tế trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.6,
+     "sources": [],
+     "form_expected": "hi_cap_gplx_quoc_te",
+     "form_shown": "hi_cap_gplx_quoc_te",
+     "route_ok": true
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 6,
+  "total": 6
+ }
+}

@@ -1,0 +1,425 @@
+{
+  "summary": {
+    "base": "http://localhost:8000",
+    "sessions": 20,
+    "turns_per_session": 2,
+    "turns": 40,
+    "errors": 0,
+    "wall_seconds": 12.63,
+    "limit_seconds": 3.0,
+    "first_token": {
+      "min": 1.5721327089704573,
+      "p50": 2.863931104016956,
+      "p95": 3.664963958086446,
+      "max": 4.306573541020043
+    },
+    "total": {
+      "p50": 4.077677916968241,
+      "p95": 8.752832583966665,
+      "max": 9.091646249988116
+    },
+    "pass": false
+  },
+  "turns": [
+    {
+      "first_token": 3.4675107499351725,
+      "total": 5.198233332950622,
+      "answer_chars": 877,
+      "conversation_id": "4eb39982-9887-47ba-85ed-a80746ed3052",
+      "error": null,
+      "session": 0,
+      "turn": 0,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 2.0888577920850366,
+      "total": 3.2824700840283185,
+      "answer_chars": 144,
+      "conversation_id": "4eb39982-9887-47ba-85ed-a80746ed3052",
+      "error": null,
+      "session": 0,
+      "turn": 1,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 3.163389916997403,
+      "total": 3.382956917048432,
+      "answer_chars": 145,
+      "conversation_id": "08325a4b-78f5-4598-bccd-3a6f56fb72a6",
+      "error": null,
+      "session": 1,
+      "turn": 0,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 3.1054127080133185,
+      "total": 3.457564792013727,
+      "answer_chars": 151,
+      "conversation_id": "08325a4b-78f5-4598-bccd-3a6f56fb72a6",
+      "error": null,
+      "session": 1,
+      "turn": 1,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 3.5041545419953763,
+      "total": 4.042281208909117,
+      "answer_chars": 150,
+      "conversation_id": "d8dbb2d7-cb17-42b9-8828-cce0f1be1be5",
+      "error": null,
+      "session": 2,
+      "turn": 0,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 2.4406767919426784,
+      "total": 5.439375167014077,
+      "answer_chars": 852,
+      "conversation_id": "d8dbb2d7-cb17-42b9-8828-cce0f1be1be5",
+      "error": null,
+      "session": 2,
+      "turn": 1,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 4.306573541020043,
+      "total": 8.939607791020535,
+      "answer_chars": 2258,
+      "conversation_id": "bf04b659-eb7a-4d9d-8d27-b55a3ac61534",
+      "error": null,
+      "session": 3,
+      "turn": 0,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 1.5923200829420239,
+      "total": 2.563074499950744,
+      "answer_chars": 476,
+      "conversation_id": "bf04b659-eb7a-4d9d-8d27-b55a3ac61534",
+      "error": null,
+      "session": 3,
+      "turn": 1,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 3.1554210419999436,
+      "total": 3.9437407499644905,
+      "answer_chars": 127,
+      "conversation_id": "0fe432b7-18c0-45aa-8207-76529d364d45",
+      "error": null,
+      "session": 4,
+      "turn": 0,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 2.511600667028688,
+      "total": 5.121610083966516,
+      "answer_chars": 899,
+      "conversation_id": "0fe432b7-18c0-45aa-8207-76529d364d45",
+      "error": null,
+      "session": 4,
+      "turn": 1,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 3.007162249996327,
+      "total": 5.224332749960013,
+      "answer_chars": 899,
+      "conversation_id": "ed14d19d-8809-4f14-b5dd-31fc95f05538",
+      "error": null,
+      "session": 5,
+      "turn": 0,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 1.8897082499461249,
+      "total": 2.1334814169676974,
+      "answer_chars": 145,
+      "conversation_id": "ed14d19d-8809-4f14-b5dd-31fc95f05538",
+      "error": null,
+      "session": 5,
+      "turn": 1,
+      "query": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?"
+    },
+    {
+      "first_token": 3.3899241250474006,
+      "total": 4.408069666009396,
+      "answer_chars": 144,
+      "conversation_id": "5a8bc6ba-d881-478a-867c-20c09ed2964f",
+      "error": null,
+      "session": 6,
+      "turn": 0,
+      "query": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?"
+    },
+    {
+      "first_token": 2.4502719580195844,
+      "total": 4.708164707990363,
+      "answer_chars": 924,
+      "conversation_id": "5a8bc6ba-d881-478a-867c-20c09ed2964f",
+      "error": null,
+      "session": 6,
+      "turn": 1,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 2.9934548750752583,
+      "total": 5.003988999989815,
+      "answer_chars": 955,
+      "conversation_id": "50b5dda1-268d-4817-8e57-03d6e0fefd97",
+      "error": null,
+      "session": 7,
+      "turn": 0,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 2.195011124946177,
+      "total": 2.6066331659676507,
+      "answer_chars": 143,
+      "conversation_id": "50b5dda1-268d-4817-8e57-03d6e0fefd97",
+      "error": null,
+      "session": 7,
+      "turn": 1,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 2.1329541250597686,
+      "total": 2.408988417009823,
+      "answer_chars": 145,
+      "conversation_id": "844de70c-2a48-494d-a498-061906a899eb",
+      "error": null,
+      "session": 8,
+      "turn": 0,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 1.988898125011474,
+      "total": 2.8349635410122573,
+      "answer_chars": 150,
+      "conversation_id": "844de70c-2a48-494d-a498-061906a899eb",
+      "error": null,
+      "session": 8,
+      "turn": 1,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 3.194874541950412,
+      "total": 3.45280054199975,
+      "answer_chars": 160,
+      "conversation_id": "3b7f1e6d-458b-47e5-bb42-dc759104135b",
+      "error": null,
+      "session": 9,
+      "turn": 0,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 2.8995276250643656,
+      "total": 8.289187584072351,
+      "answer_chars": 2231,
+      "conversation_id": "3b7f1e6d-458b-47e5-bb42-dc759104135b",
+      "error": null,
+      "session": 9,
+      "turn": 1,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 2.8487733750371262,
+      "total": 8.752832583966665,
+      "answer_chars": 2290,
+      "conversation_id": "8b6dd5d4-911b-4903-8253-bbb0268158cf",
+      "error": null,
+      "session": 10,
+      "turn": 0,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 1.6628609169274569,
+      "total": 2.3949627089314163,
+      "answer_chars": 389,
+      "conversation_id": "8b6dd5d4-911b-4903-8253-bbb0268158cf",
+      "error": null,
+      "session": 10,
+      "turn": 1,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 3.6540606250055134,
+      "total": 4.113074625027366,
+      "answer_chars": 127,
+      "conversation_id": "e5e78012-acbd-4cb3-bcb8-7e89cf9b8aa6",
+      "error": null,
+      "session": 11,
+      "turn": 0,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 2.765185041935183,
+      "total": 4.775634833029471,
+      "answer_chars": 899,
+      "conversation_id": "e5e78012-acbd-4cb3-bcb8-7e89cf9b8aa6",
+      "error": null,
+      "session": 11,
+      "turn": 1,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 2.7048865830292925,
+      "total": 4.575493415934034,
+      "answer_chars": 899,
+      "conversation_id": "1c89ef5a-168d-48ca-aedb-cb46184ed917",
+      "error": null,
+      "session": 12,
+      "turn": 0,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 2.8790888329967856,
+      "total": 3.5908227500040084,
+      "answer_chars": 145,
+      "conversation_id": "1c89ef5a-168d-48ca-aedb-cb46184ed917",
+      "error": null,
+      "session": 12,
+      "turn": 1,
+      "query": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?"
+    },
+    {
+      "first_token": 2.9165602499851957,
+      "total": 3.6477116249734536,
+      "answer_chars": 153,
+      "conversation_id": "3384a84b-19d8-4e1f-ba91-1f7a05d06101",
+      "error": null,
+      "session": 13,
+      "turn": 0,
+      "query": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?"
+    },
+    {
+      "first_token": 3.2924011669820175,
+      "total": 6.2287118340609595,
+      "answer_chars": 1289,
+      "conversation_id": "3384a84b-19d8-4e1f-ba91-1f7a05d06101",
+      "error": null,
+      "session": 13,
+      "turn": 1,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 3.56628058408387,
+      "total": 5.622978709056042,
+      "answer_chars": 945,
+      "conversation_id": "dd5316da-1138-471d-a554-49b4f9334b29",
+      "error": null,
+      "session": 14,
+      "turn": 0,
+      "query": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?"
+    },
+    {
+      "first_token": 1.5721327089704573,
+      "total": 1.9833398340269923,
+      "answer_chars": 143,
+      "conversation_id": "dd5316da-1138-471d-a554-49b4f9334b29",
+      "error": null,
+      "session": 14,
+      "turn": 1,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 3.664963958086446,
+      "total": 4.131250125006773,
+      "answer_chars": 145,
+      "conversation_id": "153ebdf4-0d20-4a3c-969d-b7c060b8a7fb",
+      "error": null,
+      "session": 15,
+      "turn": 0,
+      "query": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?"
+    },
+    {
+      "first_token": 2.727358957985416,
+      "total": 3.037116999970749,
+      "answer_chars": 150,
+      "conversation_id": "153ebdf4-0d20-4a3c-969d-b7c060b8a7fb",
+      "error": null,
+      "session": 15,
+      "turn": 1,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 2.909017459023744,
+      "total": 3.1043985839933157,
+      "answer_chars": 160,
+      "conversation_id": "f42064e2-36fc-4165-942b-edb7d95653ff",
+      "error": null,
+      "session": 16,
+      "turn": 0,
+      "query": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?"
+    },
+    {
+      "first_token": 2.9353148749796674,
+      "total": 7.280084208934568,
+      "answer_chars": 2231,
+      "conversation_id": "f42064e2-36fc-4165-942b-edb7d95653ff",
+      "error": null,
+      "session": 16,
+      "turn": 1,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 2.5938670419855043,
+      "total": 9.091646249988116,
+      "answer_chars": 2707,
+      "conversation_id": "d907144f-2376-4117-8ddd-f73d813c495a",
+      "error": null,
+      "session": 17,
+      "turn": 0,
+      "query": "Hồ sơ đổi giấy phép lái xe gồm những gì?"
+    },
+    {
+      "first_token": 2.2760481250006706,
+      "total": 3.531838750001043,
+      "answer_chars": 402,
+      "conversation_id": "d907144f-2376-4117-8ddd-f73d813c495a",
+      "error": null,
+      "session": 17,
+      "turn": 1,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 2.290705709019676,
+      "total": 2.5867911250097677,
+      "answer_chars": 127,
+      "conversation_id": "9634203f-c3b5-4792-8dbb-e502df036ff8",
+      "error": null,
+      "session": 18,
+      "turn": 0,
+      "query": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?"
+    },
+    {
+      "first_token": 2.2574788329657167,
+      "total": 3.323910125065595,
+      "answer_chars": 899,
+      "conversation_id": "9634203f-c3b5-4792-8dbb-e502df036ff8",
+      "error": null,
+      "session": 18,
+      "turn": 1,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 2.4926322500687093,
+      "total": 4.231118084047921,
+      "answer_chars": 899,
+      "conversation_id": "e2f4bc95-b9a5-4a9d-a017-47619abdbf7b",
+      "error": null,
+      "session": 19,
+      "turn": 0,
+      "query": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?"
+    },
+    {
+      "first_token": 3.815565792028792,
+      "total": 4.154879833920859,
+      "answer_chars": 157,
+      "conversation_id": "e2f4bc95-b9a5-4a9d-a017-47619abdbf7b",
+      "error": null,
+      "session": 19,
+      "turn": 1,
+      "query": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?"
+    }
+  ]
+}

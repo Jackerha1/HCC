@@ -1,0 +1,120 @@
+{
+ "passed": 7,
+ "total": 7,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng A1 được điều khiển loại xe nào?",
+     "answer": "Giấy phép lái xe hạng A1 được điều khiển các loại xe sau:\n\n- Xe mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc có công suất động cơ điện đến 11 kW (điểm a khoản 1 Điều 57 Luật 36/2024/QH15).\n- Xe mô tô ba bánh dùng cho người khuyết tật (đối với người khuyết tật) (khoản 2 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 10.0,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bao nhiêu tuổi thì được cấp giấy phép lái xe hạng B?",
+     "answer": "Người đủ 18 tuổi trở lên được cấp giấy phép lái xe hạng B (điểm b khoản 1 Điều 59 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 5.1,
+     "sources": []
+    },
+    {
+     "q": "Còn hạng C thì bao nhiêu tuổi?",
+     "answer": "Người đủ 21 tuổi trở lên được cấp giấy phép lái xe hạng C (điểm c khoản 1 Điều 59 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 5.9,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là bao nhiêu giờ?",
+     "answer": "Tổng thời gian đào tạo lái xe hạng B học xe số tự động là 196 giờ (khoản 1 Điều 2 Thông tư 17/2026/TT-BXD (Sửa đổi, bổ sung khoản 1 Điều 6 Thông tư 14/2025/TT-BXD)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "answer": "Hồ sơ đổi giấy phép lái xe bao gồm các giấy tờ sau tùy theo từng trường hợp:\n\n*   **Trường hợp chung:**\n    *   Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử). Nếu do lỗi kỹ thuật không sử dụng được bản điện tử thì sử dụng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn theo quy định của pháp luật về khám bệnh, chữa bệnh cấp (điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n    *   Hộ chiếu còn thời hạn sử dụng đối với người nước ngoài, người Việt Nam định cư ở nước ngoài (điểm b khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n    *   Các giấy tờ khác thể hiện thông tin để đối chiếu nếu thuộc trường hợp được quy định tại điểm c khoản 1 Điều 21 (điểm c khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n\n*   **Trường hợp giấy phép lái xe do Bộ Quốc phòng cấp:**\n    *   Bản sao giấy phép lái xe quân sự còn thời hạn sử dụng hoặc xác nhận của cơ quan có thẩm quyền của Bộ Quốc phòng về việc đã được cấp giấy phép lái xe quân sự, tình trạng còn thời hạn sử dụng (khoản 1 Điều 26 Thông tư 108/2026/TT-BCA).\n\n*   **Trường hợp đổi giấy phép lái xe trong Công an nhân dân khi không còn phục vụ trong lực lượng Công an:**\n    *   Bản sao giấy phép lái xe trong trường hợp không có trong cơ sở dữ liệu quản lý giấy phép lái xe trong Công an nhân dân hoặc sổ quản lý giấy phép lái xe (điểm a khoản 2 Điều 26 Thông tư 108/2026/TT-BCA).\n    *   Bản cam kết trong trường hợp mất giấy phép lái xe, còn hồ sơ gốc (điểm b khoản 2 Điều 26 Thông tư 108/2026/TT-BCA).\n    *   Bản sao giấy tờ chứng minh không còn phục vụ trong lực lượng Công an nhân dân hoặc công văn đề nghị đổi giấy phép lái xe trong Công an nhân dân của đơn vị để phục vụ yêu cầu công tác (điểm c khoản 2 Điều 26 Thông tư 108/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là bao nhiêu?",
+     "answer": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 1 là không nhỏ hơn 33.000 m2 (mục 2.1.5.1 QCVN 15:2026/BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giáo viên dạy thực hành lái xe cần đáp ứng tiêu chuẩn gì?",
+     "answer": "Giáo viên dạy thực hành lái xe cần đáp ứng các tiêu chuẩn sau:\n\n- Bằng tốt nghiệp trung cấp chuyên nghiệp hoặc trung cấp nghề hoặc bằng nghề trở lên (điểm a khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Có giấy phép lái xe hạng tương ứng hoặc cao hơn hạng xe đào tạo (điểm b khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Có một trong các văn bằng, chứng chỉ về trình độ nghiệp vụ sư phạm sau (điểm c khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP):\n    - Bằng cử nhân thuộc ngành đào tạo giáo viên trở lên; Bằng tốt nghiệp cao đẳng sư phạm, cao đẳng sư phạm kỹ thuật (điểm b khoản 1 Điều 10 Nghị định 94/2026/NĐ-CP).\n    - Chứng chỉ sư phạm dạy nghề dạy trình độ sơ cấp nghề; Chứng chỉ nghiệp vụ sư phạm dạy trình độ sơ cấp; Chứng chỉ bồi dưỡng sư phạm bậc 1 trở lên (điểm b khoản 1 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Đã qua tập huấn về nghiệp vụ dạy thực hành lái xe theo chương trình khung quy định tại Phụ lục II kèm theo Nghị định này (điểm d khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.3,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Lệ phí làm hộ chiếu phổ thông là bao nhiêu?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 4.7,
+     "sources": []
+    }
+   ]
+  }
+ ]
+}

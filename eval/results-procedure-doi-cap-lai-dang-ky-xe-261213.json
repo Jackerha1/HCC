@@ -1,0 +1,244 @@
+{
+ "passed": 13,
+ "total": 13,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi làm mất giấy đăng ký xe máy, xin cấp lại thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.2,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Biển số xe bị mờ, muốn đổi biển mới thì làm sao?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn đổi, cấp lại đăng ký xe, biển số xe",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.4,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Chuyển nhà sang tỉnh khác thì đổi cà vẹt xe theo địa chỉ mới thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.2,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Muốn đổi biển số 4 số sang biển định danh thì cần giấy tờ gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "lam lai bien so xe bi mat o dau",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 2.8,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi làm mất giấy đăng ký xe máy, xin cấp lại thế nào?",
+     "answer": "**Đổi, cấp lại chứng nhận đăng ký xe, biển số xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị cần làm gì? **Cấp lại chứng nhận đăng ký xe (bị mất)**\n- Xe của anh/chị là loại nào? **Xe máy (xe mô tô, xe gắn máy, kể cả xe máy điện)**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Đã có**\n\n### Nơi làm và cách làm\n\n- Làm trực tuyến toàn trình trên Cổng Dịch vụ công: kê khai giấy khai đăng ký xe, chọn hình thức nhận kết quả, rồi gửi **bản chà số máy, số khung** của xe qua bưu chính công ích cho cơ quan đăng ký xe. Anh/chị không phải đến cơ quan đăng ký xe. *(Căn cứ: điểm a khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Hồ sơ hợp lệ thì cơ quan đăng ký xe gửi thông báo để anh/chị nộp lệ phí đăng ký xe và phí bưu chính trên Cổng Dịch vụ công, rồi nhận kết quả theo hình thức đã chọn. *(Căn cứ: điểm b, điểm c khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Xe đang đeo biển 3 số hoặc 4 số thì không làm trực tuyến toàn trình được: làm tại cơ quan đăng ký xe, và được cấp sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó). *(Căn cứ: khoản 1, khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ trực tuyến: giấy khai đăng ký xe kê khai trên Cổng Dịch vụ công và bản chà số máy, số khung gửi qua bưu chính công ích. *(Căn cứ: điểm a khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Kết quả và biển số\n\n- Cấp lại giữ nguyên biển số định danh; chứng nhận đăng ký xe cấp lại ghi rõ lần cấp lại. *(Căn cứ: khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp lại chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm b khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí đổi, cấp lại chứng nhận đăng ký xe không kèm biển số: **35.000 đồng**; nếu được cấp kèm biển số (xe đang đeo biển 3 số, 4 số chuyển sang biển định danh): **70.000 đồng**. Như nhau ở mọi khu vực. *(Căn cứ: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 4.2,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Chuyển nhà sang tỉnh khác thì đổi cà vẹt xe theo địa chỉ mới thế nào?",
+     "answer": "**Đổi, cấp lại chứng nhận đăng ký xe, biển số xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị cần làm gì? **Đổi chứng nhận đăng ký theo địa chỉ mới**\n- Xe của anh/chị là loại nào? **Ô tô**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Chưa có**\n\n### Nơi làm và cách làm\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Kê khai giấy khai đăng ký xe trực tiếp tại cơ quan đăng ký xe, rồi nộp hồ sơ và lệ phí. *(Căn cứ: khoản 3 Điều 9, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA)*\n- Địa chỉ mới vẫn trong phạm vi của cơ quan đăng ký xe đang quản lý hồ sơ xe: làm thủ tục đổi tại cơ quan đó. *(Căn cứ: khoản 4 Điều 18, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA)*\n- Địa chỉ mới ngoài phạm vi của cơ quan đã cấp chứng nhận đăng ký xe: trước hết nộp chứng nhận đăng ký xe và đơn đề nghị xác nhận hồ sơ xe (mẫu ĐKX13) cho cơ quan đang quản lý hồ sơ xe để được cấp giấy xác nhận hồ sơ xe; sau đó kê khai giấy khai đăng ký xe và nộp giấy xác nhận hồ sơ xe (mẫu ĐKX14) cho cơ quan đăng ký xe nơi ở mới. *(Căn cứ: khoản 3 Điều 20, điểm đ khoản 4 Điều 19 Thông tư 79/2024/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đổi gồm: *(Căn cứ: Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe; *(Căn cứ: khoản 1 Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của chủ xe: căn cước hoặc thẻ căn cước công dân, hộ chiếu; *(Căn cứ: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận đăng ký xe (khi đổi chứng nhận đăng ký) hoặc biển số xe (khi đổi biển số); *(Căn cứ: khoản 3 Điều 19 Thông tư 79/2024/TT-BCA)*\n\n### Kết quả và biển số\n\n- Đổi chứng nhận đăng ký xe, biển số giữ nguyên biển số định danh; xe đang đeo biển 3 số hoặc 4 số thì được cấp sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó). *(Căn cứ: khoản 2 Điều 20 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 6 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Đổi chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí đổi, cấp lại chứng nhận đăng ký xe không kèm biển số: **35.000 đồng**; nếu được cấp kèm biển số (xe đang đeo biển 3 số, 4 số chuyển sang biển định danh): **105.000 đồng**. Như nhau ở mọi khu vực. *(Căn cứ: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe máy của tôi đã thay khung nên cần đổi đăng ký, làm thế nào?",
+     "answer": "**Đổi, cấp lại chứng nhận đăng ký xe, biển số xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị cần làm gì? **Đổi vì xe cải tạo hoặc thay đổi màu sơn**\n- Xe của anh/chị là loại nào? **Xe máy (xe mô tô, xe gắn máy, kể cả xe máy điện)**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Đã có**\n\n### Nơi làm và cách làm\n\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Kê khai giấy khai đăng ký xe trên Cổng Dịch vụ công và ký số (không có chữ ký số thì in giấy khai từ cổng, ký và ghi rõ họ tên), rồi nộp hồ sơ và lệ phí tại cơ quan đăng ký xe. *(Căn cứ: khoản 1 Điều 9, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA)*\n- Xe cải tạo, thay đổi màu sơn thì anh/chị phải **mang xe đến** để cán bộ kiểm tra. *(Căn cứ: khoản 2 Điều 6, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA)*\n- Thời hạn: trong **30 ngày** kể từ ngày thay đổi tên chủ xe, số định danh, hoặc kể từ ngày được cấp giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường xe cải tạo, chủ xe phải làm thủ tục đổi. *(Căn cứ: khoản 4 Điều 6 Thông tư 79/2024/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đổi gồm: *(Căn cứ: Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Giấy khai đăng ký xe; *(Căn cứ: khoản 1 Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của chủ xe: tài khoản định danh điện tử mức độ 2 (dùng khi kê khai trên Cổng Dịch vụ công), hoặc căn cước, thẻ căn cước công dân, hộ chiếu; *(Căn cứ: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n  - Chứng nhận đăng ký xe (khi đổi chứng nhận đăng ký) hoặc biển số xe (khi đổi biển số); *(Căn cứ: khoản 3 Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Xe cải tạo thay tổng thành máy, tổng thành khung: thêm chứng nhận nguồn gốc, chứng từ nộp lệ phí trước bạ, chứng từ chuyển quyền sở hữu của tổng thành đó (tổng thành không cùng kiểu loại thì thêm giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường xe cải tạo); thay tổng thành máy lấy từ xe đã đăng ký thì thêm chứng nhận thu hồi đăng ký, biển số của xe có tổng thành đó; cải tạo thay đổi kiểu loại xe thì thêm giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường xe cải tạo. Văn bản không ghi giấy tờ thêm khi chỉ thay đổi màu sơn. *(Căn cứ: điểm a, điểm b, điểm c khoản 4 Điều 19 Thông tư 79/2024/TT-BCA)*\n\n### Kết quả và biển số\n\n- Đổi chứng nhận đăng ký xe, biển số giữ nguyên biển số định danh; xe đang đeo biển 3 số hoặc 4 số thì được cấp sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó). *(Căn cứ: khoản 2 Điều 20 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 6 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Đổi chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí đổi, cấp lại chứng nhận đăng ký xe không kèm biển số: **35.000 đồng**; nếu được cấp kèm biển số (xe đang đeo biển 3 số, 4 số chuyển sang biển định danh): **70.000 đồng**. Như nhau ở mọi khu vực. *(Căn cứ: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.8,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": true,
+   "turns": [
+    {
+     "q": "lam lai bien so xe bi mat o dau",
+     "answer": "**Đổi, cấp lại chứng nhận đăng ký xe, biển số xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Anh/chị cần làm gì? **Cấp lại biển số xe (bị mất)**\n- Xe của anh/chị là loại nào? **Ô tô**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Chưa có**\n\n### Nơi làm và cách làm\n\n- Xe đang đeo biển 3 số hoặc 4 số thì không làm trực tuyến toàn trình được: làm tại cơ quan đăng ký xe, và được cấp sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó). *(Căn cứ: khoản 1, khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. *(Căn cứ: khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư 51/2025/TT-BCA)*\n- Chưa có định danh điện tử mức độ 2 thì kê khai giấy khai đăng ký xe trực tiếp tại cơ quan đăng ký xe, rồi nộp hồ sơ và lệ phí. *(Căn cứ: khoản 3 Điều 9 Thông tư 79/2024/TT-BCA; điểm a khoản 2 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ cấp lại gồm: *(Căn cứ: điểm a khoản 2 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n  - Giấy khai đăng ký xe; *(Căn cứ: khoản 1 Điều 19 Thông tư 79/2024/TT-BCA)*\n  - Giấy tờ của chủ xe: căn cước hoặc thẻ căn cước công dân, hộ chiếu; *(Căn cứ: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA)*\n\n### Kết quả và biển số\n\n- Cấp lại giữ nguyên biển số định danh; chứng nhận đăng ký xe cấp lại ghi rõ lần cấp lại. *(Căn cứ: khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử trên Cổng Dịch vụ công, VNeID, VNeTraffic. *(Căn cứ: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA)*\n\n### Thời hạn và lệ phí\n\n- Cấp lại biển số xe: không quá **07 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí. *(Căn cứ: điểm c khoản 2 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)*\n- Lệ phí cấp biển số xe ô tô: **100.000 đồng**, như nhau ở mọi khu vực. *(Căn cứ: điểm b khoản 4 Điều 4 và điểm 3 mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC)*\n\n---\n\n- Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5\">Mở thủ tục đăng ký xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.2,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Đổi giấy phép lái xe hết hạn cần những gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái xe bị rách thì đổi lại thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 5.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Cấp lại biển số xe mất bao lâu?",
+     "answer": "Thời hạn cấp lại biển số xe là không quá 07 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ (điểm c khoản 2 Điều 7 Thông tư 79/2024/TT-BCA (được sửa đổi, bổ sung bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.4,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 13,
+  "total": 13
+ }
+}

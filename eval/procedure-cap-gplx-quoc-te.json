@@ -1,0 +1,219 @@
+{
+ "description": "Câu hỏi kiểm thử app Trợ lý thủ tục giao thông, nhóm cấp giấy phép lái xe quốc tế (HCC/HCC/procedures/cap-gplx-quoc-te.yaml). Cách chấm giống procedure-sang-ten-xe.json: 'form' là id node Human Input phải hiện (null: không được hiện form); có 'answers' và 'action' thì gửi form rồi chấm bảng trả về. Câu 1–6: nhận diện thủ tục; 7–9: bảng theo lựa chọn; 10–11: câu của nhóm khác; 12: hỏi một chi tiết. Bảng là bản nháp, chưa được cán bộ duyệt.",
+ "questions": [
+  {
+   "id": 1,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Tôi sắp đi du lịch Nhật, muốn làm bằng lái quốc tế thì làm thế nào?",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Thủ tục cấp giấy phép lái xe quốc tế IDP",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Hướng dẫn cấp giấy phép lái xe quốc tế",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Người nước ngoài ở Việt Nam có bằng lái nước họ, muốn làm IDP thì cần gì?",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "lam bang lai quoc te o dau",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "nhận diện thủ tục",
+   "turns": [
+    {
+     "q": "Cần chuẩn bị giấy tờ gì để xin cấp IDP online?",
+     "form": "hi_cap_gplx_quoc_te",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Tôi sắp đi du lịch Nhật, muốn làm bằng lái quốc tế thì làm thế nào?",
+     "form": "hi_cap_gplx_quoc_te",
+     "answers": {
+      "gplx": "Giấy phép lái xe do Việt Nam",
+      "quoc_tich": "Người Việt Nam",
+      "cach_nop": "Trực tuyến"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "115.000 đồng"
+      ],
+      [
+       "03 năm"
+      ],
+      [
+       "không có giá trị sử dụng trong lãnh thổ việt nam"
+      ],
+      [
+       "cổng dịch vụ công quốc gia"
+      ],
+      [
+       "019d2bf7-bdae-722c-89a4-d9e6d20a86b1"
+      ]
+     ],
+     "must_not": [
+      "bản dịch giấy phép lái xe nước ngoài",
+      "thẻ thường trú",
+      "135.000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Người nước ngoài ở Việt Nam có bằng lái nước họ, muốn làm IDP thì cần gì?",
+     "form": "hi_cap_gplx_quoc_te",
+     "answers": {
+      "gplx": "Giấy phép lái xe do nước ngoài",
+      "quoc_tich": "Người nước ngoài",
+      "cach_nop": "Trực tiếp"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "bản dịch giấy phép lái xe nước ngoài"
+      ],
+      [
+       "2,5 ngày làm việc"
+      ],
+      [
+       "thẻ tạm trú"
+      ],
+      [
+       "3 cm x 4 cm"
+      ]
+     ],
+     "must_not": [
+      "bản chính giấy phép lái xe quốc gia do việt nam cấp",
+      "chức năng thanh toán"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "type": "bảng theo lựa chọn",
+   "turns": [
+    {
+     "q": "Thủ tục cấp giấy phép lái xe quốc tế IDP",
+     "form": "hi_cap_gplx_quoc_te",
+     "answers": {
+      "gplx": "Giấy phép lái xe do Việt Nam",
+      "quoc_tich": "Người nước ngoài",
+      "cach_nop": "Trực tiếp"
+     },
+     "action": "xem_ho_so",
+     "must": [
+      [
+       "bản nháp, chưa được cán bộ duyệt"
+      ],
+      [
+       "thẻ thường trú"
+      ],
+      [
+       "hộ chiếu"
+      ],
+      [
+       "cục cảnh sát giao thông"
+      ],
+      [
+       "bản chính giấy phép lái xe quốc gia do việt nam cấp"
+      ]
+     ],
+     "must_not": [
+      "bản dịch giấy phép lái xe nước ngoài",
+      "chức năng thanh toán"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": "nhóm khác",
+   "turns": [
+    {
+     "q": "Bằng lái xe ô tô hết hạn rồi thì đổi thế nào?",
+     "form": "hi_doi_cap_lai_gplx",
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "ngoài các nhóm",
+   "turns": [
+    {
+     "q": "Tôi có bằng lái của Mỹ, muốn đổi sang bằng lái Việt Nam thì làm thế nào?",
+     "form": null,
+     "must": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "hỏi một chi tiết",
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế có thời hạn bao lâu?",
+     "form": null,
+     "must": []
+    }
+   ]
+  }
+ ]
+}
