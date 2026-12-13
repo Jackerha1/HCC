@@ -1,0 +1,6 @@
+CÂU HỎI: {{#query_agg.output#}}
+
+CÁC ĐOẠN VĂN BẢN:
+{{#prepare.context#}}
+
+Trả về JSON trích dẫn cho CÂU HỎI: {{#query_agg.output#}}

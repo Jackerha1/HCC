@@ -1,0 +1,4 @@
+CÂU HỎI: {{#query_agg.output#}}
+
+TRÍCH DẪN ĐÃ KIỂM CHỨNG:
+{{#verify.evidence#}}
