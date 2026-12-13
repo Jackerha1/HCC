@@ -1,0 +1,271 @@
+# Thủ tục sang tên xe máy: BẢN NHÁP do trợ lý soạn từ văn bản pháp luật, CHƯA được cán bộ PC08 duyệt.
+# Mỗi dòng ghi căn cứ (điều, khoản, văn bản). Chatflow tra bảng này theo lựa chọn của người dùng, không để model viết.
+# Sửa nội dung xong thì chạy lại build-procedure-chatflow.py / deploy để đưa lên app.
+
+ma: sang-ten-xe-may
+thu_tu: 1
+ten: Sang tên xe máy
+pham_vi: >-
+  Đăng ký sang tên xe mô tô, xe gắn máy đã đăng ký ở Việt Nam khi mua bán, được cho, tặng xe (chuyển quyền sở hữu
+  xe), gồm cả thủ tục thu hồi chứng nhận đăng ký xe, biển số xe của chủ cũ. Không gồm xe ô tô, xe gắn biển số trúng
+  đấu giá, xe của lực lượng vũ trang và xe của người nước ngoài.
+
+# Dùng cho bước nhận diện thủ tục: mô tả cho model và câu của nút trong menu dự phòng.
+nhan_dien: >-
+  người hỏi cần làm thủ tục sang tên xe máy (xe mô tô, xe gắn máy) đã đăng ký vì mua lại, mua xe cũ, được cho, tặng
+  xe; hoặc hỏi nói chung phải làm gì, cần giấy tờ gì, các bước sang tên, thu hồi đăng ký và biển số khi mua bán xe máy.
+  Không gồm xe ô tô
+cau_menu: Hướng dẫn thủ tục sang tên xe máy
+
+duyet:
+  trang_thai: nháp
+  nguoi_soan: trợ lý (AI), soạn ngày 13/12/2026
+  nguoi_duyet: null
+  ngay_duyet: null
+  ghi_chu_cho_nguoi_duyet:
+    - >-
+      Lệ phí 70.000 đồng lấy từ điểm 1.b mục II Biểu mức thu của Thông tư 155/2025/TT-BTC, áp cho sang tên theo điểm a
+      khoản 4 Điều 4. Biểu mức thu được chép tay từ bản scan, cần đối chiếu bản PDF trong "HCC/Docs đăng ký xe/".
+    - >-
+      Mức lệ phí trước bạ không nằm trong kho văn bản của trợ lý nên câu trả lời không nêu con số.
+    - >-
+      Thông tư 79/2024/TT-BCA không ghi văn bản mua bán, cho, tặng xe giữa cá nhân có phải công chứng, chứng thực hay
+      không (khoản 2 Điều 12 chỉ ghi "theo quy định của pháp luật"). Cần cán bộ xác nhận cách hướng dẫn người dân.
+    - >-
+      Video demo hỏi "mua xe cùng tỉnh hay khác tỉnh". Theo Thông tư 79/2024/TT-BCA, hồ sơ không đổi theo câu này: chủ
+      cũ làm thu hồi nơi chủ cũ cư trú, người mua đăng ký nơi người mua cư trú. Form thay câu đó bằng câu "chủ cũ đã
+      làm thu hồi chưa", vì câu này đổi hồ sơ và các bước.
+    - >-
+      Thời hạn thu hồi ghi theo trường hợp làm trực tiếp hoặc trực tuyến một phần (02 ngày làm việc). Cổng Dịch vụ công
+      chỉ ghi 08 giờ làm việc cho thu hồi trực tuyến toàn trình khi xe hết niên hạn, hư hỏng, bị thải bỏ hoặc bị mất.
+
+nguon:
+  - Thông tư 79/2024/TT-BCA, sửa đổi bởi Thông tư 13/2025/TT-BCA, Thông tư 51/2025/TT-BCA, Thông tư 62/2026/TT-BCA
+  - Thông tư 155/2025/TT-BTC (lệ phí đăng ký, cấp biển)
+  - Thủ tục 1.115970 và 1.115971 trên Cổng Dịch vụ công quốc gia (Quyết định 4685/QĐ-BCA-C08), tải ngày 12/12/2026
+
+lien_ket:
+  - ma: dang_ky
+    nhan: Mở thủ tục đăng ký xe trên Cổng Dịch vụ công
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5
+  - ma: thu_hoi
+    nhan: Mở thủ tục thu hồi đăng ký xe
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f91d2-8840-73cc-935c-a6c9695f6d03
+    khi: {thu_hoi: [chua_lam, khong_lien_he]}
+
+form:
+  tieu_de: Chọn trường hợp sang tên xe máy
+  gioi_thieu: >-
+    Đây là thủ tục **sang tên xe máy**. Anh/chị chọn đúng trường hợp của mình, tôi sẽ liệt kê hồ sơ cần chuẩn bị kèm
+    căn cứ pháp lý.
+  hanh_dong:
+    - ma: xem_ho_so
+      nhan: Xem hồ sơ cần chuẩn bị
+      kieu: primary
+    - ma: hoi_khac
+      nhan: Tôi hỏi việc khác
+      kieu: default
+  cau_hoi:
+    - ma: ben_giao
+      hoi: Anh/chị nhận xe từ ai?
+      lua_chon:
+        - ma: ca_nhan
+          nhan: Cá nhân (người bán, cho, tặng xe)
+        - ma: to_chuc
+          nhan: Cửa hàng, doanh nghiệp hoặc tổ chức
+    - ma: thu_hoi
+      hoi: Chủ cũ đã làm thủ tục thu hồi đăng ký, biển số xe chưa?
+      lua_chon:
+        - ma: da_xong
+          nhan: Đã làm xong, đã có chứng nhận thu hồi
+        - ma: chua_lam
+          nhan: Chưa làm, vẫn liên hệ được chủ cũ
+        - ma: khong_lien_he
+          nhan: Không liên hệ được chủ cũ (xe đã qua nhiều người)
+    - ma: dinh_danh
+      hoi: Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa?
+      lua_chon:
+        - ma: co
+          nhan: Đã có
+        - ma: chua
+          nhan: Chưa có
+
+# Câu trả lời: các phần theo thứ tự. Một dòng hiện ra khi mọi câu hỏi ghi trong `khi` có lựa chọn nằm trong danh sách;
+# dòng không có `khi` luôn hiện ra.
+tra_loi:
+  - tieu_de: "Bước 1. Thu hồi chứng nhận đăng ký xe, biển số xe của chủ cũ"
+    dong:
+      - khi: {thu_hoi: [da_xong]}
+        noi_dung: >-
+          Chủ cũ đã làm xong bước này. Anh/chị giữ **chứng nhận thu hồi chứng nhận đăng ký xe, biển số xe** để nộp ở
+          bước 2.
+        can_cu: điểm đ khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+
+      - khi: {thu_hoi: [chua_lam]}
+        noi_dung: >-
+          Chủ cũ (người đứng tên trong chứng nhận đăng ký xe) giữ lại chứng nhận đăng ký xe và biển số, không giao cho
+          anh/chị, và phải làm thủ tục thu hồi trong **30 ngày** kể từ ngày làm giấy tờ chuyển quyền sở hữu xe. Quá thời
+          hạn này thì chủ cũ bị xử phạt vi phạm hành chính trước khi được giải quyết.
+        can_cu: điểm a, điểm b khoản 5 Điều 6 Thông tư 79/2024/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        noi_dung: >-
+          Chủ cũ kê khai giấy khai thu hồi trên Cổng Dịch vụ công hoặc tại cơ quan đăng ký xe nơi chủ cũ cư trú (hoặc
+          có trụ sở), rồi nộp hồ sơ thu hồi gồm:
+        can_cu: khoản 1 Điều 15, điểm a khoản 1 Điều 17 Thông tư 79/2024/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        cap: 2
+        noi_dung: Giấy khai thu hồi chứng nhận đăng ký xe, biển số xe (mẫu ĐKX11);
+        can_cu: điểm a khoản 1 Điều 16 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {thu_hoi: [chua_lam], ben_giao: [ca_nhan]}
+        cap: 2
+        noi_dung: >-
+          Giấy tờ của chủ cũ: căn cước hoặc thẻ căn cước công dân, hộ chiếu, hoặc tài khoản định danh điện tử mức độ 2
+          khi làm trên Cổng Dịch vụ công;
+        can_cu: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {thu_hoi: [chua_lam], ben_giao: [to_chuc]}
+        cap: 2
+        noi_dung: >-
+          Giấy tờ của tổ chức: tài khoản định danh điện tử mức độ 2 của tổ chức; chưa có tài khoản thì xuất trình thông
+          báo mã số thuế hoặc quyết định thành lập. Người được tổ chức cử đi làm thủ tục xuất trình giấy tờ tùy thân;
+        can_cu: điểm a, điểm c khoản 3 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        cap: 2
+        noi_dung: >-
+          02 bản chà số máy, số khung của xe (không cần khi làm thu hồi trên môi trường điện tử và được cấp chứng nhận
+          thu hồi điện tử);
+        can_cu: điểm c khoản 1 Điều 16 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        cap: 2
+        noi_dung: Bản sao chứng từ chuyển quyền sở hữu xe;
+        can_cu: điểm d khoản 1 Điều 16 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        cap: 2
+        noi_dung: >-
+          Chứng nhận đăng ký xe và biển số xe; mất chứng nhận đăng ký hoặc biển số thì ghi rõ lý do trong giấy khai thu
+          hồi.
+        can_cu: điểm đ khoản 1 Điều 16 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 4 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {thu_hoi: [chua_lam]}
+        noi_dung: >-
+          Trong lúc chờ kết quả, chủ cũ được giữ biển số để dùng và nộp lại khi nhận chứng nhận thu hồi. Thời hạn cấp
+          chứng nhận thu hồi: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ (làm trực tiếp hoặc trực
+          tuyến một phần).
+        can_cu: >-
+          khoản 1 Điều 16, điểm b khoản 3 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 và khoản 4 Điều 7 Thông
+          tư 62/2026/TT-BCA
+
+      - khi: {thu_hoi: [khong_lien_he]}
+        noi_dung: >-
+          Anh/chị (người đang sử dụng xe) đến cơ quan đăng ký xe đang quản lý hồ sơ của xe để làm thủ tục thu hồi, nộp
+          hồ sơ thu hồi gồm: giấy khai thu hồi (mẫu ĐKX11); giấy tờ của chủ xe theo Điều 10 (căn cước hoặc thẻ căn cước
+          công dân, hộ chiếu); 02 bản chà số máy, số khung; bản sao chứng từ chuyển quyền sở hữu xe; chứng nhận đăng ký
+          xe, biển số xe (mất thì ghi rõ lý do trong giấy khai).
+        can_cu: >-
+          khoản 1, khoản 2 Điều 32 Thông tư 79/2024/TT-BCA; khoản 1 Điều 16 Thông tư 79/2024/TT-BCA, sửa đổi bởi
+          khoản 4 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {thu_hoi: [khong_lien_he]}
+        noi_dung: >-
+          Nếu anh/chị có chứng từ chuyển quyền sở hữu xe của chủ xe và của người bán cuối cùng: cơ quan đăng ký xe lập
+          biên bản xử phạt chủ xe (anh/chị ký với tư cách người chứng kiến), rồi cấp chứng nhận thu hồi trong
+          **02 ngày làm việc** kể từ khi nhận đủ hồ sơ.
+        can_cu: điểm a khoản 3 Điều 32 Thông tư 79/2024/TT-BCA
+      - khi: {thu_hoi: [khong_lien_he]}
+        noi_dung: >-
+          Nếu không có các chứng từ đó: cơ quan đăng ký xe cấp giấy hẹn cho phép sử dụng xe trong 30 ngày, gửi thông báo
+          cho chủ xe và niêm yết công khai. Sau **30 ngày** không có tranh chấp, khiếu kiện thì cấp chứng nhận thu hồi.
+        can_cu: điểm b khoản 3 Điều 32 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Bước 2. Anh/chị đăng ký sang tên"
+    dong:
+      - noi_dung: >-
+          Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú. Anh/chị phải
+          **đưa xe đến** để cán bộ kiểm tra.
+        can_cu: >-
+          khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư
+          51/2025/TT-BCA; khoản 2 Điều 6 Thông tư 79/2024/TT-BCA
+      - noi_dung: "Hồ sơ đăng ký sang tên gồm:"
+        can_cu: khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+      - khi: {dinh_danh: [co]}
+        cap: 2
+        noi_dung: >-
+          Giấy khai đăng ký xe: kê khai trên Cổng Dịch vụ công (hoặc ứng dụng VNeID) và ký số; không có chữ ký số thì
+          in giấy khai từ cổng, ký và ghi rõ họ tên;
+        can_cu: khoản 4 Điều 3, khoản 1 Điều 9 Thông tư 79/2024/TT-BCA
+      - khi: {dinh_danh: [chua]}
+        cap: 2
+        noi_dung: Giấy khai đăng ký xe, kê khai trực tiếp tại cơ quan đăng ký xe;
+        can_cu: khoản 3 Điều 9 Thông tư 79/2024/TT-BCA
+      - khi: {dinh_danh: [co]}
+        cap: 2
+        noi_dung: >-
+          Giấy tờ của anh/chị: tài khoản định danh điện tử mức độ 2 (dùng khi kê khai trên Cổng Dịch vụ công hoặc
+          VNeID), hoặc căn cước, thẻ căn cước công dân, hộ chiếu;
+        can_cu: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {dinh_danh: [chua]}
+        cap: 2
+        noi_dung: "Giấy tờ của anh/chị: căn cước hoặc thẻ căn cước công dân, hộ chiếu;"
+        can_cu: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {ben_giao: [ca_nhan]}
+        cap: 2
+        noi_dung: Chứng từ chuyển quyền sở hữu xe là văn bản mua bán, cho, tặng xe theo quy định của pháp luật;
+        can_cu: khoản 2 Điều 12, điểm c khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+      - khi: {ben_giao: [to_chuc]}
+        cap: 2
+        noi_dung: >-
+          Chứng từ chuyển quyền sở hữu xe là hóa đơn bán xe của cửa hàng, doanh nghiệp (dữ liệu hóa đơn điện tử; chưa
+          có dữ liệu điện tử thì mang hóa đơn giấy hoặc hóa đơn chuyển đổi từ hóa đơn điện tử);
+        can_cu: khoản 1 Điều 12, điểm b khoản 1 Điều 33, điểm c khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+      - cap: 2
+        noi_dung: >-
+          Chứng từ nộp lệ phí trước bạ xe (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy
+          nộp tiền vào ngân sách nhà nước);
+        can_cu: Điều 13, điểm d khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+      - cap: 2
+        noi_dung: Chứng nhận thu hồi chứng nhận đăng ký xe, biển số xe (kết quả của bước 1).
+        can_cu: điểm đ khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+      - noi_dung: "Các bước:"
+        can_cu: >-
+          khoản 2 Điều 17 Thông tư 79/2024/TT-BCA, điểm c sửa đổi bởi khoản 5 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {dinh_danh: [co]}
+        cap: 2
+        noi_dung: >-
+          Kê khai giấy khai trên Cổng Dịch vụ công (hoặc VNeID), rồi đưa xe đến cơ quan đăng ký xe để kiểm tra và nộp
+          giấy tờ;
+      - khi: {dinh_danh: [chua]}
+        cap: 2
+        noi_dung: Đến cơ quan đăng ký xe, kê khai giấy khai, đưa xe để kiểm tra và nộp giấy tờ;
+      - cap: 2
+        noi_dung: Nhận giấy hẹn, nộp lệ phí đăng ký xe và nhận biển số;
+      - cap: 2
+        noi_dung: >-
+          Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử
+          trên Cổng Dịch vụ công, VNeID, VNeTraffic.
+        can_cu: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Biển số cấp theo biển số định danh của anh/chị: chưa có biển định danh, hoặc biển định danh đang gắn cho xe
+          khác, thì được cấp biển mới; có biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó. Xe
+          đang đeo biển 3 số hoặc 4 số thì đổi sang biển định danh.
+        can_cu: điểm b khoản 2 Điều 14, khoản 2 Điều 17 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Thời hạn và lệ phí"
+    dong:
+      - noi_dung: >-
+          Cấp chứng nhận đăng ký xe khi sang tên: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp
+          xong lệ phí.
+        can_cu: >-
+          điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**.
+        can_cu: >-
+          điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Lệ phí cấp chứng nhận đăng ký xe kèm biển số khi sang tên xe mô tô: **70.000 đồng**/lần/xe, như nhau ở mọi
+          khu vực.
+        can_cu: điểm a khoản 4 Điều 4 và điểm 1.b mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - noi_dung: >-
+          Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ
+          sơ. Mức thu không có trong các văn bản trợ lý đang dùng.
+        can_cu: Điều 13, điểm d khoản 2 Điều 16 Thông tư 79/2024/TT-BCA
+
+luu_y:
+  - Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.
+  - "**Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ."

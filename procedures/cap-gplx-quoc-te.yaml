@@ -1,0 +1,214 @@
+# Thủ tục cấp giấy phép lái xe quốc tế: BẢN NHÁP do trợ lý soạn từ văn bản pháp luật, CHƯA được cán bộ PC08 duyệt.
+# Mỗi dòng ghi căn cứ (điều, khoản, văn bản). Chatflow tra bảng này theo lựa chọn của người dùng, không để model viết.
+# Sửa nội dung xong thì chạy lại build-procedure-chatflow.py / deploy để đưa lên app.
+
+ma: cap-gplx-quoc-te
+thu_tu: 5
+ten: Cấp giấy phép lái xe quốc tế
+pham_vi: >-
+  Cấp giấy phép lái xe quốc tế (IDP) theo Công ước Viên năm 1968 cho người có giấy phép lái xe quốc gia còn giá trị sử
+  dụng, do Việt Nam cấp hoặc do một nước là thành viên điều ước quốc tế mà Việt Nam là thành viên cấp. Không gồm đổi
+  giấy phép lái xe nước ngoài sang giấy phép Việt Nam.
+
+nhan_dien: >-
+  người hỏi muốn làm giấy phép lái xe quốc tế (bằng lái quốc tế, IDP) để lái xe ở nước ngoài, hỏi nói chung cần giấy
+  tờ gì, làm ở đâu, các bước làm thế nào, làm trực tuyến ra sao. Không gồm đổi giấy phép lái xe trong nước và đổi giấy
+  phép lái xe nước ngoài sang giấy phép Việt Nam
+cau_menu: Hướng dẫn cấp giấy phép lái xe quốc tế
+
+duyet:
+  trang_thai: nháp
+  nguoi_soan: trợ lý (AI), soạn ngày 13/12/2026
+  nguoi_duyet: null
+  ngay_duyet: null
+  ghi_chu_cho_nguoi_duyet:
+    - >-
+      Thời hạn cấp 2,5 ngày làm việc chỉ được ghi ở điểm c khoản 2 Điều 29 Thông tư 108/2026/TT-BCA (giấy phép nước
+      ngoài); khoản 1 (giấy phép Việt Nam) không ghi thời hạn. Thủ tục 3.000353 trên Cổng Dịch vụ công còn ghi 5 ngày làm
+      việc. Cần cán bộ ghi thời hạn thực tế.
+    - >-
+      Cổng Dịch vụ công còn ghi lệ phí 135.000 đồng khi nộp trực tiếp; bảng theo Thông tư 154/2025/TT-BTC (hiệu lực từ
+      01/01/2026) ghi một mức 115.000 đồng cho cấp giấy phép lái xe quốc tế.
+    - >-
+      Khoản 2 Điều 29 (giấy phép nước ngoài) chỉ mô tả cách nộp trực tiếp và không ghi nơi nộp; bảng hướng dẫn người dân
+      hỏi Phòng Cảnh sát giao thông trước khi nộp. Cần cán bộ ghi rõ.
+    - >-
+      Điểm b khoản 1 Điều 29 liệt kê hộ chiếu trong các giấy tờ xuất trình khi nộp trực tiếp, không tách người Việt Nam
+      và người nước ngoài; bảng ghi hộ chiếu cho mọi người nộp trực tiếp.
+
+nguon:
+  - Thông tư 108/2026/TT-BCA (sát hạch, cấp giấy phép lái xe; cấp, sử dụng giấy phép lái xe quốc tế), hiệu lực từ 01/7/2026
+  - Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15 (thời hạn giấy phép lái xe quốc tế)
+  - Thông tư 154/2025/TT-BTC (lệ phí cấp giấy phép lái xe quốc tế)
+  - Thủ tục 3.000353 trên Cổng Dịch vụ công quốc gia, tải ngày 12/12/2026
+
+lien_ket:
+  - ma: idp
+    nhan: Mở thủ tục cấp giấy phép lái xe quốc tế trên Cổng Dịch vụ công
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019d2bf7-bdae-722c-89a4-d9e6d20a86b1
+
+form:
+  tieu_de: Chọn trường hợp cấp giấy phép lái xe quốc tế
+  gioi_thieu: >-
+    Đây là thủ tục **cấp giấy phép lái xe quốc tế (IDP)**. Anh/chị chọn đúng trường hợp của mình, tôi sẽ liệt kê hồ sơ
+    cần chuẩn bị kèm căn cứ pháp lý.
+  hanh_dong:
+    - ma: xem_ho_so
+      nhan: Xem hồ sơ cần chuẩn bị
+      kieu: primary
+    - ma: hoi_khac
+      nhan: Tôi hỏi việc khác
+      kieu: default
+  cau_hoi:
+    - ma: gplx
+      hoi: Anh/chị đang có giấy phép lái xe quốc gia nào?
+      lua_chon:
+        - ma: viet_nam
+          nhan: Giấy phép lái xe do Việt Nam cấp, còn giá trị sử dụng
+        - ma: nuoc_ngoai
+          nhan: Giấy phép lái xe do nước ngoài cấp, còn giá trị sử dụng
+    - ma: quoc_tich
+      hoi: Anh/chị là
+      lua_chon:
+        - ma: nguoi_viet
+          nhan: Người Việt Nam
+        - ma: nguoi_nuoc_ngoai
+          nhan: Người nước ngoài có thẻ thường trú hoặc thẻ tạm trú tại Việt Nam
+    - ma: cach_nop
+      hoi: Anh/chị muốn nộp hồ sơ theo cách nào?
+      lua_chon:
+        - ma: truc_tuyen
+          nhan: Trực tuyến trên Cổng Dịch vụ công quốc gia
+        - ma: truc_tiep
+          nhan: Trực tiếp tại cơ quan Cảnh sát giao thông
+
+tra_loi:
+  - tieu_de: "Điều kiện và giá trị sử dụng"
+    dong:
+      - khi: {gplx: [viet_nam]}
+        noi_dung: >-
+          Người Việt Nam, người nước ngoài có giấy phép lái xe quốc gia do Việt Nam cấp còn giá trị sử dụng được cấp giấy
+          phép lái xe quốc tế (IDP). Hạng xe được điều khiển của IDP tương ứng với hạng của giấy phép lái xe quốc gia.
+        can_cu: khoản 1 Điều 29, Điều 28 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai]}
+        noi_dung: >-
+          Người Việt Nam, người nước ngoài có thẻ thường trú hoặc thẻ tạm trú tại Việt Nam, có giấy phép lái xe quốc gia
+          còn giá trị sử dụng do một nước là thành viên của điều ước quốc tế mà Việt Nam là thành viên cấp, được cấp IDP.
+        can_cu: khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - noi_dung: >-
+          IDP có thời hạn **không quá 03 năm** kể từ ngày cấp và phải phù hợp với thời hạn còn hiệu lực của giấy phép lái
+          xe quốc gia.
+        can_cu: điểm a khoản 8 Điều 57 Luật 36/2024/QH15
+      - noi_dung: >-
+          IDP do Việt Nam cấp **không có giá trị sử dụng trong lãnh thổ Việt Nam**: khi lái xe ở Việt Nam anh/chị vẫn dùng
+          giấy phép lái xe quốc gia.
+        can_cu: khoản 1 Điều 30 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Nơi nộp và cách nộp"
+    dong:
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tuyen]}
+        noi_dung: >-
+          Nộp **trực tuyến** trên Cổng Dịch vụ công quốc gia: kê khai theo hướng dẫn, chịu trách nhiệm về tính chính xác,
+          hợp pháp của nội dung kê khai, và nộp lệ phí qua chức năng thanh toán của Cổng.
+        can_cu: điểm a, điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tiep]}
+        noi_dung: >-
+          Nộp **trực tiếp** tại Cục Cảnh sát giao thông hoặc Phòng Cảnh sát giao thông, xuất trình giấy tờ ở mục dưới và
+          nộp lệ phí khi được tiếp nhận hồ sơ.
+        can_cu: điểm a, điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai], cach_nop: [truc_tiep]}
+        noi_dung: >-
+          Nộp **trực tiếp**, xuất trình giấy tờ ở mục dưới để đối chiếu và nộp lệ phí khi được tiếp nhận hồ sơ. Văn bản
+          không ghi nơi nộp cho trường hợp này; anh/chị hỏi Phòng Cảnh sát giao thông trước khi đến.
+        can_cu: điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai], cach_nop: [truc_tuyen]}
+        noi_dung: >-
+          Với giấy phép lái xe nước ngoài, văn bản chỉ mô tả cách nộp trực tiếp (xuất trình bản chính giấy phép để đối
+          chiếu); anh/chị hỏi Phòng Cảnh sát giao thông xem có nộp trực tuyến được không.
+        can_cu: điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - noi_dung: >-
+          IDP được in và trả tại Cục Cảnh sát giao thông, Phòng Cảnh sát giao thông hoặc qua bưu chính theo yêu cầu.
+        can_cu: điểm d khoản 1, điểm d khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Hồ sơ cần chuẩn bị"
+    dong:
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tuyen]}
+        noi_dung: >-
+          Nộp trực tuyến: kê khai thông tin theo hướng dẫn trên Cổng Dịch vụ công quốc gia (thông tin giấy phép lái xe
+          quốc gia do Việt Nam cấp).
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tiep]}
+        noi_dung: "Giấy tờ xuất trình khi nộp trực tiếp:"
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tiep]}
+        cap: 2
+        noi_dung: Bản chính giấy phép lái xe quốc gia do Việt Nam cấp;
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tiep]}
+        cap: 2
+        noi_dung: 01 ảnh chân dung, nền trắng, cỡ 3 cm x 4 cm (hoặc chụp ảnh tại nơi tiếp nhận);
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], cach_nop: [truc_tiep]}
+        cap: 2
+        noi_dung: Hộ chiếu;
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam], quoc_tich: [nguoi_nuoc_ngoai], cach_nop: [truc_tiep]}
+        cap: 2
+        noi_dung: Thẻ thường trú.
+        can_cu: điểm b khoản 1 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai]}
+        noi_dung: "Hồ sơ cấp IDP gồm:"
+        can_cu: điểm a khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai]}
+        cap: 2
+        noi_dung: >-
+          Bản dịch giấy phép lái xe nước ngoài ra tiếng Việt được bảo chứng chất lượng dịch thuật của cơ quan công chứng
+          hoặc Đại sứ quán, Lãnh sự quán tại Việt Nam mà người dịch làm việc, đóng dấu giáp lai với bản sao giấy phép lái
+          xe;
+        can_cu: điểm a khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai], quoc_tich: [nguoi_nuoc_ngoai]}
+        cap: 2
+        noi_dung: >-
+          Bản sao thẻ tạm trú hoặc thẻ thường trú (hoặc chứng minh thư ngoại giao, chứng minh thư công vụ);
+        can_cu: điểm a khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai]}
+        cap: 2
+        noi_dung: 01 ảnh chân dung, nền trắng, cỡ 3 cm x 4 cm;
+        can_cu: điểm a khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai], quoc_tich: [nguoi_viet]}
+        noi_dung: >-
+          Khi nộp trực tiếp, xuất trình bản chính giấy phép lái xe nước ngoài và hộ chiếu để đối chiếu.
+        can_cu: điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [nuoc_ngoai], quoc_tich: [nguoi_nuoc_ngoai]}
+        noi_dung: >-
+          Khi nộp trực tiếp, xuất trình bản chính giấy phép lái xe nước ngoài, hộ chiếu, thẻ thường trú hoặc thẻ tạm trú
+          để đối chiếu.
+        can_cu: điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - noi_dung: >-
+          Hồ sơ không hợp lệ thì cơ quan tiếp nhận thông báo nội dung cần bổ sung, sửa đổi trong 02 ngày làm việc kể từ
+          ngày tiếp nhận đề nghị.
+        can_cu: điểm b khoản 1, điểm b khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Thời hạn và lệ phí"
+    dong:
+      - khi: {gplx: [nuoc_ngoai]}
+        noi_dung: IDP được cấp trong **2,5 ngày làm việc** kể từ ngày nhận đủ hồ sơ hợp lệ.
+        can_cu: điểm c khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - khi: {gplx: [viet_nam]}
+        noi_dung: >-
+          Thời hạn cấp: văn bản chỉ ghi 2,5 ngày làm việc cho trường hợp dùng giấy phép nước ngoài; với giấy phép Việt Nam,
+          ngày trả kết quả ghi trên phiếu hẹn.
+        can_cu: điểm b khoản 1, điểm c khoản 2 Điều 29 Thông tư 108/2026/TT-BCA
+      - noi_dung: "Lệ phí cấp giấy phép lái xe quốc tế: **115.000 đồng**/lần."
+        can_cu: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC
+
+  - tieu_de: "Trường hợp không cấp"
+    dong:
+      - noi_dung: >-
+          Không cấp IDP khi giấy phép lái xe quốc gia bị tẩy xóa không còn đủ thông tin cần thiết, có sự khác biệt về nhận
+          diện, hoặc không do cơ quan có thẩm quyền cấp.
+        can_cu: điểm a, điểm b khoản 3 Điều 29 Thông tư 108/2026/TT-BCA
+
+luu_y:
+  - Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.
+  - "**Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ."

@@ -1,0 +1,277 @@
+# Thủ tục đổi, cấp lại giấy phép lái xe: BẢN NHÁP do trợ lý soạn từ văn bản pháp luật, CHƯA được cán bộ PC08 duyệt.
+# Mỗi dòng ghi căn cứ (điều, khoản, văn bản). Chatflow tra bảng này theo lựa chọn của người dùng, không để model viết.
+# Sửa nội dung xong thì chạy lại build-procedure-chatflow.py / deploy để đưa lên app.
+
+ma: doi-cap-lai-gplx
+thu_tu: 4
+ten: Đổi, cấp lại giấy phép lái xe
+pham_vi: >-
+  Đổi, cấp lại giấy phép lái xe do Việt Nam cấp: đổi khi sắp hết hạn, bị hỏng, sai thông tin, tích hợp giấy phép
+  không thời hạn với giấy phép có thời hạn; cấp lại khi bị mất; cấp lại giấy phép ô tô đã quá hạn (phải sát hạch lại).
+  Không gồm đổi giấy phép lái xe quân sự, giấy phép trong Công an nhân dân, giấy phép của nước ngoài và đổi xuống hạng
+  thấp hơn.
+
+nhan_dien: >-
+  người hỏi cần đổi hoặc cấp lại giấy phép lái xe (bằng lái xe, bằng lái): giấy phép sắp hết hạn, đã hết hạn, quá hạn
+  phải thi lại, bị mất, bị hỏng, ghi sai thông tin, muốn gộp, tích hợp bằng xe máy với bằng ô tô; hỏi nói chung cần
+  giấy tờ gì, làm ở đâu, làm trên VNeID thế nào. Không gồm giấy đăng ký xe, biển số, giấy phép lái xe quốc tế, đổi
+  giấy phép lái xe nước ngoài sang giấy phép Việt Nam và giấy phép lái xe quân sự
+cau_menu: Hướng dẫn đổi, cấp lại giấy phép lái xe
+
+duyet:
+  trang_thai: nháp
+  nguoi_soan: trợ lý (AI), soạn ngày 13/12/2026
+  nguoi_duyet: null
+  ngay_duyet: null
+  ghi_chu_cho_nguoi_duyet:
+    - >-
+      Giấy khám sức khỏe ghi là bắt buộc với mọi hạng vì điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA không miễn cho
+      hạng A1, A, B1 (Thông tư 12/2025/TT-BCA trước đây có miễn). Thủ tục 1.115978 trên Cổng Dịch vụ công cũng ghi giấy
+      khám sức khỏe. Cần cán bộ xác nhận.
+    - >-
+      Văn bản không ghi riêng trường hợp giấy phép ô tô đã quá hạn dưới 30 ngày: khoản 1 Điều 21 chỉ cho đổi "trước khi
+      hết hạn", khoản 2 Điều 19 bắt đầu từ "đủ 30 ngày". Bảng hướng dẫn người dân hỏi Phòng Cảnh sát giao thông; cần cán
+      bộ ghi cách giải quyết thực tế.
+    - >-
+      Hồ sơ sát hạch lại (giấy phép quá hạn) nộp theo khoản 1 Điều 9: trực tuyến, hoặc trực tiếp tại Phòng Cảnh sát giao
+      thông khi hệ thống lỗi. Văn bản không ghi cách nộp cho người chưa có định danh điện tử mức độ 2; cần cán bộ ghi rõ.
+    - >-
+      Phí sát hạch chỉ ghi các nội dung khoản 2 Điều 19 yêu cầu (lý thuyết, thực hành trong hình, trên đường); bảng
+      không ghi phí sát hạch bằng phần mềm mô phỏng.
+
+nguon:
+  - Thông tư 108/2026/TT-BCA (sát hạch, cấp giấy phép lái xe), hiệu lực từ 01/7/2026
+  - Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15 (thời hạn giấy phép lái xe)
+  - Thông tư 154/2025/TT-BTC (phí sát hạch, lệ phí cấp giấy phép lái xe)
+  - Thủ tục 1.115978 trên Cổng Dịch vụ công quốc gia, tải ngày 12/12/2026
+
+lien_ket:
+  - ma: doi_gplx
+    nhan: Mở thủ tục đổi, cấp lại giấy phép lái xe trên Cổng Dịch vụ công
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f9217-74e4-73e4-a228-bb4a73425e67
+
+form:
+  tieu_de: Chọn trường hợp đổi, cấp lại giấy phép lái xe
+  gioi_thieu: >-
+    Đây là thủ tục **đổi, cấp lại giấy phép lái xe** do Việt Nam cấp. Anh/chị chọn đúng trường hợp của mình, tôi sẽ
+    liệt kê hồ sơ cần chuẩn bị kèm căn cứ pháp lý.
+  hanh_dong:
+    - ma: xem_ho_so
+      nhan: Xem hồ sơ cần chuẩn bị
+      kieu: primary
+    - ma: hoi_khac
+      nhan: Tôi hỏi việc khác
+      kieu: default
+  cau_hoi:
+    - ma: tinh_trang
+      hoi: Giấy phép lái xe của anh/chị đang thế nào?
+      lua_chon:
+        - ma: con_han
+          nhan: Còn hạn hoặc sắp hết hạn, muốn đổi giấy phép mới
+        - ma: hong
+          nhan: Bị hỏng, không còn sử dụng được
+        - ma: sai_thong_tin
+          nhan: Ngày sinh, họ tên hoặc quốc tịch ghi sai so với căn cước, hộ chiếu
+        - ma: tich_hop
+          nhan: Muốn tích hợp giấy phép không thời hạn (xe máy) với giấy phép có thời hạn (ô tô)
+        - ma: mat
+          nhan: Bị mất, giấy phép vẫn còn thời hạn
+        - ma: qua_han_duoi_30_ngay
+          nhan: Giấy phép ô tô đã quá hạn dưới 30 ngày
+        - ma: qua_han_duoi_1_nam
+          nhan: Giấy phép ô tô đã quá hạn từ 30 ngày đến dưới 1 năm (kể cả bị mất)
+        - ma: qua_han_tren_1_nam
+          nhan: Giấy phép ô tô đã quá hạn từ 1 năm trở lên (kể cả bị mất)
+    - ma: quoc_tich
+      hoi: Anh/chị là
+      lua_chon:
+        - ma: viet_trong_nuoc
+          nhan: Người Việt Nam ở trong nước
+        - ma: viet_dinh_cu
+          nhan: Người Việt Nam định cư ở nước ngoài
+        - ma: nuoc_ngoai
+          nhan: Người nước ngoài
+    - ma: dinh_danh
+      hoi: Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa?
+      lua_chon:
+        - ma: co
+          nhan: Đã có
+        - ma: chua
+          nhan: Chưa có
+
+tra_loi:
+  - tieu_de: "Trường hợp của anh/chị"
+    dong:
+      - khi: {tinh_trang: [con_han]}
+        noi_dung: >-
+          Người có giấy phép lái xe do Việt Nam cấp được đổi giấy phép **trước khi hết hạn** nếu có nhu cầu.
+        can_cu: điểm b khoản 1 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han]}
+        noi_dung: >-
+          Thời hạn giấy phép lái xe: hạng A1, A, B1 không thời hạn; hạng B và C1 có thời hạn 10 năm; hạng C, D1, D2, D,
+          BE, C1E, CE, D1E, D2E và DE có thời hạn 05 năm, kể từ ngày cấp.
+        can_cu: khoản 5 Điều 57 Luật 36/2024/QH15
+      - khi: {tinh_trang: [hong]}
+        noi_dung: Giấy phép lái xe bị hỏng, không còn sử dụng được thì được đổi.
+        can_cu: điểm a khoản 1 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [sai_thong_tin]}
+        noi_dung: >-
+          Ngày, tháng, năm sinh, họ, tên, tên đệm, quốc tịch ghi trên giấy phép sai lệch với căn cước công dân, căn cước
+          hoặc hộ chiếu thì được đổi giấy phép mới đúng với thông tin trên giấy tờ đó.
+        can_cu: điểm c khoản 1 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [tich_hop]}
+        noi_dung: Người có nhu cầu tích hợp giấy phép không thời hạn với giấy phép có thời hạn thì làm thủ tục đổi.
+        can_cu: điểm d khoản 1 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [mat]}
+        noi_dung: >-
+          Giấy phép còn thời hạn mà bị mất thì được cấp lại; hồ sơ và các bước như đổi giấy phép lái xe.
+        can_cu: khoản 1 Điều 20 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay]}
+        noi_dung: >-
+          Văn bản chỉ cho đổi giấy phép trước khi hết hạn, và chỉ quy định sát hạch lại khi giấy phép quá hạn từ đủ 30
+          ngày trở lên; trường hợp quá hạn dưới 30 ngày không được ghi riêng. Anh/chị hỏi Phòng Cảnh sát giao thông nơi
+          nộp hồ sơ để được hướng dẫn.
+        can_cu: điểm b khoản 1 Điều 21, điểm a khoản 2 Điều 19 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_1_nam]}
+        noi_dung: >-
+          Giấy phép ô tô quá hạn từ đủ 30 ngày đến dưới 01 năm (tính đến khi nộp đủ hồ sơ hợp lệ) thì không đổi được mà
+          phải **sát hạch lý thuyết** để được cấp giấy phép lái xe.
+        can_cu: điểm a khoản 2 Điều 19 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_tren_1_nam]}
+        noi_dung: >-
+          Giấy phép ô tô quá hạn từ đủ 01 năm trở lên thì không đổi được mà phải **sát hạch lý thuyết, thực hành lái xe
+          trong hình và trên đường** để được cấp giấy phép lái xe.
+        can_cu: điểm a khoản 2 Điều 19 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        noi_dung: >-
+          Giấy phép phải có tên trong hệ thống thông tin giấy phép lái xe của Cục Cảnh sát giao thông hoặc bảng kê danh
+          sách cấp giấy phép lái xe (sổ quản lý). Cần ôn tập thì đăng ký với cơ sở đào tạo lái xe hoặc trung tâm sát hạch;
+          sát hạch không đạt thì đăng ký với Phòng Cảnh sát giao thông để sát hạch lại.
+        can_cu: điểm a, điểm b, điểm c khoản 2 Điều 19 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Nơi nộp và cách nộp"
+    dong:
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat], dinh_danh: [co]}
+        noi_dung: >-
+          Nộp hồ sơ **trực tuyến** trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID hoặc các ứng dụng của Công an nhân
+          dân, kê khai theo hướng dẫn và nộp lệ phí.
+        can_cu: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat], dinh_danh: [co]}
+        noi_dung: >-
+          Nếu giấy phép chưa có dữ liệu trong hệ thống thông tin giấy phép lái xe, hoặc Cổng Dịch vụ công bị lỗi, thì
+          nộp trực tiếp như người chưa có định danh điện tử.
+        can_cu: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat], dinh_danh: [chua]}
+        noi_dung: >-
+          Chưa có định danh điện tử mức độ 2 thì nộp hồ sơ **trực tiếp** tại Công an cấp xã nơi bố trí điểm tiếp nhận
+          hoặc Phòng Cảnh sát giao thông; chụp ảnh tại chỗ hoặc gửi 01 ảnh chân dung nền trắng cỡ 3 cm x 4 cm (hoặc dùng
+          ảnh từ dữ liệu căn cước), và nộp lệ phí.
+        can_cu: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        noi_dung: >-
+          Hồ sơ đề nghị sát hạch nộp **trực tuyến** trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID hoặc các ứng dụng của
+          Công an nhân dân, trước kỳ sát hạch ít nhất 07 ngày làm việc; hệ thống bị lỗi thì nộp trực tiếp tại Phòng Cảnh
+          sát giao thông.
+        can_cu: điểm a, điểm b khoản 1 Điều 9, khoản 3 Điều 16 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam], dinh_danh: [chua]}
+        noi_dung: >-
+          Văn bản không ghi cách nộp cho người chưa có định danh điện tử mức độ 2; anh/chị hỏi Phòng Cảnh sát giao thông
+          để được hướng dẫn.
+        can_cu: khoản 1 Điều 9 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Hồ sơ cần chuẩn bị"
+    dong:
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop]}
+        noi_dung: "Hồ sơ đổi giấy phép lái xe gồm:"
+        can_cu: khoản 2 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [mat]}
+        noi_dung: "Hồ sơ cấp lại giấy phép lái xe gồm:"
+        can_cu: khoản 1 Điều 20, khoản 2 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat]}
+        cap: 2
+        noi_dung: >-
+          Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; không dùng được bản điện tử do lỗi kỹ thuật thì
+          dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn cấp);
+        can_cu: điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat], quoc_tich: [viet_dinh_cu, nuoc_ngoai]}
+        cap: 2
+        noi_dung: Hộ chiếu còn thời hạn sử dụng;
+        can_cu: điểm b khoản 2 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [sai_thong_tin]}
+        cap: 2
+        noi_dung: Giấy tờ thể hiện thông tin đúng để đối chiếu (căn cước công dân, căn cước hoặc hộ chiếu);
+        can_cu: điểm c khoản 1, điểm c khoản 2 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat]}
+        noi_dung: >-
+          Cơ quan tiếp nhận tra cứu thông tin giấy phép lái xe trong hệ thống; chưa có thông tin thì xác minh. Hồ sơ chưa
+          đúng thì được hướng dẫn bổ sung trong 02 ngày làm việc kể từ ngày nhận hồ sơ.
+        can_cu: điểm b khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        noi_dung: "Hồ sơ đề nghị sát hạch khi giấy phép quá hạn gồm:"
+        can_cu: khoản 3 Điều 16 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        cap: 2
+        noi_dung: Bản sao giấy phép lái xe (giấy phép bị mất thì cung cấp thông tin về giấy phép);
+        can_cu: điểm a khoản 3 Điều 16 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        cap: 2
+        noi_dung: >-
+          Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; hệ thống bị lỗi thì dùng bản giấy do cơ sở khám
+          bệnh, chữa bệnh đủ tiêu chuẩn cấp);
+        can_cu: điểm d khoản 3 Điều 16 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam], quoc_tich: [nuoc_ngoai]}
+        cap: 2
+        noi_dung: >-
+          Bản sao hoặc bản sao điện tử một trong các giấy tờ: chứng minh thư ngoại giao, chứng minh thư công vụ, thị thực
+          hoặc thẻ tạm trú còn thời hạn từ 90 ngày trở lên, thẻ thường trú còn giá trị.
+        can_cu: điểm b khoản 3 Điều 16 Thông tư 108/2026/TT-BCA
+
+  - tieu_de: "Thời hạn, nhận kết quả và lệ phí"
+    dong:
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat]}
+        noi_dung: >-
+          Giấy phép lái xe được cấp và tích hợp trên VNeID hoặc ứng dụng của Công an nhân dân trong **01 ngày** kể từ khi
+          nhận đủ hồ sơ hợp lệ; cần bản in thì được in và trả trong **2,5 ngày làm việc**.
+        can_cu: điểm c khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop, mat]}
+        noi_dung: >-
+          Nhận giấy phép tại Phòng Cảnh sát giao thông, Công an cấp xã nơi bố trí điểm tiếp nhận, hoặc qua bưu chính.
+        can_cu: điểm d khoản 3 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        noi_dung: >-
+          Đạt sát hạch thì giấy phép lái xe điện tử được cấp trong 02 giờ kể từ khi kết thúc kỳ sát hạch; cần bản in
+          vật liệu PET thì được in và trả trong 3,5 ngày làm việc.
+        can_cu: khoản 1 Điều 19 Thông tư 108/2026/TT-BCA
+      - noi_dung: "Lệ phí cấp, đổi, cấp lại giấy phép lái xe: **115.000 đồng**/lần."
+        can_cu: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC
+      - khi: {tinh_trang: [qua_han_duoi_1_nam]}
+        noi_dung: "Phí sát hạch lý thuyết lái xe ô tô: **100.000 đồng**/lần."
+        can_cu: Điều 3 và điểm b mục 1 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC
+      - khi: {tinh_trang: [qua_han_tren_1_nam]}
+        noi_dung: >-
+          Phí sát hạch lái xe ô tô (mỗi lần): lý thuyết **100.000 đồng**, thực hành trong hình **350.000 đồng**, thực hành
+          trên đường giao thông **80.000 đồng**.
+        can_cu: Điều 3 và điểm b mục 1 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC
+
+  - tieu_de: "Trường hợp không giải quyết"
+    dong:
+      - khi: {tinh_trang: [con_han, hong, sai_thong_tin, tich_hop]}
+        noi_dung: >-
+          Không đổi giấy phép khi: không còn giấy phép đã cấp và thông tin giấy phép không có trong hệ thống của Cục Cảnh
+          sát giao thông hoặc sổ quản lý; hoặc người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu
+          cầu xử lý vi phạm hành chính.
+        can_cu: điểm đ khoản 1 Điều 21 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [mat]}
+        noi_dung: >-
+          Không cấp lại khi: thông tin giấy phép không có trong hệ thống của Cục Cảnh sát giao thông hoặc sổ quản lý;
+          hoặc người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu cầu xử lý vi phạm hành chính.
+        can_cu: khoản 2 Điều 20 Thông tư 108/2026/TT-BCA
+      - khi: {tinh_trang: [qua_han_duoi_30_ngay, qua_han_duoi_1_nam, qua_han_tren_1_nam]}
+        noi_dung: >-
+          Chưa sát hạch cho người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu cầu xử lý vi phạm
+          hành chính.
+        can_cu: khoản 3 Điều 19 Thông tư 108/2026/TT-BCA
+
+luu_y:
+  - Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.
+  - "**Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ."

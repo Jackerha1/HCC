@@ -1,0 +1,283 @@
+# Thủ tục đổi, cấp lại chứng nhận đăng ký xe, biển số xe: BẢN NHÁP do trợ lý soạn từ văn bản pháp luật, CHƯA được
+# cán bộ PC08 duyệt. Mỗi dòng ghi căn cứ (điều, khoản, văn bản). Chatflow tra bảng này theo lựa chọn của người dùng,
+# không để model viết. Sửa nội dung xong thì chạy lại build-procedure-chatflow.py / deploy để đưa lên app.
+
+ma: doi-cap-lai-dang-ky-xe
+thu_tu: 3
+ten: Đổi, cấp lại chứng nhận đăng ký xe, biển số xe
+pham_vi: >-
+  Đổi hoặc cấp lại chứng nhận đăng ký xe, biển số xe của xe máy, ô tô đã đăng ký, chủ xe là cá nhân người Việt Nam:
+  cấp lại khi mất; đổi khi mờ, hỏng, thay đổi tên chủ xe, số định danh, địa chỉ, đổi đăng ký và biển số cũ sang mẫu
+  mới, xe cải tạo hoặc đổi màu sơn. Không gồm đổi biển số nền trắng sang nền vàng (kinh doanh vận tải) và ngược lại,
+  chứng nhận đăng ký hết thời hạn sử dụng, xe của tổ chức, của người nước ngoài.
+
+nhan_dien: >-
+  người hỏi cần đổi hoặc cấp lại chứng nhận đăng ký xe (giấy đăng ký xe, cà vẹt) hoặc biển số của xe đã đăng ký: bị
+  mất, bị mờ, hỏng, đổi biển 3 số, 4 số sang biển định danh, đổi biển ngắn sang biển dài, đổi tên chủ xe, đổi địa chỉ,
+  xe cải tạo, đổi màu sơn; hỏi nói chung cần giấy tờ gì, các bước làm thế nào. Không gồm giấy phép lái xe (bằng lái)
+cau_menu: Hướng dẫn đổi, cấp lại đăng ký xe, biển số xe
+
+duyet:
+  trang_thai: nháp
+  nguoi_soan: trợ lý (AI), soạn ngày 13/12/2026
+  nguoi_duyet: null
+  ngay_duyet: null
+  ghi_chu_cho_nguoi_duyet:
+    - >-
+      Thông tư 79/2024/TT-BCA không ghi các trường hợp được cấp lại; form ghi "bị mất" theo cách hiểu thông thường. Cần
+      cán bộ xác nhận.
+    - >-
+      Lệ phí lấy từ mục II Biểu mức thu của Thông tư 155/2025/TT-BTC, áp cho đổi, cấp lại theo điểm b khoản 4 Điều 4.
+      Tên mục II chỉ ghi "Đổi"; bảng hiểu cấp lại cũng thu theo mục này, và cấp lại biển số thu theo dòng "Cấp đổi biển
+      số xe". Biểu mức thu được chép tay từ bản scan, cần đối chiếu bản PDF trong "HCC/Docs đăng ký xe/".
+    - >-
+      Bảng ghi người chưa có định danh điện tử mức độ 2 thì kê khai trực tiếp tại cơ quan đăng ký xe, vì kê khai trên
+      cổng dịch vụ công cần đăng nhập (khoản 1 Điều 9). Cần cán bộ xác nhận cách hướng dẫn này.
+    - >-
+      Văn bản không ghi giấy tờ thêm cho trường hợp chỉ đổi màu sơn (khoản 4 Điều 19 chỉ ghi các trường hợp cải tạo).
+
+nguon:
+  - Thông tư 79/2024/TT-BCA, sửa đổi bởi Thông tư 13/2025/TT-BCA, Thông tư 51/2025/TT-BCA, Thông tư 62/2026/TT-BCA
+  - Thông tư 155/2025/TT-BTC (lệ phí đăng ký, cấp biển)
+  - Thủ tục 1.115970 trên Cổng Dịch vụ công quốc gia (Quyết định 4685/QĐ-BCA-C08), tải ngày 12/12/2026
+
+lien_ket:
+  - ma: dang_ky
+    nhan: Mở thủ tục đăng ký xe trên Cổng Dịch vụ công
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5
+
+form:
+  tieu_de: Chọn trường hợp đổi, cấp lại đăng ký xe, biển số xe
+  gioi_thieu: >-
+    Đây là thủ tục **đổi, cấp lại chứng nhận đăng ký xe, biển số xe**. Anh/chị chọn đúng trường hợp của mình, tôi sẽ
+    liệt kê hồ sơ cần chuẩn bị kèm căn cứ pháp lý.
+  hanh_dong:
+    - ma: xem_ho_so
+      nhan: Xem hồ sơ cần chuẩn bị
+      kieu: primary
+    - ma: hoi_khac
+      nhan: Tôi hỏi việc khác
+      kieu: default
+  cau_hoi:
+    - ma: viec_can_lam
+      hoi: Anh/chị cần làm gì?
+      lua_chon:
+        - ma: cap_lai_dang_ky
+          nhan: Cấp lại chứng nhận đăng ký xe (bị mất)
+        - ma: cap_lai_bien
+          nhan: Cấp lại biển số xe (bị mất)
+        - ma: doi_mo_hong
+          nhan: Đổi vì chứng nhận đăng ký hoặc biển số bị mờ, hỏng
+        - ma: doi_thong_tin
+          nhan: Đổi vì thay đổi tên chủ xe hoặc số định danh
+        - ma: doi_dia_chi
+          nhan: Đổi chứng nhận đăng ký theo địa chỉ mới
+        - ma: doi_bien_cu
+          nhan: Đổi biển 3 số, 4 số hoặc đăng ký cũ sang mẫu mới; đổi biển ngắn sang biển dài hoặc ngược lại
+        - ma: doi_cai_tao
+          nhan: Đổi vì xe cải tạo hoặc thay đổi màu sơn
+    - ma: loai_xe
+      hoi: Xe của anh/chị là loại nào?
+      lua_chon:
+        - ma: xe_may
+          nhan: Xe máy (xe mô tô, xe gắn máy, kể cả xe máy điện)
+        - ma: o_to
+          nhan: Ô tô
+    - ma: dinh_danh
+      hoi: Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa?
+      lua_chon:
+        - ma: co
+          nhan: Đã có
+        - ma: chua
+          nhan: Chưa có
+
+tra_loi:
+  - tieu_de: "Nơi làm và cách làm"
+    dong:
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [co]}
+        noi_dung: >-
+          Làm trực tuyến toàn trình trên Cổng Dịch vụ công: kê khai giấy khai đăng ký xe, chọn hình thức nhận kết quả,
+          rồi gửi **bản chà số máy, số khung** của xe qua bưu chính công ích cho cơ quan đăng ký xe. Anh/chị không phải
+          đến cơ quan đăng ký xe.
+        can_cu: điểm a khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [co]}
+        noi_dung: >-
+          Hồ sơ hợp lệ thì cơ quan đăng ký xe gửi thông báo để anh/chị nộp lệ phí đăng ký xe và phí bưu chính trên Cổng
+          Dịch vụ công, rồi nhận kết quả theo hình thức đã chọn.
+        can_cu: điểm b, điểm c khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien]}
+        noi_dung: >-
+          Xe đang đeo biển 3 số hoặc 4 số thì không làm trực tuyến toàn trình được: làm tại cơ quan đăng ký xe, và được
+          cấp sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó).
+        can_cu: khoản 1, khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [chua]}
+        noi_dung: >-
+          Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú.
+        can_cu: >-
+          khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư
+          51/2025/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [chua]}
+        noi_dung: >-
+          Chưa có định danh điện tử mức độ 2 thì kê khai giấy khai đăng ký xe trực tiếp tại cơ quan đăng ký xe, rồi nộp
+          hồ sơ và lệ phí.
+        can_cu: >-
+          khoản 3 Điều 9 Thông tư 79/2024/TT-BCA; điểm a khoản 2 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7
+          Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao]}
+        noi_dung: >-
+          Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú.
+        can_cu: >-
+          khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư
+          51/2025/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao], dinh_danh: [co]}
+        noi_dung: >-
+          Kê khai giấy khai đăng ký xe trên Cổng Dịch vụ công và ký số (không có chữ ký số thì in giấy khai từ cổng, ký
+          và ghi rõ họ tên), rồi nộp hồ sơ và lệ phí tại cơ quan đăng ký xe.
+        can_cu: khoản 1 Điều 9, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao], dinh_danh: [chua]}
+        noi_dung: Kê khai giấy khai đăng ký xe trực tiếp tại cơ quan đăng ký xe, rồi nộp hồ sơ và lệ phí.
+        can_cu: khoản 3 Điều 9, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_cai_tao]}
+        noi_dung: Xe cải tạo, thay đổi màu sơn thì anh/chị phải **mang xe đến** để cán bộ kiểm tra.
+        can_cu: khoản 2 Điều 6, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_thong_tin, doi_cai_tao]}
+        noi_dung: >-
+          Thời hạn: trong **30 ngày** kể từ ngày thay đổi tên chủ xe, số định danh, hoặc kể từ ngày được cấp giấy chứng
+          nhận an toàn kỹ thuật và bảo vệ môi trường xe cải tạo, chủ xe phải làm thủ tục đổi.
+        can_cu: khoản 4 Điều 6 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_dia_chi]}
+        noi_dung: >-
+          Địa chỉ mới vẫn trong phạm vi của cơ quan đăng ký xe đang quản lý hồ sơ xe: làm thủ tục đổi tại cơ quan đó.
+        can_cu: khoản 4 Điều 18, khoản 1 Điều 20 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_dia_chi]}
+        noi_dung: >-
+          Địa chỉ mới ngoài phạm vi của cơ quan đã cấp chứng nhận đăng ký xe: trước hết nộp chứng nhận đăng ký xe và đơn
+          đề nghị xác nhận hồ sơ xe (mẫu ĐKX13) cho cơ quan đang quản lý hồ sơ xe để được cấp giấy xác nhận hồ sơ xe; sau
+          đó kê khai giấy khai đăng ký xe và nộp giấy xác nhận hồ sơ xe (mẫu ĐKX14) cho cơ quan đăng ký xe nơi ở mới.
+        can_cu: khoản 3 Điều 20, điểm đ khoản 4 Điều 19 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Hồ sơ cần chuẩn bị"
+    dong:
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [co]}
+        noi_dung: >-
+          Hồ sơ trực tuyến: giấy khai đăng ký xe kê khai trên Cổng Dịch vụ công và bản chà số máy, số khung gửi qua bưu
+          chính công ích.
+        can_cu: điểm a khoản 1 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [chua]}
+        noi_dung: "Hồ sơ cấp lại gồm:"
+        can_cu: điểm a khoản 2 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao]}
+        noi_dung: "Hồ sơ đổi gồm:"
+        can_cu: Điều 19 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [chua]}
+        cap: 2
+        noi_dung: Giấy khai đăng ký xe;
+        can_cu: khoản 1 Điều 19 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao]}
+        cap: 2
+        noi_dung: Giấy khai đăng ký xe;
+        can_cu: khoản 1 Điều 19 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien], dinh_danh: [chua]}
+        cap: 2
+        noi_dung: "Giấy tờ của chủ xe: căn cước hoặc thẻ căn cước công dân, hộ chiếu;"
+        can_cu: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao], dinh_danh: [chua]}
+        cap: 2
+        noi_dung: "Giấy tờ của chủ xe: căn cước hoặc thẻ căn cước công dân, hộ chiếu;"
+        can_cu: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao], dinh_danh: [co]}
+        cap: 2
+        noi_dung: >-
+          Giấy tờ của chủ xe: tài khoản định danh điện tử mức độ 2 (dùng khi kê khai trên Cổng Dịch vụ công), hoặc căn
+          cước, thẻ căn cước công dân, hộ chiếu;
+        can_cu: khoản 2 Điều 19, khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao]}
+        cap: 2
+        noi_dung: Chứng nhận đăng ký xe (khi đổi chứng nhận đăng ký) hoặc biển số xe (khi đổi biển số);
+        can_cu: khoản 3 Điều 19 Thông tư 79/2024/TT-BCA
+      - khi: {viec_can_lam: [doi_cai_tao]}
+        cap: 2
+        noi_dung: >-
+          Xe cải tạo thay tổng thành máy, tổng thành khung: thêm chứng nhận nguồn gốc, chứng từ nộp lệ phí trước bạ,
+          chứng từ chuyển quyền sở hữu của tổng thành đó (tổng thành không cùng kiểu loại thì thêm giấy chứng nhận an toàn
+          kỹ thuật và bảo vệ môi trường xe cải tạo); thay tổng thành máy lấy từ xe đã đăng ký thì thêm chứng nhận thu hồi
+          đăng ký, biển số của xe có tổng thành đó; cải tạo thay đổi kiểu loại xe thì thêm giấy chứng nhận an toàn kỹ
+          thuật và bảo vệ môi trường xe cải tạo. Văn bản không ghi giấy tờ thêm khi chỉ thay đổi màu sơn.
+        can_cu: điểm a, điểm b, điểm c khoản 4 Điều 19 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Kết quả và biển số"
+    dong:
+      - khi: {viec_can_lam: [cap_lai_dang_ky, cap_lai_bien]}
+        noi_dung: >-
+          Cấp lại giữ nguyên biển số định danh; chứng nhận đăng ký xe cấp lại ghi rõ lần cấp lại.
+        can_cu: khoản 3 Điều 21 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_thong_tin, doi_dia_chi, doi_bien_cu, doi_cai_tao]}
+        noi_dung: >-
+          Đổi chứng nhận đăng ký xe, biển số giữ nguyên biển số định danh; xe đang đeo biển 3 số hoặc 4 số thì được cấp
+          sang biển số định danh (nộp lại chứng nhận đăng ký xe, biển 3 số hoặc 4 số đó).
+        can_cu: khoản 2 Điều 20 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 6 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử
+          trên Cổng Dịch vụ công, VNeID, VNeTraffic.
+        can_cu: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA
+
+  - tieu_de: "Thời hạn và lệ phí"
+    dong:
+      - khi: {viec_can_lam: [cap_lai_dang_ky]}
+        noi_dung: >-
+          Cấp lại chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ
+          phí.
+        can_cu: >-
+          điểm b khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_bien]}
+        noi_dung: "Cấp lại biển số xe: không quá **07 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí."
+        can_cu: >-
+          điểm c khoản 2 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [doi_thong_tin, doi_dia_chi, doi_cai_tao]}
+        noi_dung: >-
+          Đổi chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí.
+        can_cu: >-
+          điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {viec_can_lam: [doi_mo_hong, doi_bien_cu]}
+        noi_dung: >-
+          Đổi chứng nhận đăng ký xe: không quá **02 ngày làm việc**; đổi biển số xe: không quá **07 ngày làm việc**, kể
+          từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí.
+        can_cu: >-
+          điểm a khoản 1, điểm b khoản 2 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư
+          62/2026/TT-BCA
+      - khi: {viec_can_lam: [cap_lai_dang_ky, doi_thong_tin, doi_dia_chi, doi_cai_tao], loai_xe: [xe_may]}
+        noi_dung: >-
+          Lệ phí đổi, cấp lại chứng nhận đăng ký xe không kèm biển số: **35.000 đồng**; nếu được cấp kèm biển số (xe
+          đang đeo biển 3 số, 4 số chuyển sang biển định danh): **70.000 đồng**. Như nhau ở mọi khu vực.
+        can_cu: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [cap_lai_dang_ky, doi_thong_tin, doi_dia_chi, doi_cai_tao], loai_xe: [o_to]}
+        noi_dung: >-
+          Lệ phí đổi, cấp lại chứng nhận đăng ký xe không kèm biển số: **35.000 đồng**; nếu được cấp kèm biển số (xe
+          đang đeo biển 3 số, 4 số chuyển sang biển định danh): **105.000 đồng**. Như nhau ở mọi khu vực.
+        can_cu: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [cap_lai_bien], loai_xe: [xe_may]}
+        noi_dung: "Lệ phí cấp biển số xe mô tô: **50.000 đồng**, như nhau ở mọi khu vực."
+        can_cu: điểm b khoản 4 Điều 4 và điểm 3 mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [cap_lai_bien], loai_xe: [o_to]}
+        noi_dung: "Lệ phí cấp biển số xe ô tô: **100.000 đồng**, như nhau ở mọi khu vực."
+        can_cu: điểm b khoản 4 Điều 4 và điểm 3 mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [doi_mo_hong], loai_xe: [xe_may]}
+        noi_dung: >-
+          Lệ phí: đổi chứng nhận đăng ký không kèm biển số **35.000 đồng**; đổi biển số **50.000 đồng**; đổi chứng nhận
+          đăng ký kèm biển số **70.000 đồng**. Như nhau ở mọi khu vực.
+        can_cu: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [doi_mo_hong], loai_xe: [o_to]}
+        noi_dung: >-
+          Lệ phí: đổi chứng nhận đăng ký không kèm biển số **35.000 đồng**; đổi biển số **100.000 đồng**; đổi chứng nhận
+          đăng ký kèm biển số **105.000 đồng**. Như nhau ở mọi khu vực.
+        can_cu: điểm b khoản 4 Điều 4 và mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [doi_bien_cu], loai_xe: [xe_may]}
+        noi_dung: "Lệ phí đổi chứng nhận đăng ký xe kèm biển số xe mô tô: **70.000 đồng**, như nhau ở mọi khu vực."
+        can_cu: điểm b khoản 4 Điều 4 và điểm 1 mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {viec_can_lam: [doi_bien_cu], loai_xe: [o_to]}
+        noi_dung: "Lệ phí đổi chứng nhận đăng ký xe kèm biển số xe ô tô: **105.000 đồng**, như nhau ở mọi khu vực."
+        can_cu: điểm b khoản 4 Điều 4 và điểm 1 mục II Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+
+luu_y:
+  - Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.
+  - "**Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ."

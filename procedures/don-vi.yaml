@@ -1,0 +1,6 @@
+# Thông tin đơn vị, dùng ở menu dự phòng (khi model lỗi) và cuối câu trả lời của mọi thủ tục.
+# Không tự điền: chờ PC08 cung cấp.
+ten: "[PC08 điền: tên đơn vị]"
+dia_chi: "[PC08 điền]"
+dien_thoai: "[PC08 điền]"
+gio_lam_viec: "[PC08 điền]"

@@ -1,0 +1,247 @@
+# Thủ tục đăng ký xe lần đầu: BẢN NHÁP do trợ lý soạn từ văn bản pháp luật, CHƯA được cán bộ PC08 duyệt.
+# Mỗi dòng ghi căn cứ (điều, khoản, văn bản). Chatflow tra bảng này theo lựa chọn của người dùng, không để model viết.
+# Sửa nội dung xong thì chạy lại build-procedure-chatflow.py / deploy để đưa lên app.
+
+ma: dang-ky-xe-lan-dau
+thu_tu: 2
+ten: Đăng ký xe lần đầu
+pham_vi: >-
+  Cấp mới chứng nhận đăng ký xe, biển số xe cho xe mới mua của cá nhân người Việt Nam: xe máy (xe mô tô, xe gắn
+  máy, kể cả xe máy điện) hoặc ô tô, xe sản xuất, lắp ráp trong nước hoặc nhập khẩu. Không gồm xe của tổ chức, của
+  người nước ngoài, xe có nguồn gốc tịch thu, xe gắn biển số trúng đấu giá và xe máy chuyên dùng.
+
+nhan_dien: >-
+  người hỏi vừa mua xe mới (xe máy, xe máy điện, ô tô) chưa đăng ký lần nào và hỏi nói chung cách đăng ký xe mới, làm
+  giấy đăng ký, bấm biển số, cần giấy tờ gì, các bước đăng ký xe lần đầu, đăng ký xe trực tuyến. Không gồm xe mua lại
+  của người khác (đó là sang tên)
+cau_menu: Hướng dẫn đăng ký xe mới mua lần đầu
+
+duyet:
+  trang_thai: nháp
+  nguoi_soan: trợ lý (AI), soạn ngày 13/12/2026
+  nguoi_duyet: null
+  ngay_duyet: null
+  ghi_chu_cho_nguoi_duyet:
+    - >-
+      Lệ phí ghi mức của khu vực II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh) vì người đăng ký nộp
+      theo khu vực nơi cư trú (khoản 2 Điều 5 Thông tư 155/2025/TT-BTC); mức của khu vực I chỉ ghi kèm để đối chiếu.
+      Biểu mức thu được chép tay từ bản scan, cần đối chiếu bản PDF trong "HCC/Docs đăng ký xe/".
+    - >-
+      Công an cấp xã được đăng ký cả ô tô (khoản 4 Điều 4), nhưng việc Công an cấp xã đăng ký ô tô do Giám đốc Công an
+      tỉnh, thành phố quyết định (khoản 5 Điều 4, cùng sửa đổi bởi Thông tư 51/2025/TT-BCA). Cần cán bộ ghi rõ nơi
+      nhận hồ sơ ô tô tại Đà Nẵng.
+    - >-
+      Đăng ký trực tuyến toàn trình chỉ dành cho công dân Việt Nam với xe sản xuất, lắp ráp hoặc nhập khẩu (khoản 3
+      Điều 6, khoản 1 Điều 14). Bảng không tách trường hợp chủ xe chưa có định danh điện tử mức độ 2 chọn "toàn trình":
+      lựa chọn đó tự nó đã cần tài khoản này.
+    - >-
+      Mức lệ phí trước bạ không nằm trong kho văn bản của trợ lý nên câu trả lời không nêu con số.
+
+nguon:
+  - Thông tư 79/2024/TT-BCA, sửa đổi bởi Thông tư 13/2025/TT-BCA, Thông tư 51/2025/TT-BCA, Thông tư 62/2026/TT-BCA
+  - Thông tư 155/2025/TT-BTC (lệ phí đăng ký, cấp biển)
+  - Thủ tục 1.115970 trên Cổng Dịch vụ công quốc gia (Quyết định 4685/QĐ-BCA-C08), tải ngày 12/12/2026
+
+lien_ket:
+  - ma: dang_ky
+    nhan: Mở thủ tục đăng ký xe trên Cổng Dịch vụ công
+    url: https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f8e19-045a-72d1-bab5-9488acf9a9b5
+
+form:
+  tieu_de: Chọn trường hợp đăng ký xe lần đầu
+  gioi_thieu: >-
+    Đây là thủ tục **đăng ký xe lần đầu** cho xe mới mua. Anh/chị chọn đúng trường hợp của mình, tôi sẽ liệt kê hồ sơ
+    cần chuẩn bị kèm căn cứ pháp lý.
+  hanh_dong:
+    - ma: xem_ho_so
+      nhan: Xem hồ sơ cần chuẩn bị
+      kieu: primary
+    - ma: hoi_khac
+      nhan: Tôi hỏi việc khác
+      kieu: default
+  cau_hoi:
+    - ma: loai_xe
+      hoi: Anh/chị đăng ký loại xe nào?
+      lua_chon:
+        - ma: xe_may
+          nhan: Xe máy (xe mô tô, xe gắn máy, kể cả xe máy điện)
+        - ma: o_to_con
+          nhan: Ô tô chở người từ 9 chỗ trở xuống (kể cả xe bán tải pick-up)
+        - ma: o_to_khac
+          nhan: Ô tô khác (ô tô tải, ô tô khách trên 9 chỗ...)
+    - ma: nguon_goc
+      hoi: Xe sản xuất, lắp ráp trong nước hay nhập khẩu?
+      lua_chon:
+        - ma: lap_rap
+          nhan: Sản xuất, lắp ráp trong nước
+        - ma: nhap_khau
+          nhan: Nhập khẩu
+    - ma: cach_lam
+      hoi: Anh/chị muốn làm theo cách nào?
+      lua_chon:
+        - ma: toan_trinh
+          nhan: Trực tuyến toàn trình bằng định danh điện tử mức 2, không mang xe đến
+        - ma: mot_phan
+          nhan: Kê khai trực tuyến, rồi mang xe đến cơ quan đăng ký
+        - ma: truc_tiep
+          nhan: Làm trực tiếp tại cơ quan đăng ký xe
+
+tra_loi:
+  - tieu_de: "Nơi làm và cách làm"
+    dong:
+      - noi_dung: >-
+          Nơi làm: Phòng Cảnh sát giao thông hoặc Công an cấp xã trong tỉnh, thành phố nơi anh/chị cư trú.
+        can_cu: >-
+          khoản 9 Điều 3, khoản 2 và khoản 4 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi Điều 1 Thông tư
+          51/2025/TT-BCA
+      - khi: {loai_xe: [o_to_con, o_to_khac]}
+        noi_dung: >-
+          Việc Công an cấp xã đăng ký ô tô do Giám đốc Công an tỉnh, thành phố quyết định theo tình hình địa phương, nên
+          anh/chị hỏi trước nơi nhận hồ sơ ô tô gần nhất.
+        can_cu: khoản 5 Điều 4 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm c khoản 2 Điều 1 Thông tư 51/2025/TT-BCA
+      - khi: {cach_lam: [toan_trinh]}
+        noi_dung: >-
+          Làm trực tuyến toàn trình: anh/chị dùng tài khoản định danh điện tử mức độ 2 kê khai giấy khai đăng ký xe trên
+          Cổng Dịch vụ công hoặc ứng dụng VNeID (không cần ký), nộp hồ sơ và **không phải đưa xe đến** để kiểm tra.
+        can_cu: khoản 3 Điều 6, khoản 2 Điều 9, khoản 1 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [mot_phan]}
+        noi_dung: >-
+          Kê khai giấy khai đăng ký xe trên Cổng Dịch vụ công và ký số (không có chữ ký số thì in giấy khai từ cổng, ký
+          và ghi rõ họ tên), nhận mã hồ sơ và lịch hẹn qua tin nhắn hoặc thư điện tử, rồi **đưa xe đến** cơ quan đăng ký
+          xe để kiểm tra.
+        can_cu: >-
+          khoản 1 Điều 9 Thông tư 79/2024/TT-BCA; điểm a khoản 2 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm b
+          khoản 3 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {cach_lam: [truc_tiep]}
+        noi_dung: Đến cơ quan đăng ký xe, kê khai giấy khai đăng ký xe và **đưa xe đến** để kiểm tra.
+        can_cu: >-
+          khoản 3 Điều 9 Thông tư 79/2024/TT-BCA; khoản 3 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm c khoản 3
+          Điều 7 Thông tư 62/2026/TT-BCA
+
+  - tieu_de: "Hồ sơ cần chuẩn bị"
+    dong:
+      - noi_dung: "Hồ sơ đăng ký xe lần đầu gồm:"
+        can_cu: Điều 8 Thông tư 79/2024/TT-BCA
+      - cap: 2
+        noi_dung: Giấy khai đăng ký xe (kê khai như trên);
+        can_cu: khoản 1 Điều 8, Điều 9 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [toan_trinh]}
+        cap: 2
+        noi_dung: "Giấy tờ của anh/chị: tài khoản định danh điện tử mức độ 2;"
+        can_cu: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [mot_phan, truc_tiep]}
+        cap: 2
+        noi_dung: >-
+          Giấy tờ của anh/chị: căn cước hoặc thẻ căn cước công dân, hộ chiếu (khi làm trên Cổng Dịch vụ công thì dùng
+          tài khoản định danh điện tử mức độ 2);
+        can_cu: khoản 1 Điều 10 Thông tư 79/2024/TT-BCA
+      - khi: {nguon_goc: [lap_rap]}
+        cap: 2
+        noi_dung: >-
+          Chứng nhận nguồn gốc xe: dữ liệu điện tử phiếu kiểm tra chất lượng xuất xưởng (cơ quan đăng ký xe nhận từ cổng
+          dịch vụ công hoặc cơ quan đăng kiểm); xe chưa có dữ liệu điện tử thì mang phiếu kiểm tra chất lượng xuất xưởng
+          bản giấy;
+        can_cu: điểm a, điểm b khoản 2 Điều 11 Thông tư 79/2024/TT-BCA
+      - khi: {nguon_goc: [nhap_khau]}
+        cap: 2
+        noi_dung: >-
+          Chứng nhận nguồn gốc xe: dữ liệu hải quan điện tử (cơ quan đăng ký xe nhận từ cổng dịch vụ công hoặc cơ quan
+          hải quan); xe không có dữ liệu hải quan điện tử thì mang tờ khai nguồn gốc xe nhập khẩu;
+        can_cu: điểm a, điểm b khoản 1 Điều 11 Thông tư 79/2024/TT-BCA
+      - cap: 2
+        noi_dung: >-
+          Chứng nhận quyền sở hữu: hóa đơn bán xe (dữ liệu hóa đơn điện tử; xe chưa có dữ liệu hóa đơn điện tử thì mang
+          hóa đơn giấy hoặc hóa đơn chuyển đổi từ hóa đơn điện tử sang hóa đơn giấy);
+        can_cu: khoản 1 Điều 12 Thông tư 79/2024/TT-BCA
+      - cap: 2
+        noi_dung: >-
+          Chứng từ nộp lệ phí trước bạ (dữ liệu điện tử nộp lệ phí trước bạ; chưa có dữ liệu điện tử thì mang giấy nộp
+          tiền vào ngân sách nhà nước). Lệ phí trước bạ phải nộp xong trước khi nộp hồ sơ.
+        can_cu: Điều 13 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [toan_trinh], nguon_goc: [lap_rap]}
+        noi_dung: >-
+          Khi nhận kết quả, anh/chị nộp **phiếu kiểm tra chất lượng xuất xưởng** có dán bản chà số máy, số khung của xe,
+          đóng dấu giáp lai của cơ sở sản xuất xe (không có bản giấy thì nộp bản in từ hệ thống dữ liệu điện tử).
+        can_cu: khoản 3 Điều 6, điểm d khoản 1 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [toan_trinh], nguon_goc: [nhap_khau]}
+        noi_dung: >-
+          Khi nhận kết quả, anh/chị nộp **giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe nhập
+          khẩu** (hoặc thông báo miễn kiểm tra) có dán bản chà số máy, số khung của xe, đóng dấu giáp lai của đơn vị nhập
+          khẩu xe (không có bản giấy thì nộp bản in từ hệ thống dữ liệu điện tử).
+        can_cu: khoản 3 Điều 6, điểm d khoản 1 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [toan_trinh]}
+        noi_dung: >-
+          Không nộp các giấy tờ này, hoặc bản chà số máy, số khung không đúng với thông tin đã kê khai, thì anh/chị phải
+          mang xe đến cơ quan đăng ký xe để kiểm tra và nhận kết quả.
+        can_cu: điểm d khoản 1 Điều 14 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Các bước"
+    dong:
+      - khi: {cach_lam: [toan_trinh]}
+        noi_dung: Kê khai, nộp hồ sơ trực tuyến và chọn hình thức nhận kết quả;
+        can_cu: >-
+          điểm a khoản 1 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi điểm a khoản 3 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {cach_lam: [toan_trinh]}
+        noi_dung: >-
+          Bấm chọn biển số trên Cổng Dịch vụ công hoặc VNeID, nhận thông báo biển số được cấp và số tiền lệ phí, rồi nộp
+          lệ phí qua tiện ích thanh toán trên cổng hoặc VNeID;
+        can_cu: điểm b khoản 1 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [toan_trinh]}
+        noi_dung: >-
+          Cán bộ kiểm tra dữ liệu (không kiểm tra thực tế xe), rồi trả chứng nhận đăng ký xe, biển số qua bưu chính hoặc
+          tại cơ quan đăng ký xe.
+        can_cu: điểm c khoản 1 Điều 14 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 7 Điều 12 Thông tư 13/2025/TT-BCA
+      - khi: {cach_lam: [mot_phan, truc_tiep]}
+        noi_dung: >-
+          Nộp giấy tờ, cán bộ kiểm tra hồ sơ và xe; hồ sơ hoặc xe chưa đúng quy định thì bổ sung theo phiếu hướng dẫn;
+        can_cu: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [mot_phan, truc_tiep]}
+        noi_dung: Nhận giấy hẹn, nộp lệ phí đăng ký xe và nhận biển số;
+        can_cu: điểm c khoản 2 Điều 14 Thông tư 79/2024/TT-BCA
+      - khi: {cach_lam: [mot_phan, truc_tiep]}
+        noi_dung: >-
+          Nhận chứng nhận đăng ký xe tại cơ quan đăng ký xe hoặc qua bưu chính (bản giấy), hoặc nhận dữ liệu điện tử
+          trên Cổng Dịch vụ công, VNeID, VNeTraffic.
+        can_cu: khoản 6 Điều 3 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 1 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Biển số: chưa có biển số định danh, hoặc biển định danh đang đăng ký cho xe khác, thì được cấp biển mới; có
+          biển định danh đã được thu hồi từ ngày 15/8/2023 thì được cấp lại biển đó.
+        can_cu: điểm b khoản 2 Điều 14 Thông tư 79/2024/TT-BCA
+
+  - tieu_de: "Thời hạn và lệ phí"
+    dong:
+      - noi_dung: >-
+          Cấp chứng nhận đăng ký xe: không quá **02 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ và nộp xong lệ phí.
+        can_cu: >-
+          điểm a khoản 1 và khoản 5 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - noi_dung: >-
+          Biển số: cấp biển mới thì cấp ngay khi hồ sơ hợp lệ; cấp biển số định danh thì không quá **07 ngày làm việc**.
+        can_cu: >-
+          điểm a, điểm b khoản 2 Điều 7 Thông tư 79/2024/TT-BCA, sửa đổi bởi khoản 2 Điều 7 Thông tư 62/2026/TT-BCA
+      - khi: {loai_xe: [xe_may]}
+        noi_dung: >-
+          Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số xe mô tô: **105.000 đồng** ở khu vực II (Đà Nẵng và các tỉnh,
+          thành phố ngoài Hà Nội, TP Hồ Chí Minh). Ở Hà Nội, TP Hồ Chí Minh mức thu theo trị giá xe (giá tính lệ phí trước
+          bạ): 700.000 đồng nếu đến 15 triệu đồng, 1.400.000 đồng nếu trên 15 đến 40 triệu đồng, 2.800.000 đồng nếu trên
+          40 triệu đồng.
+        can_cu: >-
+          khoản 2 Điều 4, khoản 2 và khoản 4 Điều 5 và điểm 4 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {loai_xe: [o_to_con]}
+        noi_dung: >-
+          Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số ô tô chở người từ 9 chỗ trở xuống: **140.000 đồng** ở khu vực
+          II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh); ở Hà Nội, TP Hồ Chí Minh là 14.000.000 đồng.
+        can_cu: khoản 2 Điều 4, khoản 2 Điều 5 và điểm 2 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - khi: {loai_xe: [o_to_khac]}
+        noi_dung: >-
+          Lệ phí cấp mới chứng nhận đăng ký xe kèm biển số ô tô (trừ ô tô chở người từ 9 chỗ trở xuống): **100.000 đồng**
+          ở khu vực II (Đà Nẵng và các tỉnh, thành phố ngoài Hà Nội, TP Hồ Chí Minh); ở Hà Nội, TP Hồ Chí Minh là 350.000
+          đồng.
+        can_cu: khoản 2 Điều 4, khoản 2 Điều 5 và điểm 1 mục I Biểu mức thu lệ phí, Thông tư 155/2025/TT-BTC
+      - noi_dung: >-
+          Lệ phí trước bạ: phải nộp xong trước khi nộp hồ sơ, vì chứng từ nộp lệ phí trước bạ là một giấy tờ trong hồ
+          sơ. Mức thu không có trong các văn bản trợ lý đang dùng.
+        can_cu: Điều 13 Thông tư 79/2024/TT-BCA
+
+luu_y:
+  - Kết quả giải quyết do cán bộ đăng ký xe có thẩm quyền xem xét theo hồ sơ thực tế.
+  - "**Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ."
