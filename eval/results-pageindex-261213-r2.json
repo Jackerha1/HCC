@@ -1,0 +1,2801 @@
+{
+ "engine": "PageIndex 0.8.11 local (flash index)",
+ "model": "google/gemma-4-31b-it",
+ "passed": 14,
+ "total": 30,
+ "tokens": {
+  "prompt": 1589112,
+  "completion": 8545
+ },
+ "cost_usd": 0.3212,
+ "results": [
+  {
+   "id": 1,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Bằng lái xe hạng C có thời hạn sử dụng bao lâu?",
+     "answer": "Giấy phép lái xe hạng C có thời hạn sử dụng là 05 năm kể từ ngày cấp (khoản 5, điểm c – 36/2024/QH15).",
+     "ok": false,
+     "missing": [
+      [
+       "điều 57"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 21.1,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"};36_2024_QH15.pdf\"})",
+      "get_document_structure({\"doc_name\":\"};36_2024_QH15.pdf\"})",
+      "get_document_structure({\"doc_name\":\".36_2024_QH15.pdf\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\":\",\"pages\":\"43-44\"})",
+      "get_page_content({\"doc_name\":\":\",\"pages\":\"43-44\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"43-44\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 96958,
+      "completion_tokens": 265,
+      "total_tokens": 97223,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1823,
+        "completion_tokens": 9,
+        "total_tokens": 1832,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3128,
+        "completion_tokens": 30,
+        "total_tokens": 3158,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3375,
+        "completion_tokens": 30,
+        "total_tokens": 3405,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3622,
+        "completion_tokens": 30,
+        "total_tokens": 3652,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3869,
+        "completion_tokens": 30,
+        "total_tokens": 3899,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19559,
+        "completion_tokens": 25,
+        "total_tokens": 19584,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19697,
+        "completion_tokens": 25,
+        "total_tokens": 19722,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19835,
+        "completion_tokens": 38,
+        "total_tokens": 19873,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 22050,
+        "completion_tokens": 48,
+        "total_tokens": 22098,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi muốn lái xe khách 30 chỗ ngồi thì cần bằng lái hạng nào?",
+     "answer": "Để lái xe khách 30 chỗ ngồi, bạn cần có giấy phép lái xe **hạng D**.\n\nCụ thể, giấy phép lái xe hạng D được cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ (không kể chỗ của người lái xe), xe ô tô chở người giường nằm (Điều 57, khoản 1, điểm i – 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 10.6,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\": \"36_2024_QH15.pdf\", \"pages\": \"43-44\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 45013,
+      "completion_tokens": 192,
+      "total_tokens": 45205,
+      "prompt_tokens_details": {
+       "cached_tokens": 23872,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1811,
+        "completion_tokens": 9,
+        "total_tokens": 1820,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3100,
+        "completion_tokens": 35,
+        "total_tokens": 3135,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19028,
+        "completion_tokens": 45,
+        "total_tokens": 19073,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 21074,
+        "completion_tokens": 103,
+        "total_tokens": 21177,
+        "prompt_tokens_details": {
+         "cached_tokens": 19008,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Nếu bằng lái bị trừ hết 12 điểm thì bao lâu sau tôi mới được kiểm tra lại để phục hồi điểm?",
+     "answer": "Trường hợp giấy phép lái xe bị trừ hết điểm (12 điểm), quy định về việc phục hồi điểm như sau:\n\n*   **Thời gian được kiểm tra lại:** Sau thời hạn **ít nhất là 06 tháng** kể từ ngày bị trừ hết điểm, người có giấy phép lái xe được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ (Điều 58, khoản 3 – 36/2024/QH15).\n*   **Điều kiện phục hồi:** Nếu có kết quả kiểm tra đạt yêu cầu thì sẽ được phục hồi đủ 12 điểm (Điều 58, khoản 3 – 36/2024/QH15).\n*   **Lưu ý quan trọng:** Khi giấy phép lái xe bị trừ hết điểm, người lái xe **không được điều khiển phương tiện** tham gia giao thông đường bộ theo giấy phép lái xe đó (Điều 58, khoản 3 – 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 4.4,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"45-46\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 44864,
+      "completion_tokens": 315,
+      "total_tokens": 45179,
+      "prompt_tokens_details": {
+       "cached_tokens": 21888,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1818,
+        "completion_tokens": 9,
+        "total_tokens": 1827,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3107,
+        "completion_tokens": 35,
+        "total_tokens": 3142,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19035,
+        "completion_tokens": 41,
+        "total_tokens": 19076,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 20904,
+        "completion_tokens": 230,
+        "total_tokens": 21134,
+        "prompt_tokens_details": {
+         "cached_tokens": 19072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bao nhiêu tuổi thì được cấp bằng lái xe hạng CE?",
+     "answer": "Người đủ 24 tuổi trở lên được cấp giấy phép lái xe hạng CE (Điều 59, khoản 1, điểm d – 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 4.6,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"46-47\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 76811,
+      "completion_tokens": 167,
+      "total_tokens": 76978,
+      "prompt_tokens_details": {
+       "cached_tokens": 9216,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1806,
+        "completion_tokens": 9,
+        "total_tokens": 1815,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3095,
+        "completion_tokens": 35,
+        "total_tokens": 3130,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12729,
+        "completion_tokens": 35,
+        "total_tokens": 12764,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 28657,
+        "completion_tokens": 41,
+        "total_tokens": 28698,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 30524,
+        "completion_tokens": 47,
+        "total_tokens": 30571,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tài xế lái xe khách giường nằm thì được lái tối đa đến bao nhiêu tuổi?",
+     "answer": "Đối với lái xe ô tô chở người giường nằm, độ tuổi tối đa được phép lái xe là:\n- Nam: đủ 57 tuổi.\n- Nữ: đủ 55 tuổi.\n\n(Khoản 1, điểm e – Điều 59, Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15)",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 22.3,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"।36_2024_QH15.pdf\"})",
+      "get_document_structure({\"doc_name\":\"};36_2024_QH15.pdf\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\": \"36_2024_QH15.pdf\", \"pages\": \"46-47\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 69615,
+      "completion_tokens": 300,
+      "total_tokens": 69915,
+      "prompt_tokens_details": {
+       "cached_tokens": 23729,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1828,
+        "completion_tokens": 9,
+        "total_tokens": 1837,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3133,
+        "completion_tokens": 31,
+        "total_tokens": 3164,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3380,
+        "completion_tokens": 30,
+        "total_tokens": 3410,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3627,
+        "completion_tokens": 17,
+        "total_tokens": 3644,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3755,
+        "completion_tokens": 17,
+        "total_tokens": 3772,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3883,
+        "completion_tokens": 17,
+        "total_tokens": 3900,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 4011,
+        "completion_tokens": 17,
+        "total_tokens": 4028,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 4139,
+        "completion_tokens": 30,
+        "total_tokens": 4169,
+        "prompt_tokens_details": {
+         "cached_tokens": 3728,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19996,
+        "completion_tokens": 45,
+        "total_tokens": 20041,
+        "prompt_tokens_details": {
+         "cached_tokens": 6,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 21863,
+        "completion_tokens": 87,
+        "total_tokens": 21950,
+        "prompt_tokens_details": {
+         "cached_tokens": 19995,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế có thời hạn tối đa bao lâu?",
+     "answer": "Giấy phép lái xe quốc tế có thời hạn **không quá 03 năm** kể từ ngày cấp và phải phù hợp với thời hạn còn hiệu lực của giấy phép lái xe quốc gia (khoản 8a, Điều 57 – 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.3,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\": \"36_2024_QH15.pdf\", \"pages\": \"45-59\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 55903,
+      "completion_tokens": 146,
+      "total_tokens": 56049,
+      "prompt_tokens_details": {
+       "cached_tokens": 20800,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1809,
+        "completion_tokens": 9,
+        "total_tokens": 1818,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3102,
+        "completion_tokens": 31,
+        "total_tokens": 3133,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19030,
+        "completion_tokens": 41,
+        "total_tokens": 19071,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 31962,
+        "completion_tokens": 65,
+        "total_tokens": 32027,
+        "prompt_tokens_details": {
+         "cached_tokens": 19008,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể về danh mục các loại giấy tờ chi tiết trong hồ sơ đổi giấy phép lái xe.\n\nLuật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 chỉ quy định các trường hợp được đổi, cấp lại giấy phép lái xe bao gồm:\n- Giấy phép lái xe bị mất.\n- Giấy phép lái xe bị hỏng không còn sử dụng được.\n- Đổi trước thời hạn ghi trên giấy phép lái xe.\n- Thay đổi thông tin ghi trên giấy phép lái xe.\n- Giấy phép lái xe nước ngoài do cơ quan có thẩm quyền của nước ngoài cấp còn giá trị sử dụng.\n- Giấy phép lái xe do Bộ Quốc phòng, Bộ Công an cấp khi có yêu cầu hoặc người được cấp không còn làm nhiệm vụ quốc phòng, an ninh (Điều 62, khoản 2 – 36/2024/QH15).\n\nVề trình tự, thủ tục chi tiết, Luật giao quyền cho Bộ trưởng Bộ Giao thông vận tải quy định (Điều 62, khoản 6 – 36/2024/QH15).\n\nVì vậy, bạn vui lòng liên hệ cơ quan có thẩm quyền hoặc tra cứu tại Cổng Dịch vụ công quốc gia để biết chính xác các giấy tờ cần chuẩn bị cho hồ sơ đổi giấy phép lái xe.",
+     "ok": false,
+     "missing": [
+      [
+       "khám sức khỏe"
+      ],
+      [
+       "hộ chiếu"
+      ],
+      [
+       "điều 21"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 4.9,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"48-49\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 76814,
+      "completion_tokens": 425,
+      "total_tokens": 77239,
+      "prompt_tokens_details": {
+       "cached_tokens": 46208,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1807,
+        "completion_tokens": 9,
+        "total_tokens": 1816,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3096,
+        "completion_tokens": 35,
+        "total_tokens": 3131,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12730,
+        "completion_tokens": 35,
+        "total_tokens": 12765,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 28658,
+        "completion_tokens": 41,
+        "total_tokens": 28699,
+        "prompt_tokens_details": {
+         "cached_tokens": 12672,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 30523,
+        "completion_tokens": 305,
+        "total_tokens": 30828,
+        "prompt_tokens_details": {
+         "cached_tokens": 28672,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Nộp đủ hồ sơ đổi bằng lái xe rồi thì sau bao lâu tôi nhận được bằng mới?",
+     "answer": "Khi bạn đã nộp đủ hồ sơ hợp lệ để đổi giấy phép lái xe, thời hạn nhận bằng mới được quy định như sau:\n\n*   **Đối với giấy phép lái xe điện tử:** Được tích hợp trên ứng dụng định danh Quốc gia hoặc các ứng dụng của lực lượng Công an nhân dân trong thời hạn **01 ngày** kể từ thời điểm nhận đủ hồ sơ hợp lệ (điểm c khoản 3 – Điều 21, Thông tư 108/2026/TT-BCA).\n*   **Đối với giấy phép lái xe bằng vật liệu PET:** Trường hợp người dân có nhu cầu, Cục Cảnh sát giao thông hoặc Phòng Cảnh sát giao thông tổ chức in và trả giấy phép lái xe trong thời hạn **2,5 ngày làm việc**, kể từ ngày nhận đủ hồ sơ hợp lệ (điểm c khoản 3 – Điều 21, Thông tư 108/2026/TT-BCA).",
+     "ok": false,
+     "missing": [],
+     "wrong": [
+      "re:\\b0?5 ngày làm việc"
+     ],
+     "seconds": 5.0,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "browse_documents({\"offset\":10})",
+      "get_document_structure({\"doc_name\":\"108_2026_TT-BCA.pdf\"})",
+      "get_page_content({\"doc_name\":\"108_2026_TT-BCA.pdf\",\"pages\":\"11-33\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 84083,
+      "completion_tokens": 357,
+      "total_tokens": 84440,
+      "prompt_tokens_details": {
+       "cached_tokens": 24064,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1813,
+        "completion_tokens": 9,
+        "total_tokens": 1822,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3102,
+        "completion_tokens": 35,
+        "total_tokens": 3137,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12736,
+        "completion_tokens": 18,
+        "total_tokens": 12754,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 13311,
+        "completion_tokens": 37,
+        "total_tokens": 13348,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 16661,
+        "completion_tokens": 47,
+        "total_tokens": 16708,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 36460,
+        "completion_tokens": 211,
+        "total_tokens": 36671,
+        "prompt_tokens_details": {
+         "cached_tokens": 13184,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Bị mất bằng lái xe còn hạn thì có được cấp lại không? Trường hợp nào không được cấp lại?",
+     "answer": "Khi bị mất bằng lái xe (giấy phép lái xe) còn hạn, bạn **được cấp lại**.\n\nCụ thể, theo quy định tại Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15:\n\n*   **Trường hợp được cấp lại:** Người có giấy phép lái xe được cấp lại trong trường hợp giấy phép lái xe bị mất (khoản 2, điểm a – Điều 62).\n*   **Trường hợp không được cấp lại (tạm thời):** Chưa được cấp, đổi hoặc cấp lại giấy phép lái xe đối với người vi phạm pháp luật về trật tự, an toàn giao thông đường bộ khi người đó chưa thực hiện xong yêu cầu của cơ quan nhà nước có thẩm quyền về giải quyết vụ việc vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ (khoản 4 – Điều 62).",
+     "ok": false,
+     "missing": [
+      [
+       "điều 20"
+      ],
+      [
+       "sổ quản lý",
+       "bảng kê"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.0,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"48-49\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 44852,
+      "completion_tokens": 291,
+      "total_tokens": 45143,
+      "prompt_tokens_details": {
+       "cached_tokens": 22080,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1816,
+        "completion_tokens": 9,
+        "total_tokens": 1825,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3105,
+        "completion_tokens": 35,
+        "total_tokens": 3140,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19033,
+        "completion_tokens": 45,
+        "total_tokens": 19078,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 20898,
+        "completion_tokens": 202,
+        "total_tokens": 21100,
+        "prompt_tokens_details": {
+         "cached_tokens": 19008,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Tôi đã có bằng lái ô tô còn hạn, giờ thi thêm bằng xe máy hạng A thì có phải thi lý thuyết không?",
+     "answer": "Hiện tại, các văn bản quy định hiện có (Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 và Nghị định 94/2026/NĐ-CP) chưa quy định cụ thể về việc miễn thi lý thuyết đối với trường hợp người đã có bằng lái xe ô tô còn hạn khi thi thêm bằng xe máy hạng A.\n\nVì vậy, bạn vui lòng liên hệ cơ quan có thẩm quyền cấp giấy phép lái xe hoặc tra cứu tại Cổng Dịch vụ công quốc gia để được hướng dẫn chi tiết và chính xác nhất về trường hợp của mình.",
+     "ok": false,
+     "missing": [
+      [
+       "điều 4"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 5.6,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"1-20\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 47502,
+      "completion_tokens": 227,
+      "total_tokens": 47729,
+      "prompt_tokens_details": {
+       "cached_tokens": 5044,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1941,
+        "completion_tokens": 9,
+        "total_tokens": 1950,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3230,
+        "completion_tokens": 35,
+        "total_tokens": 3265,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12864,
+        "completion_tokens": 44,
+        "total_tokens": 12908,
+        "prompt_tokens_details": {
+         "cached_tokens": 3226,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 29467,
+        "completion_tokens": 139,
+        "total_tokens": 29606,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Thi thực hành bằng lái xe máy hạng A1 trong sa hình gồm những bài nào?",
+     "answer": "Khi thi thực hành bằng lái xe máy hạng A1, nội dung lái xe trong sa hình bao gồm các bài sau:\n\n- Bài lái xe trong hình số 3.\n- Bài lái xe trong hình số 8.\n- Bài lái xe thẳng.\n- Bài lái xe trong hình có vạch cản.\n- Bài lái xe qua đường gồ ghề.\n\n(Phụ lục II, Phần II – Nghị định 94/2026/NĐ-CP)",
+     "ok": false,
+     "missing": [
+      [
+       "đường thẳng"
+      ],
+      [
+       "điều 4",
+       "2.1.13"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 5.4,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"27-28\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 32001,
+      "completion_tokens": 199,
+      "total_tokens": 32200,
+      "prompt_tokens_details": {
+       "cached_tokens": 12682,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1811,
+        "completion_tokens": 9,
+        "total_tokens": 1820,
+        "prompt_tokens_details": {
+         "cached_tokens": 5,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3100,
+        "completion_tokens": 35,
+        "total_tokens": 3135,
+        "prompt_tokens_details": {
+         "cached_tokens": 5,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12734,
+        "completion_tokens": 45,
+        "total_tokens": 12779,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 14356,
+        "completion_tokens": 110,
+        "total_tokens": 14466,
+        "prompt_tokens_details": {
+         "cached_tokens": 12672,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế do Việt Nam cấp có dùng để lái xe ở Việt Nam được không?",
+     "answer": "Giấy phép lái xe quốc tế do Việt Nam cấp **không** được dùng độc lập để lái xe tại Việt Nam.\n\nTheo quy định tại Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, khi lái xe tham gia giao thông đường bộ trên lãnh thổ Việt Nam, người có giấy phép lái xe quốc tế phải **mang theo cả giấy phép lái xe quốc tế và giấy phép lái xe quốc gia** được cấp phù hợp với hạng xe điều khiển và còn thời hạn sử dụng (khoản 8b, Điều 57 – 36/2024/QH15).",
+     "ok": false,
+     "missing": [
+      [
+       "không có giá trị"
+      ],
+      [
+       "điều 30"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 6.1,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"44-46\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 46201,
+      "completion_tokens": 231,
+      "total_tokens": 46432,
+      "prompt_tokens_details": {
+       "cached_tokens": 22734,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1937,
+        "completion_tokens": 9,
+        "total_tokens": 1946,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3226,
+        "completion_tokens": 35,
+        "total_tokens": 3261,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19154,
+        "completion_tokens": 45,
+        "total_tokens": 19199,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 21884,
+        "completion_tokens": 142,
+        "total_tokens": 22026,
+        "prompt_tokens_details": {
+         "cached_tokens": 19098,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Muốn làm giáo viên dạy thực hành lái xe thì cần những tiêu chuẩn gì?",
+     "answer": "Để trở thành giáo viên dạy thực hành lái xe, bạn cần đáp ứng các tiêu chuẩn và điều kiện sau đây theo quy định tại Nghị định 94/2026/NĐ-CP:\n\n**1. Tiêu chuẩn về trình độ và chuyên môn:**\n*   **Trình độ học vấn:** Có bằng tốt nghiệp trung cấp chuyên nghiệp hoặc trung cấp nghề hoặc bằng nghề trở lên (Điều 10, khoản 2, điểm a – 94/2026/NĐ-CP).\n*   **Giấy phép lái xe:** Có giấy phép lái xe hạng tương ứng hoặc cao hơn hạng xe mà bạn sẽ đào tạo (Điều 10, khoản 2, điểm b – 94/2026/NĐ-CP).\n*   **Nghiệp vụ sư phạm:** Phải có một trong các văn bằng, chứng chỉ sau (Điều 10, khoản 2, điểm c – 94/2026/NĐ-CP):\n    *   Bằng cử nhân thuộc ngành đào tạo giáo viên trở lên; hoặc Bằng tốt nghiệp cao đẳng sư phạm, cao đẳng sư phạm kỹ thuật.\n    *   Chứng chỉ sư phạm dạy nghề dạy trình độ sơ cấp nghề; hoặc Chứng chỉ nghiệp vụ sư phạm dạy trình độ sơ cấp; hoặc Chứng chỉ bồi dưỡng sư phạm bậc 1 trở lên.\n\n**2. Điều kiện về tập huấn:**\n*   Phải hoàn thành chương trình tập huấn về nghiệp vụ dạy thực hành lái xe theo quy định tại Phụ lục II của Nghị định này (Điều 10, khoản 2, điểm d – 94/2026/NĐ-CP).\n\n**3. Thủ tục để được cấp Giấy chứng nhận giáo viên dạy thực hành lái xe:**\n*   **Đăng ký tập huấn:** Cá nhân đăng ký với cơ sở đào tạo lái xe để tham gia tập huấn nghiệp vụ.\n*   **Kiểm tra, đánh giá:** Sau khi tập huấn, cơ quan có thẩm quyền (Sở Xây dựng) sẽ tổ chức kiểm tra, đánh giá. Nếu đạt kết quả, bạn sẽ được cấp Giấy chứng nhận giáo viên dạy thực hành lái xe (Điều 12, khoản 2 – 94/2026/NĐ-CP).\n*   **Hồ sơ chuẩn bị bao gồm:** (Điều 12, khoản 1 – 94/2026/NĐ-CP)\n    *   Đơn đề nghị theo mẫu.\n    *   Bản sao bằng tốt nghiệp trung cấp trở lên (có chứng thực hoặc bản sao điện tử).\n    *   Bản sao văn bằng, chứng chỉ về nghiệp vụ sư phạm (có chứng thực hoặc bản sao điện tử).\n    *   01 ảnh màu 3cm x 4cm nền xanh (chụp không quá 06 tháng).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 24.3,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\":\":\"})",
+      "get_document_structure({\"doc_name\": \"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\": \"94_2026_ND-CP.pdf\", \"pages\": \"3-10,27-33\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 53884,
+      "completion_tokens": 768,
+      "total_tokens": 54652,
+      "prompt_tokens_details": {
+       "cached_tokens": 5146,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1826,
+        "completion_tokens": 9,
+        "total_tokens": 1835,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3131,
+        "completion_tokens": 17,
+        "total_tokens": 3148,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3259,
+        "completion_tokens": 17,
+        "total_tokens": 3276,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3387,
+        "completion_tokens": 17,
+        "total_tokens": 3404,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3466,
+        "completion_tokens": 35,
+        "total_tokens": 3501,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 13100,
+        "completion_tokens": 50,
+        "total_tokens": 13150,
+        "prompt_tokens_details": {
+         "cached_tokens": 3328,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 25715,
+        "completion_tokens": 623,
+        "total_tokens": 26338,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Cơ quan nào cấp giấy phép xe tập lái và giấy phép đó có hiệu lực bao lâu?",
+     "answer": "Căn cứ theo Nghị định 94/2026/NĐ-CP, quy định về giấy phép xe tập lái như sau:\n\n- **Cơ quan cấp:** Sở Xây dựng cấp giấy phép xe tập lái cho xe tập lái của cơ sở đào tạo do địa phương quản lý (Điều 15, khoản 1 – Nghị định 94/2026/NĐ-CP).\n- **Thời hạn hiệu lực:** Giấy phép xe tập lái có hiệu lực tương ứng với thời hạn hiệu lực ghi trên giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, nhưng không được vượt quá thời hạn sử dụng hợp pháp đối với xe tập lái (Điều 15, khoản 1 – Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 3.4,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"8-9\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 32750,
+      "completion_tokens": 267,
+      "total_tokens": 33017,
+      "prompt_tokens_details": {
+       "cached_tokens": 32360,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1935,
+        "completion_tokens": 9,
+        "total_tokens": 1944,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3224,
+        "completion_tokens": 35,
+        "total_tokens": 3259,
+        "prompt_tokens_details": {
+         "cached_tokens": 3098,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12858,
+        "completion_tokens": 43,
+        "total_tokens": 12901,
+        "prompt_tokens_details": {
+         "cached_tokens": 12826,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 14733,
+        "completion_tokens": 180,
+        "total_tokens": 14913,
+        "prompt_tokens_details": {
+         "cached_tokens": 14618,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Ai cấp giấy phép sát hạch cho trung tâm sát hạch lái xe? Trung tâm loại 1 phải sát hạch tối thiểu những hạng nào?",
+     "answer": "- Cục Cảnh sát giao thông là cơ quan có thẩm quyền cấp, cấp lại và thu hồi giấy phép sát hạch cho các trung tâm sát hạch lái xe đáp ứng đủ các điều kiện quy định (Điều 26 – Nghị định 94/2026/NĐ-CP).\n- Trung tâm sát hạch lái xe loại 1 phải cung cấp dịch vụ sát hạch tối thiểu cho các hạng: A1, A, B, C1, C, D2 và D (Điều 26 – Nghị định 94/2026/NĐ-CP).",
+     "ok": false,
+     "missing": [
+      [
+       "phòng cảnh sát giao thông"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 2.1,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 17684,
+      "completion_tokens": 178,
+      "total_tokens": 17862,
+      "prompt_tokens_details": {
+       "cached_tokens": 4608,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1824,
+        "completion_tokens": 9,
+        "total_tokens": 1833,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3113,
+        "completion_tokens": 35,
+        "total_tokens": 3148,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12747,
+        "completion_tokens": 134,
+        "total_tokens": 12881,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Nghị định 160/2024/NĐ-CP về đào tạo và sát hạch lái xe hiện còn được áp dụng không?",
+     "answer": "Nghị định 160/2024/NĐ-CP đã bị Nghị định 94/2026/NĐ-CP bãi bỏ từ ngày 01/07/2026, do đó không còn được áp dụng nữa.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.7,
+     "tool_calls": [],
+     "usage": {
+      "prompt_tokens": 1949,
+      "completion_tokens": 62,
+      "total_tokens": 2011,
+      "prompt_tokens_details": {
+       "cached_tokens": 1946,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1949,
+        "completion_tokens": 62,
+        "total_tokens": 2011,
+        "prompt_tokens_details": {
+         "cached_tokens": 1946,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Từ bằng D nâng lên bằng CE thì cần thời gian lái xe an toàn bao lâu?",
+     "answer": "Hiện nay, Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 quy định việc nâng hạng giấy phép lái xe từ hạng C lên hạng CE là một trong những trường hợp được phép nâng hạng (Điều 60, khoản 3, điểm e – 36/2024/QH15).\n\nTuy nhiên, về thời gian lái xe an toàn cụ thể để nâng từ bằng D lên bằng CE (hoặc các hạng khác), Luật quy định rằng:\n- Người có nhu cầu nâng hạng giấy phép lái xe phải có đủ thời gian lái xe an toàn quy định cho từng hạng giấy phép lái xe (Điều 60, khoản 4 – 36/2024/QH15).\n- Việc quy định chi tiết về thời gian lái xe an toàn cho từng hạng giấy phép lái xe do Bộ trưởng Bộ Giao thông vận tải quy định (Điều 60, khoản 8 – 36/2024/QH15).\n\nVì các văn bản hiện có trong thư viện chưa cung cấp thông tin chi tiết về số tháng hoặc số năm lái xe an toàn cụ thể cho trường hợp này, bạn vui lòng liên hệ cơ quan có thẩm quyền hoặc tra cứu tại Cổng Dịch vụ công quốc gia để được hướng dẫn chính xác nhất.",
+     "ok": false,
+     "missing": [
+      [
+       "02 năm",
+       "2 năm"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.4,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"47-48\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 77254,
+      "completion_tokens": 408,
+      "total_tokens": 77662,
+      "prompt_tokens_details": {
+       "cached_tokens": 76622,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1812,
+        "completion_tokens": 9,
+        "total_tokens": 1821,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3101,
+        "completion_tokens": 35,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12856,
+        "completion_tokens": 35,
+        "total_tokens": 12891,
+        "prompt_tokens_details": {
+         "cached_tokens": 12826,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 28784,
+        "completion_tokens": 41,
+        "total_tokens": 28825,
+        "prompt_tokens_details": {
+         "cached_tokens": 28314,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 30701,
+        "completion_tokens": 288,
+        "total_tokens": 30989,
+        "prompt_tokens_details": {
+         "cached_tokens": 30618,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Người có bằng D1 muốn nâng lên hạng CE phải có bao nhiêu năm lái xe an toàn?",
+     "answer": "Dựa trên Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, quy định về việc nâng hạng giấy phép lái xe như sau:\n\n*   **Về lộ trình nâng hạng:** Việc nâng hạng từ hạng C lên hạng CE được quy định tại khoản 3, điểm e Điều 60. Tuy nhiên, đối với hạng D1, văn bản này không quy định lộ trình nâng trực tiếp từ hạng D1 lên hạng CE (Điều 60, khoản 3 – 36/2024/QH15).\n*   **Về điều kiện thời gian lái xe an toàn:** Người có nhu cầu đào tạo nâng hạng giấy phép lái xe khi giấy phép còn hiệu lực phải có đủ thời gian lái xe an toàn quy định cho từng hạng giấy phép lái xe (Điều 60, khoản 4 – 36/2024/QH15).\n*   **Về thẩm quyền quy định chi tiết:** Thời gian lái xe an toàn cụ thể cho từng hạng giấy phép lái xe do Bộ trưởng Bộ Giao thông vận tải quy định (Điều 60, khoản 8 – 36/2024/QH15).\n\n**Kết luận:** Các văn bản hiện có chưa quy định cụ thể số năm lái xe an toàn để nâng từ hạng D1 lên CE và cũng không liệt kê đây là một lộ trình nâng hạng trực tiếp. Bạn vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn chi tiết hơn.",
+     "ok": false,
+     "missing": [
+      [
+       "03 năm",
+       "3 năm"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 12.6,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\": \"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\": \"36_2024_QH15.pdf\", \"pages\": \"47-48\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 76896,
+      "completion_tokens": 458,
+      "total_tokens": 77354,
+      "prompt_tokens_details": {
+       "cached_tokens": 76886,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1813,
+        "completion_tokens": 9,
+        "total_tokens": 1822,
+        "prompt_tokens_details": {
+         "cached_tokens": 1811,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3102,
+        "completion_tokens": 35,
+        "total_tokens": 3137,
+        "prompt_tokens_details": {
+         "cached_tokens": 3100,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12736,
+        "completion_tokens": 35,
+        "total_tokens": 12771,
+        "prompt_tokens_details": {
+         "cached_tokens": 12734,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 28664,
+        "completion_tokens": 41,
+        "total_tokens": 28705,
+        "prompt_tokens_details": {
+         "cached_tokens": 28662,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 30581,
+        "completion_tokens": 338,
+        "total_tokens": 30919,
+        "prompt_tokens_details": {
+         "cached_tokens": 30579,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ học nâng hạng bằng lái lên hạng D2 gồm những gì?",
+     "answer": "Hồ sơ học nâng hạng giấy phép lái xe lên hạng D2 bao gồm 01 bộ hồ sơ nộp cho cơ sở đào tạo bằng hình thức trực tiếp, dịch vụ bưu chính hoặc trên môi trường điện tử, với các giấy tờ sau:\n\n*   **Đơn đề nghị học lái xe** theo mẫu quy định tại Phụ lục X ban hành kèm theo Thông tư 14/2025/TT-BXD (Điều 14, khoản 1 – Thông tư 14/2025/TT-BXD).\n*   **Giấy tờ định danh:** Bản sao hoặc bản sao điện tử được chứng thực từ bản chính/sổ gốc của một trong các giấy tờ: thẻ tạm trú, thẻ thường trú, chứng minh thư ngoại giao, chứng minh thư công vụ (đối với người nước ngoài) (Điều 14, khoản 1 – Thông tư 14/2025/TT-BXD).\n*   **Văn bằng giáo dục:** Bản sao xác nhận hoàn thành chương trình giáo dục trung học cơ sở trở lên hoặc bằng tốt nghiệp trung học cơ sở trở lên (xuất trình bản sao kèm bản chính để đối chiếu hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính hoặc bản sao điện tử từ sổ gốc) (Điều 6 – Thông tư 17/2026/TT-BXD).\n*   **Bản khai thời gian lái xe an toàn** theo mẫu quy định tại Phụ lục XI ban hành kèm theo Thông tư 14/2025/TT-BXD (Điều 14, khoản 2 – Thông tư 14/2025/TT-BXD).\n\n**Lưu ý về điều kiện thời gian lái xe an toàn:**\nĐể nâng hạng lên D2, tùy vào hạng giấy phép lái xe hiện có mà yêu cầu thời gian lái xe an toàn khác nhau:\n*   Từ hạng C1 hoặc C lên D2: Thời gian lái xe an toàn từ 02 năm trở lên (Điều 5, khoản 2a – Thông tư 17/2026/TT-BXD).\n*   Từ hạng B lên D2: Thời gian lái xe an toàn từ 03 năm trở lên (Điều 5, khoản 2b – Thông tư 17/2026/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 16.8,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\":\"14_2025_TT-BXD.pdf\"})",
+      "get_document_structure({\"doc_name\":\"17_2026_TT-BXD.pdf\"})",
+      "get_page_content({\"doc_name\":\"14_2025_TT-BXD.pdf\",\"pages\":\"11\"})",
+      "get_page_content({\"doc_name\":\"17_2026_TT-BXD.pdf\",\"pages\":\"5-6\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 88347,
+      "completion_tokens": 703,
+      "total_tokens": 89050,
+      "prompt_tokens_details": {
+       "cached_tokens": 6452,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1931,
+        "completion_tokens": 9,
+        "total_tokens": 1940,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3220,
+        "completion_tokens": 97,
+        "total_tokens": 3317,
+        "prompt_tokens_details": {
+         "cached_tokens": 3098,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 40042,
+        "completion_tokens": 78,
+        "total_tokens": 40120,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 43154,
+        "completion_tokens": 519,
+        "total_tokens": 43673,
+        "prompt_tokens_details": {
+         "cached_tokens": 1536,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Học lái xe ô tô hạng B số tự động thì tổng thời gian đào tạo tối thiểu là bao nhiêu giờ?",
+     "answer": "Đối với học lái xe ô tô hạng B số tự động (bao gồm cả xe ô tô điện), tổng thời gian đào tạo tối thiểu là **203 giờ** (Điều 6, khoản 1 – Thông tư 14/2025/TT-BXD).\n\nChi tiết phân bổ thời gian như sau:\n*   **Đào tạo lý thuyết:** 136 giờ.\n*   **Đào tạo thực hành:** 67 giờ (trong đó: 41 giờ trên sân tập lái, 24 giờ trên đường giao thông và 2 giờ trên cabin học lái xe ô tô).",
+     "ok": false,
+     "missing": [
+      [
+       "196"
+      ],
+      [
+       "17/2026"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.2,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\":\"14_2025_TT-BXD.pdf\"})",
+      "get_page_content({\"doc_name\":\"14_2025_TT-BXD.pdf\",\"pages\":\"2-5\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 79852,
+      "completion_tokens": 258,
+      "total_tokens": 80110,
+      "prompt_tokens_details": {
+       "cached_tokens": 47744,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1817,
+        "completion_tokens": 9,
+        "total_tokens": 1826,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3106,
+        "completion_tokens": 35,
+        "total_tokens": 3141,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12740,
+        "completion_tokens": 36,
+        "total_tokens": 12776,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 28873,
+        "completion_tokens": 40,
+        "total_tokens": 28913,
+        "prompt_tokens_details": {
+         "cached_tokens": 12736,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 33316,
+        "completion_tokens": 138,
+        "total_tokens": 33454,
+        "prompt_tokens_details": {
+         "cached_tokens": 28864,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Một xe tập lái hạng B được xếp tối đa bao nhiêu học viên học thực hành?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể số lượng học viên tối đa được xếp trên một xe tập lái hạng B khi thực hành.\n\nThông tin hiện có trong Nghị định 94/2026/NĐ-CP chỉ quy định về:\n- Loại xe tập lái hạng B gồm xe số tự động (bao gồm ô tô điện) hoặc số sàn (Điều 9, khoản 2, điểm b – Nghị định 94/2026/NĐ-CP).\n- Yêu cầu về kỹ thuật như: phải gắn 02 biển \"TẬP LÁI\", có hệ thống phanh phụ cho giáo viên và thiết bị giám sát thời gian, quãng đường (DAT) (Điều 9, khoản 2, điểm c – Nghị định 94/2026/NĐ-CP).\n\nVì vậy, tôi khuyên bạn nên liên hệ với cơ quan có thẩm quyền hoặc tra cứu tại Cổng Dịch vụ công quốc gia để được hướng dẫn chi tiết về quy định phân bổ học viên trên mỗi xe tập lái.",
+     "ok": false,
+     "missing": [
+      [
+       "05 học viên",
+       "5 học viên"
+      ],
+      [
+       "điều 6"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.8,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"3-7\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 35023,
+      "completion_tokens": 320,
+      "total_tokens": 35343,
+      "prompt_tokens_details": {
+       "cached_tokens": 20800,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1811,
+        "completion_tokens": 9,
+        "total_tokens": 1820,
+        "prompt_tokens_details": {
+         "cached_tokens": 0,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3100,
+        "completion_tokens": 35,
+        "total_tokens": 3135,
+        "prompt_tokens_details": {
+         "cached_tokens": 1728,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12734,
+        "completion_tokens": 43,
+        "total_tokens": 12777,
+        "prompt_tokens_details": {
+         "cached_tokens": 1728,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 17378,
+        "completion_tokens": 233,
+        "total_tokens": 17611,
+        "prompt_tokens_details": {
+         "cached_tokens": 17344,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Khóa học lái xe khai giảng trước ngày 01/7/2026 nhưng chưa kiểm tra hoàn thành khóa học thì xét hoàn thành theo quy định nào?",
+     "answer": "Đối với trường hợp khóa học lái xe khai giảng trước ngày 01/7/2026 nhưng chưa kiểm tra hoàn thành khóa học, việc xét hoàn thành và sát hạch được quy định như sau:\n\nNgười học lái xe đã được đào tạo hoặc đang được đào tạo lái xe trước ngày Luật Trật tự, an toàn giao thông đường bộ có hiệu lực thi hành mà chưa được sát hạch, cấp giấy phép lái xe thì được sát hạch, cấp giấy phép lái xe theo hạng giấy phép lái xe đổi, cấp lại quy định tại khoản 3 Điều 89 của Luật này (Điều 89, khoản 4 – 36/2024/QH15).\n\nCụ thể, việc đối chiếu hạng giấy phép lái xe khi sát hạch sẽ áp dụng theo bảng chuyển đổi tại khoản 3 Điều 89 Luật Trật tự, an toàn giao thông đường bộ (ví dụ: hạng B1, B2 được đổi/cấp lại sang hạng B hoặc hạng C1) (Điều 89, khoản 3 – 36/2024/QH15).",
+     "ok": false,
+     "missing": [
+      [
+       "14/2025"
+      ],
+      [
+       "điều 15"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 17.7,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"26\"})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"67-69\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 94370,
+      "completion_tokens": 405,
+      "total_tokens": 94775,
+      "prompt_tokens_details": {
+       "cached_tokens": 43136,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1829,
+        "completion_tokens": 9,
+        "total_tokens": 1838,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3118,
+        "completion_tokens": 35,
+        "total_tokens": 3153,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12752,
+        "completion_tokens": 42,
+        "total_tokens": 12794,
+        "prompt_tokens_details": {
+         "cached_tokens": 12288,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 14071,
+        "completion_tokens": 35,
+        "total_tokens": 14106,
+        "prompt_tokens_details": {
+         "cached_tokens": 12672,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 29999,
+        "completion_tokens": 41,
+        "total_tokens": 30040,
+        "prompt_tokens_details": {
+         "cached_tokens": 12288,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 32601,
+        "completion_tokens": 243,
+        "total_tokens": 32844,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Học viên học lái xe hạng B mà quá một năm vẫn chưa đủ điều kiện xét hoàn thành khóa học thì phải làm sao?",
+     "answer": "Đối với học viên học lái xe hạng B, nếu quá thời hạn 01 (một) năm kể từ ngày cơ sở đào tạo lái xe tổ chức xét hoàn thành khóa đào tạo lần đầu mà vẫn không đủ điều kiện để được xét hoàn thành khóa đào tạo thì học viên phải tham gia đào tạo lại theo khóa đào tạo mới (khoản 5 Điều 6 – Thông tư 14/2025/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.9,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\": \"94_2026_ND-CP.pdf\"})",
+      "get_document_structure({\"doc_name\": \"17_2026_TT-BXD.pdf\"})",
+      "get_document_structure({\"doc_name\": \"14_2025_TT-BXD.pdf\"})",
+      "get_page_content({\"doc_name\": \"14_2025_TT-BXD.pdf\", \"pages\": \"4-5\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 87239,
+      "completion_tokens": 236,
+      "total_tokens": 87475,
+      "prompt_tokens_details": {
+       "cached_tokens": 46688,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1821,
+        "completion_tokens": 9,
+        "total_tokens": 1830,
+        "prompt_tokens_details": {
+         "cached_tokens": 1760,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3114,
+        "completion_tokens": 93,
+        "total_tokens": 3207,
+        "prompt_tokens_details": {
+         "cached_tokens": 1792,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 40054,
+        "completion_tokens": 40,
+        "total_tokens": 40094,
+        "prompt_tokens_details": {
+         "cached_tokens": 3104,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 42250,
+        "completion_tokens": 94,
+        "total_tokens": 42344,
+        "prompt_tokens_details": {
+         "cached_tokens": 40032,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Làn đường trong sân sát hạch phải rộng tối thiểu bao nhiêu mét?",
+     "answer": "[LỖI] PageIndexAPIError: The agent did not finish within max_turns (the default limit). Raise max_turns, or narrow the question.",
+     "ok": false,
+     "missing": [
+      [
+       "3,5"
+      ],
+      [
+       "2.1.7"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 10.9,
+     "tool_calls": [],
+     "usage": {}
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 3 là bao nhiêu?",
+     "answer": "Diện tích của trung tâm sát hạch lái xe loại 3 không được nhỏ hơn 4.000 m2 (khoản 6, Điều 24 – Nghị định 94/2026/NĐ-CP).",
+     "ok": false,
+     "missing": [
+      [
+       "3.600",
+       "3600"
+      ],
+      [
+       "2.1.5"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 2.1,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"14-16\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 33412,
+      "completion_tokens": 146,
+      "total_tokens": 33558,
+      "prompt_tokens_details": {
+       "cached_tokens": 30464,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1814,
+        "completion_tokens": 9,
+        "total_tokens": 1823,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3103,
+        "completion_tokens": 35,
+        "total_tokens": 3138,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12737,
+        "completion_tokens": 45,
+        "total_tokens": 12782,
+        "prompt_tokens_details": {
+         "cached_tokens": 12288,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 15758,
+        "completion_tokens": 57,
+        "total_tokens": 15815,
+        "prompt_tokens_details": {
+         "cached_tokens": 15360,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Xe dùng để sát hạch bằng A1 phải có dung tích xi lanh trong khoảng nào?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể về khoảng dung tích xi lanh của xe dùng để sát hạch bằng lái xe hạng A1.\n\nNghị định 94/2026/NĐ-CP chỉ quy định xe sát hạch hạng A1, A phải sử dụng loại ly hợp điều khiển tự động hoặc loại ly hợp điều khiển bằng tay và bảo đảm yêu cầu kỹ thuật theo Quy chuẩn kỹ thuật quốc gia về Trung tâm sát hạch lái xe cơ giới đường bộ (Điều 24, khoản 7, điểm a – 94/2026/NĐ-CP).\n\nĐể biết chi tiết về thông số kỹ thuật (như dung tích xi lanh), bạn vui lòng tra cứu thêm tại Quy chuẩn kỹ thuật quốc gia về Trung tâm sát hạch lái xe cơ giới đường bộ hoặc liên hệ cơ quan có thẩm quyền/Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "70"
+      ],
+      [
+       "125"
+      ],
+      [
+       "2.2.2"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 3.0,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"94_2026_ND-CP.pdf\"})",
+      "get_page_content({\"doc_name\":\"94_2026_ND-CP.pdf\",\"pages\":\"14-16,20-21\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 35697,
+      "completion_tokens": 298,
+      "total_tokens": 35995,
+      "prompt_tokens_details": {
+       "cached_tokens": 34024,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1935,
+        "completion_tokens": 9,
+        "total_tokens": 1944,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3224,
+        "completion_tokens": 35,
+        "total_tokens": 3259,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 12858,
+        "completion_tokens": 51,
+        "total_tokens": 12909,
+        "prompt_tokens_details": {
+         "cached_tokens": 12826,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 17680,
+        "completion_tokens": 203,
+        "total_tokens": 17883,
+        "prompt_tokens_details": {
+         "cached_tokens": 17562,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bài sát hạch xử lý tình huống giả định trên đường cho hạng A1, A theo QCVN 15:2026/BCA được áp dụng từ khi nào?",
+     "answer": "Bài sát hạch xử lý tình huống giả định trên đường cho hạng A1, A theo Quy chuẩn QCVN 15:2026/BCA được áp dụng từ ngày **01/01/2028** (Điều 2 – 107/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 2.7,
+     "tool_calls": [
+      "browse_documents({})",
+      "browse_documents({\"offset\":10})",
+      "get_document_structure({\"doc_name\":\"107_2026_TT-BCA.pdf\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 22726,
+      "completion_tokens": 141,
+      "total_tokens": 22867,
+      "prompt_tokens_details": {
+       "cached_tokens": 19456,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1833,
+        "completion_tokens": 9,
+        "total_tokens": 1842,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3122,
+        "completion_tokens": 18,
+        "total_tokens": 3140,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3697,
+        "completion_tokens": 37,
+        "total_tokens": 3734,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 14074,
+        "completion_tokens": 77,
+        "total_tokens": 14151,
+        "prompt_tokens_details": {
+         "cached_tokens": 13312,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+     "answer": "Lệ phí cấp, đổi, cấp lại giấy phép lái xe (bao gồm cả giấy phép lái xe quốc gia và quốc tế) là 115.000 đồng/lần (Phụ lục – Thông tư 154/2025/TT-BTC).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 2.6,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"154_2025_TT-BTC.pdf\"})",
+      "get_page_content({\"doc_name\":\"154_2025_TT-BTC.pdf\",\"pages\":\"1-4\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 16328,
+      "completion_tokens": 155,
+      "total_tokens": 16483,
+      "prompt_tokens_details": {
+       "cached_tokens": 8960,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1806,
+        "completion_tokens": 9,
+        "total_tokens": 1815,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3095,
+        "completion_tokens": 36,
+        "total_tokens": 3131,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3853,
+        "completion_tokens": 44,
+        "total_tokens": 3897,
+        "prompt_tokens_details": {
+         "cached_tokens": 3072,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 7574,
+        "completion_tokens": 66,
+        "total_tokens": 7640,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe máy vượt đèn đỏ bị phạt bao nhiêu tiền?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung về mức phạt tiền đối với hành vi xe máy vượt đèn đỏ.\n\nCác tài liệu hiện có (như Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15) chủ yếu quy định về quy tắc giao thông, điều kiện phương tiện và người điều khiển, nhưng không chi tiết về mức xử phạt vi phạm hành chính.\n\nĐể biết chính xác số tiền phạt, bạn vui lòng liên hệ cơ quan Công an giao thông có thẩm quyền hoặc tra cứu tại Cổng Dịch vụ công quốc gia.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.3,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 24162,
+      "completion_tokens": 177,
+      "total_tokens": 24339,
+      "prompt_tokens_details": {
+       "cached_tokens": 5364,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1926,
+        "completion_tokens": 9,
+        "total_tokens": 1935,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3215,
+        "completion_tokens": 35,
+        "total_tokens": 3250,
+        "prompt_tokens_details": {
+         "cached_tokens": 1818,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19021,
+        "completion_tokens": 133,
+        "total_tokens": 19154,
+        "prompt_tokens_details": {
+         "cached_tokens": 1728,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái hạng C1 được lái những loại xe nào?",
+     "answer": "Giấy phép lái xe hạng C1 được điều khiển các loại xe sau:\n\n- Xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg.\n- Các loại xe ô tô tải quy định cho giấy phép lái xe hạng C1 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg.\n- Các loại xe quy định cho giấy phép lái xe hạng B (bao gồm: xe ô tô chở người đến 08 chỗ không kể chỗ của người lái xe; xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến 3.500 kg; các loại xe ô tô quy định cho giấy phép lái xe hạng B kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg).\n\n(Điều 57, khoản 1, điểm đ và d – 36/2024/QH15)",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 18.2,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"43-44\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 44993,
+      "completion_tokens": 309,
+      "total_tokens": 45302,
+      "prompt_tokens_details": {
+       "cached_tokens": 6144,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 1806,
+        "completion_tokens": 9,
+        "total_tokens": 1815,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3095,
+        "completion_tokens": 35,
+        "total_tokens": 3130,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19023,
+        "completion_tokens": 45,
+        "total_tokens": 19068,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 21069,
+        "completion_tokens": 220,
+        "total_tokens": 21289,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    },
+    {
+     "q": "Bằng đó có thời hạn bao lâu?",
+     "answer": "Giấy phép lái xe hạng C1 có thời hạn 10 năm kể từ ngày cấp.\n\n(Điều 57, khoản 5, điểm b – 36/2024/QH15)",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 3.7,
+     "tool_calls": [
+      "browse_documents({})",
+      "get_document_structure({\"doc_name\":\"36_2024_QH15.pdf\"})",
+      "get_page_content({\"doc_name\":\"36_2024_QH15.pdf\",\"pages\":\"43-44\"})"
+     ],
+     "usage": {
+      "prompt_tokens": 45929,
+      "completion_tokens": 141,
+      "total_tokens": 46070,
+      "prompt_tokens_details": {
+       "cached_tokens": 7808,
+       "cache_write_tokens": 0
+      },
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      },
+      "request_usage_entries": [
+       {
+        "prompt_tokens": 2040,
+        "completion_tokens": 9,
+        "total_tokens": 2049,
+        "prompt_tokens_details": {
+         "cached_tokens": 1664,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 3329,
+        "completion_tokens": 35,
+        "total_tokens": 3364,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 19257,
+        "completion_tokens": 45,
+        "total_tokens": 19302,
+        "prompt_tokens_details": {
+         "cached_tokens": 1408,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       },
+       {
+        "prompt_tokens": 21303,
+        "completion_tokens": 52,
+        "total_tokens": 21355,
+        "prompt_tokens_details": {
+         "cached_tokens": 3328,
+         "cache_write_tokens": 0
+        },
+        "completion_tokens_details": {
+         "reasoning_tokens": 0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
