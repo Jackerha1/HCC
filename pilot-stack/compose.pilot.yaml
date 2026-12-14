@@ -1,0 +1,25 @@
+# Additions to HCC-BE/docker/compose.dev.yaml for the pilot (pilot-stack.sh): Weaviate, the plugin daemon's database
+# and its plugin storage are the pilot's own, so the parity harness and HCC-FE's e2e runs (which reset hcc,
+# dify_plugin and the shared volumes) never touch them. Relative paths are relative to HCC-BE/docker.
+services:
+  weaviate:
+    volumes: !override
+      - pilot_weaviate:/var/lib/weaviate
+      - ./weaviate-backups:/var/lib/weaviate-backups
+  plugin_daemon_permissions:
+    volumes: !override
+      - pilot_plugin_daemon:/app/storage
+  plugin_daemon:
+    environment:
+      DB_DATABASE: dify_plugin_pilot
+    volumes: !override
+      - pilot_plugin_daemon:/app/storage
+      - ../../plugin-packages/keys/hcc-local.public.pem:/app/keys/hcc-local.public.pem:ro
+
+volumes:
+  pilot_weaviate:
+    external: true
+    name: hcc-pilot-weaviate
+  pilot_plugin_daemon:
+    external: true
+    name: hcc-pilot-plugin-daemon

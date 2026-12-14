@@ -3,3 +3,5 @@ __pycache__/
 # the PageIndex comparison: its virtualenv and the PDFs build-pdfs.py renders from kb-docs
 pageindex-eval/py312/
 pageindex-eval/docs/
+# the pilot stack's pid files and logs
+pilot-stack/.state/
