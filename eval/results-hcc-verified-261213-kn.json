@@ -1,0 +1,488 @@
+{
+ "passed": 27,
+ "total": 30,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái xe hạng C có thời hạn sử dụng bao lâu?",
+     "answer": "Giấy phép lái xe hạng C có thời hạn 05 năm kể từ ngày cấp (điểm c khoản 5 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 15.6,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi muốn lái xe khách 30 chỗ ngồi thì cần bằng lái hạng nào?",
+     "answer": "Để lái xe khách 30 chỗ ngồi, bạn cần giấy phép lái xe hạng D (điểm i khoản 1 Điều 57 Luật 36/2024/QH15).\n\nGiải thích: Giấy phép lái xe hạng D được cấp cho người lái xe ô tô chở người (kể cả xe buýt) trên 29 chỗ không kể chỗ của người lái xe (điểm i khoản 1 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 11.0,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Nếu bằng lái bị trừ hết 12 điểm thì bao lâu sau tôi mới được kiểm tra lại để phục hồi điểm?",
+     "answer": "Sau thời hạn ít nhất là 06 tháng kể từ ngày bị trừ hết điểm, bạn được tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ do lực lượng Cảnh sát giao thông tổ chức; nếu có kết quả đạt yêu cầu thì được phục hồi đủ 12 điểm (khoản 3 Điều 58 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.4,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bao nhiêu tuổi thì được cấp bằng lái xe hạng CE?",
+     "answer": "Người đủ 24 tuổi trở lên được cấp giấy phép lái xe hạng CE (điểm d khoản 1 Điều 59 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 11.9,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tài xế lái xe khách giường nằm thì được lái tối đa đến bao nhiêu tuổi?",
+     "answer": "Tuổi tối đa của tài xế lái xe khách giường nằm được quy định như sau:\n\n- Đối với nam: đủ 57 tuổi (điểm e khoản 1 Điều 59 Luật 36/2024/QH15).\n- Đối với nữ: đủ 55 tuổi (điểm e khoản 1 Điều 59 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.4,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế có thời hạn tối đa bao lâu?",
+     "answer": "Giấy phép lái xe quốc tế có thời hạn không quá 03 năm kể từ ngày cấp và phải phù hợp với thời hạn còn hiệu lực của giấy phép lái xe quốc gia (điểm a khoản 8 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.6,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+     "answer": "Hồ sơ đổi giấy phép lái xe bao gồm các giấy tờ sau tùy theo từng trường hợp:\n\n**Trường hợp đổi giấy phép lái xe thông thường:**\n- Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử); nếu lỗi kỹ thuật không sử dụng được bản điện tử thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn theo quy định của pháp luật về khám bệnh, chữa bệnh cấp (điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n- Hộ chiếu còn thời hạn sử dụng đối với người nước ngoài, người Việt Nam định cư ở nước ngoài (điểm b khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n- Các giấy tờ khác thể hiện thông tin để đối chiếu nếu thuộc trường hợp được quy định tại điểm c khoản 1 Điều 21 (điểm c khoản 2 Điều 21 Thông tư 108/2026/TT-BCA).\n\n**Trường hợp đổi giấy phép lái xe quân sự do Bộ Quốc phòng cấp:**\n- Bản sao giấy tờ chứng minh thôi không còn phục vụ trong lực lượng Quân đội nhân dân (điểm a khoản 2 Điều 22 Thông tư 108/2026/TT-BCA).\n- Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử); nếu lỗi kỹ thuật không sử dụng được bản điện tử thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn theo quy định của pháp luật về khám bệnh, chữa bệnh cấp (điểm b khoản 2 Điều 22 Thông tư 108/2026/TT-BCA).\n- Giấy phép lái xe quân sự còn thời hạn sử dụng hoặc xác nhận của cơ quan có thẩm quyền của Bộ Quốc phòng về việc đã được cấp giấy phép lái xe quân sự, tình trạng còn thời hạn sử dụng (điểm c khoản 2 Điều 22 Thông tư 108/2026/TT-BCA).\n\n**Trường hợp đổi giấy phép lái xe trong Công an nhân dân:**\n- Giấy phép lái xe trong trường hợp không có trong cơ sở dữ liệu quản lý giấy phép lái xe trong Công an nhân dân hoặc sổ quản lý giấy phép lái xe; hoặc bản cam kết trong trường hợp giấy phép lái xe bị mất nhưng còn hồ sơ gốc (điểm a khoản 2 Điều 23 Thông tư 108/2026/TT-BCA).\n- Bản sao giấy tờ chứng minh thôi không còn phục vụ trong lực lượng Công an nhân dân hoặc công văn đề nghị đổi giấy phép lái xe trong Công an nhân dân của đơn vị để phục vụ yêu cầu công tác (điểm b khoản 2 Điều 23 Thông tư 108/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 15.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Nộp đủ hồ sơ đổi bằng lái xe rồi thì sau bao lâu tôi nhận được bằng mới?",
+     "answer": "Thời hạn nhận bằng lái xe mới sau khi nộp đủ hồ sơ hợp lệ như sau:\n\n- Đối với việc tích hợp giấy phép lái xe trên ứng dụng định danh Quốc gia hoặc các ứng dụng của lực lượng Công an nhân dân: trong thời hạn 01 ngày (điểm c khoản 3 Điều 22 Thông tư 108/2026/TT-BCA).\n- Đối với trường hợp người dân có nhu cầu in và trả giấy phép lái xe: trong thời hạn 2,5 ngày làm việc (điểm c khoản 3 Điều 22 Thông tư 108/2026/TT-BCA).",
+     "ok": false,
+     "missing": [
+      [
+       "điều 21"
+      ]
+     ],
+     "wrong": [
+      "re:\\b0?5 ngày làm việc"
+     ],
+     "seconds": 11.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bị mất bằng lái xe còn hạn thì có được cấp lại không? Trường hợp nào không được cấp lại?",
+     "answer": "Có, người có giấy phép lái xe còn thời hạn sử dụng mà bị mất được đề nghị cấp lại giấy phép lái xe (khoản 1 Điều 20 Thông tư 108/2026/TT-BCA).\n\nCác trường hợp không được cấp lại giấy phép lái xe bao gồm:\n- Thông tin giấy phép lái xe không có trong hệ thống thông tin giấy phép lái xe tại Cục Cảnh sát giao thông hoặc không có trong bảng kê danh sách cấp giấy phép lái xe (sổ quản lý) (khoản 2 Điều 20 Thông tư 108/2026/TT-BCA).\n- Người vi phạm pháp luật về trật tự, an toàn giao thông đường bộ chưa thực hiện xong yêu cầu của cơ quan nhà nước có thẩm quyền về giải quyết, xử lý vụ việc vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ (khoản 2 Điều 20 Thông tư 108/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.1,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi đã có bằng lái ô tô còn hạn, giờ thi thêm bằng xe máy hạng A thì có phải thi lý thuyết không?",
+     "answer": "Không, bạn không phải thi lý thuyết.\n\n- Thí sinh dự sát hạch lái xe hạng A1, A có giấy phép lái xe ô tô còn hiệu lực được miễn sát hạch lý thuyết (điểm c khoản 1 Điều 4 Thông tư 108/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.9,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Thi thực hành bằng lái xe máy hạng A1 trong sa hình gồm những bài nào?",
+     "answer": "Thi thực hành bằng lái xe máy hạng A1 trong sa hình gồm bài sau:\n\n- Bài sát hạch hình số 8 (mục 2.1.13.1 QCVN 15:2026/BCA).",
+     "ok": false,
+     "missing": [
+      [
+       "đường thẳng"
+      ],
+      [
+       "vạch cản"
+      ],
+      [
+       "gồ ghề"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.1,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": false,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe quốc tế do Việt Nam cấp có dùng để lái xe ở Việt Nam được không?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": false,
+     "missing": [
+      [
+       "không có giá trị"
+      ],
+      [
+       "điều 30"
+      ]
+     ],
+     "wrong": [],
+     "seconds": 7.5,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Muốn làm giáo viên dạy thực hành lái xe thì cần những tiêu chuẩn gì?",
+     "answer": "Để làm giáo viên dạy thực hành lái xe, bạn cần đáp ứng các tiêu chuẩn sau:\n\n- Có bằng tốt nghiệp trung cấp chuyên nghiệp hoặc trung cấp nghề hoặc bằng nghề trở lên (điểm a khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Có giấy phép lái xe hạng tương ứng hoặc cao hơn hạng xe đào tạo (điểm b khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Có một trong các văn bằng, chứng chỉ về trình độ nghiệp vụ sư phạm sau (điểm c khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP):\n    - Bằng cử nhân thuộc ngành đào tạo giáo viên trở lên; Bằng tốt nghiệp cao đẳng sư phạm, cao đẳng sư phạm kỹ thuật (điểm b khoản 1 Điều 10 Nghị định 94/2026/NĐ-CP).\n    - Chứng chỉ sư phạm dạy nghề dạy trình độ sơ cấp nghề; Chứng chỉ nghiệp vụ sư phạm dạy trình độ sơ cấp; Chứng chỉ bồi dưỡng sư phạm bậc 1 trở lên (điểm b khoản 1 Điều 10 Nghị định 94/2026/NĐ-CP).\n- Đã qua tập huấn về nghiệp vụ dạy thực hành lái xe theo chương trình khung quy định tại Phụ lục II kèm theo Nghị định 94/2026/NĐ-CP (điểm d khoản 2 Điều 10 Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.3,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Cơ quan nào cấp giấy phép xe tập lái và giấy phép đó có hiệu lực bao lâu?",
+     "answer": "- Cơ quan cấp giấy phép xe tập lái: Sở Xây dựng cấp cho xe tập lái của cơ sở đào tạo do địa phương quản lý (khoản 1 Điều 15 Nghị định 94/2026/NĐ-CP).\n- Thời hạn hiệu lực: Giấy phép xe tập lái có hiệu lực tương ứng với thời hạn hiệu lực ghi trên giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhưng không vượt quá thời hạn sử dụng hợp pháp đối với xe tập lái (khoản 1 Điều 15 Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Ai cấp giấy phép sát hạch cho trung tâm sát hạch lái xe? Trung tâm loại 1 phải sát hạch tối thiểu những hạng nào?",
+     "answer": "- Phòng Cảnh sát giao thông cấp, cấp lại giấy phép sát hạch cho trung tâm sát hạch lái xe trên địa bàn nếu đáp ứng đủ điều kiện quy định tại Điều 23, Điều 24, Điều 25 của Nghị định 94/2026/NĐ-CP (khoản 1 Điều 26 Nghị định 94/2026/NĐ-CP).\n- Trung tâm sát hạch lái xe loại 1 phải cung cấp dịch vụ để sát hạch tối thiểu các hạng giấy phép lái xe A1, A, B, C1, C, D2, D (khoản 1 Điều 26 Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.6,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Nghị định 160/2024/NĐ-CP về đào tạo và sát hạch lái xe hiện còn được áp dụng không?",
+     "answer": "Nghị định 160/2024/NĐ-CP hiện không còn được áp dụng.\n\nVì Nghị định 94/2026/NĐ-CP có hiệu lực từ ngày 01/07/2026 đã thay thế và bãi bỏ Nghị định số 160/2024/NĐ-CP ngày 18 tháng 12 năm 2024 của Chính phủ quy định về hoạt động đào tạo và sát hạch lái xe (khoản 2 Điều 41 Nghị định 94/2026/NĐ-CP).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Từ bằng D nâng lên bằng CE thì cần thời gian lái xe an toàn bao lâu?",
+     "answer": "Thời gian lái xe an toàn để nâng từ bằng D lên bằng CE là từ 02 năm trở lên (điểm a khoản 2 Điều 13 Thông tư 14/2025/TT-BXD được sửa đổi, bổ sung bởi Điều 5 Thông tư 17/2026/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.2,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Người có bằng D1 muốn nâng lên hạng CE phải có bao nhiêu năm lái xe an toàn?",
+     "answer": "Người có bằng D1 muốn nâng lên hạng CE phải có thời gian lái xe an toàn từ 03 năm trở lên (khoản 2 Điều 13 Thông tư 14/2025/TT-BXD được sửa đổi, bổ sung bởi Điều 5 Thông tư 17/2026/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.7,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ học nâng hạng bằng lái lên hạng D2 gồm những gì?",
+     "answer": "Hồ sơ của người học lái xe nâng hạng lên hạng D2 bao gồm 01 bộ hồ sơ nộp cho cơ sở đào tạo (trực tiếp, dịch vụ bưu chính hoặc trên môi trường điện tử) với các giấy tờ sau:\n\n- Các giấy tờ quy định tại khoản 1 Điều 14 Thông tư 14/2025/TT-BXD (điểm a khoản 2 Điều 14 Thông tư 14/2025/TT-BXD).\n- Bản sao xác nhận hoàn thành chương trình giáo dục trung học cơ sở trở lên hoặc bằng tốt nghiệp trung học cơ sở trở lên (xuất trình bản sao kèm bản chính để đối chiếu hoặc bản sao có chứng thực hoặc bản sao điện tử được chứng thực từ bản chính hoặc bản sao điện tử từ sổ gốc) (Điều 6 Thông tư 17/2026/TT-BXD (Sửa đổi, bổ sung điểm b khoản 2 của Điều 14 Thông tư 14/2025/TT-BXD)).\n- Bản khai thời gian lái xe an toàn theo mẫu quy định tại Phụ lục XI ban hành kèm theo Thông tư 14/2025/TT-BXD (điểm c khoản 2 Điều 14 Thông tư 14/2025/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.1,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Học lái xe ô tô hạng B số tự động thì tổng thời gian đào tạo tối thiểu là bao nhiêu giờ?",
+     "answer": "Tổng thời gian đào tạo tối thiểu đối với học lái xe ô tô hạng B số tự động là 196 giờ (khoản 1 Điều 2 Thông tư 17/2026/TT-BXD (Sửa đổi, bổ sung khoản 1 Điều 6 Thông tư 14/2025/TT-BXD)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Một xe tập lái hạng B được xếp tối đa bao nhiêu học viên học thực hành?",
+     "answer": "Một xe tập lái hạng B được xếp tối đa không quá 05 học viên trong nhóm học thực hành lái xe (điểm b khoản 2 Điều 6 Thông tư 14/2025/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Khóa học lái xe khai giảng trước ngày 01/7/2026 nhưng chưa kiểm tra hoàn thành khóa học thì xét hoàn thành theo quy định nào?",
+     "answer": "Đối với các khóa đào tạo đã khai giảng trước ngày 01/7/2026 nhưng chưa thực hiện việc kiểm tra hoàn thành khóa đào tạo trước ngày này, việc xét hoàn thành được quy định như sau:\n\n- Cơ sở đào tạo đánh giá kết quả học tập nội dung đào tạo lý thuyết và thực hành của học viên để xét hoàn thành khóa đào tạo theo quy định tại Thông tư số 14/2025/TT-BXD ngày 30 tháng 6 năm 2025 của Bộ trưởng Bộ Xây dựng (khoản 1 Điều 15 Thông tư 17/2026/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 9.3,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Học viên học lái xe hạng B mà quá một năm vẫn chưa đủ điều kiện xét hoàn thành khóa học thì phải làm sao?",
+     "answer": "Học viên phải tham gia đào tạo lại theo khóa đào tạo mới (khoản 5 Điều 6 Thông tư 14/2025/TT-BXD).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.3,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Làn đường trong sân sát hạch phải rộng tối thiểu bao nhiêu mét?",
+     "answer": "Làn đường trong sân sát hạch phải rộng tối thiểu 3,5 m (mục 2.1.7 QCVN 15:2026/BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.4,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 3 là bao nhiêu?",
+     "answer": "Diện tích sân sát hạch tối thiểu của trung tâm sát hạch loại 3 là không nhỏ hơn 3.600 m2 (mục 2.1.5.3 QCVN 15:2026/BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 7.5,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe dùng để sát hạch bằng A1 phải có dung tích xi lanh trong khoảng nào?",
+     "answer": "Xe dùng để sát hạch bằng A1 phải có dung tích làm việc của xi lanh từ 70 cm3 đến 125 cm3 (mục 2.2.2 QCVN 15:2026/BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.0,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bài sát hạch xử lý tình huống giả định trên đường cho hạng A1, A theo QCVN 15:2026/BCA được áp dụng từ khi nào?",
+     "answer": "Bài sát hạch xử lý tình huống giả định trên đường cho hạng A1, A theo QCVN 15:2026/BCA được áp dụng từ ngày 01 tháng 01 năm 2028 (điểm b khoản 2 Điều 2 Thông tư 107/2026/TT-BCA (QCVN 15:2026/BCA)).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 10.6,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+     "answer": "Lệ phí cấp, đổi, cấp lại giấy phép lái xe đối với thi sát hạch lái xe các hạng xe A1, A, B1 là 115.000 đồng/lần (Thông tư 154/2025/TT-BTC).\n\nNguồn: Thông tư 154/2025/TT-BTC.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.6,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Xe máy vượt đèn đỏ bị phạt bao nhiêu tiền?",
+     "answer": "Các văn bản hiện có chưa quy định cụ thể nội dung này. Anh/chị vui lòng liên hệ cơ quan có thẩm quyền hoặc Cổng Dịch vụ công quốc gia để được hướng dẫn.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 4.8,
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái hạng C1 được lái những loại xe nào?",
+     "answer": "Giấy phép lái xe hạng C1 được lái các loại xe sau:\n\n- Ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế trên 3.500 kg đến 7.500 kg (điểm đ khoản 1 Điều 57 Luật 36/2024/QH15).\n- Các loại xe ô tô tải quy định cho giấy phép lái xe hạng C1 kéo rơ moóc có khối lượng toàn bộ theo thiết kế đến 750 kg (điểm đ khoản 1 Điều 57 Luật 36/2024/QH15).\n- Các loại xe quy định cho giấy phép lái xe hạng B (điểm đ khoản 1 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.0,
+     "sources": []
+    },
+    {
+     "q": "Bằng đó có thời hạn bao lâu?",
+     "answer": "Giấy phép lái xe hạng C1 có thời hạn 10 năm kể từ ngày cấp (điểm b khoản 5 Điều 57 Luật 36/2024/QH15).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 8.8,
+     "sources": []
+    }
+   ]
+  }
+ ]
+}

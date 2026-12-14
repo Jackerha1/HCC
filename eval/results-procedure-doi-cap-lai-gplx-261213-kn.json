@@ -1,0 +1,262 @@
+{
+ "passed": 14,
+ "total": 14,
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái ô tô của tôi sắp hết hạn, đổi thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 2.7,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi bị mất bằng lái xe máy, làm lại ở đâu?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.5,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hướng dẫn đổi, cấp lại giấy phép lái xe",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 0.6,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng B quá hạn 2 năm thì thủ tục cấp lại thế nào?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Muốn gộp bằng xe máy với bằng ô tô thì làm sao?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.5,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ok": true,
+   "turns": [
+    {
+     "q": "doi bang lai xe tren vneid lam the nao",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.1,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Hồ sơ đổi giấy phép lái xe gồm những gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.3,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Bằng lái ô tô của tôi sắp hết hạn, đổi thế nào?",
+     "answer": "**Đổi, cấp lại giấy phép lái xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Giấy phép lái xe của anh/chị đang thế nào? **Còn hạn hoặc sắp hết hạn, muốn đổi giấy phép mới**\n- Anh/chị là **Người Việt Nam ở trong nước**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Đã có**\n\n### Trường hợp của anh/chị\n\n- Người có giấy phép lái xe do Việt Nam cấp được đổi giấy phép **trước khi hết hạn** nếu có nhu cầu. *(Căn cứ: điểm b khoản 1 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Thời hạn giấy phép lái xe: hạng A1, A, B1 không thời hạn; hạng B và C1 có thời hạn 10 năm; hạng C, D1, D2, D, BE, C1E, CE, D1E, D2E và DE có thời hạn 05 năm, kể từ ngày cấp. *(Căn cứ: khoản 5 Điều 57 Luật 36/2024/QH15)*\n\n### Nơi nộp và cách nộp\n\n- Nộp hồ sơ **trực tuyến** trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID hoặc các ứng dụng của Công an nhân dân, kê khai theo hướng dẫn và nộp lệ phí. *(Căn cứ: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Nếu giấy phép chưa có dữ liệu trong hệ thống thông tin giấy phép lái xe, hoặc Cổng Dịch vụ công bị lỗi, thì nộp trực tiếp như người chưa có định danh điện tử. *(Căn cứ: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đổi giấy phép lái xe gồm: *(Căn cứ: khoản 2 Điều 21 Thông tư 108/2026/TT-BCA)*\n  - Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; không dùng được bản điện tử do lỗi kỹ thuật thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn cấp); *(Căn cứ: điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Cơ quan tiếp nhận tra cứu thông tin giấy phép lái xe trong hệ thống; chưa có thông tin thì xác minh. Hồ sơ chưa đúng thì được hướng dẫn bổ sung trong 02 ngày làm việc kể từ ngày nhận hồ sơ. *(Căn cứ: điểm b khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n\n### Thời hạn, nhận kết quả và lệ phí\n\n- Giấy phép lái xe được cấp và tích hợp trên VNeID hoặc ứng dụng của Công an nhân dân trong **01 ngày** kể từ khi nhận đủ hồ sơ hợp lệ; cần bản in thì được in và trả trong **2,5 ngày làm việc**. *(Căn cứ: điểm c khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Nhận giấy phép tại Phòng Cảnh sát giao thông, Công an cấp xã nơi bố trí điểm tiếp nhận, hoặc qua bưu chính. *(Căn cứ: điểm d khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Lệ phí cấp, đổi, cấp lại giấy phép lái xe: **115.000 đồng**/lần. *(Căn cứ: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC)*\n\n### Trường hợp không giải quyết\n\n- Không đổi giấy phép khi: không còn giấy phép đã cấp và thông tin giấy phép không có trong hệ thống của Cục Cảnh sát giao thông hoặc sổ quản lý; hoặc người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu cầu xử lý vi phạm hành chính. *(Căn cứ: điểm đ khoản 1 Điều 21 Thông tư 108/2026/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f9217-74e4-73e4-a228-bb4a73425e67\">Mở thủ tục đổi, cấp lại giấy phép lái xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.4,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy phép lái xe hạng B quá hạn 2 năm thì thủ tục cấp lại thế nào?",
+     "answer": "**Đổi, cấp lại giấy phép lái xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Giấy phép lái xe của anh/chị đang thế nào? **Giấy phép ô tô đã quá hạn từ 1 năm trở lên (kể cả bị mất)**\n- Anh/chị là **Người Việt Nam ở trong nước**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Đã có**\n\n### Trường hợp của anh/chị\n\n- Giấy phép ô tô quá hạn từ đủ 01 năm trở lên thì không đổi được mà phải **sát hạch lý thuyết, thực hành lái xe trong hình và trên đường** để được cấp giấy phép lái xe. *(Căn cứ: điểm a khoản 2 Điều 19 Thông tư 108/2026/TT-BCA)*\n- Giấy phép phải có tên trong hệ thống thông tin giấy phép lái xe của Cục Cảnh sát giao thông hoặc bảng kê danh sách cấp giấy phép lái xe (sổ quản lý). Cần ôn tập thì đăng ký với cơ sở đào tạo lái xe hoặc trung tâm sát hạch; sát hạch không đạt thì đăng ký với Phòng Cảnh sát giao thông để sát hạch lại. *(Căn cứ: điểm a, điểm b, điểm c khoản 2 Điều 19 Thông tư 108/2026/TT-BCA)*\n\n### Nơi nộp và cách nộp\n\n- Hồ sơ đề nghị sát hạch nộp **trực tuyến** trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID hoặc các ứng dụng của Công an nhân dân, trước kỳ sát hạch ít nhất 07 ngày làm việc; hệ thống bị lỗi thì nộp trực tiếp tại Phòng Cảnh sát giao thông. *(Căn cứ: điểm a, điểm b khoản 1 Điều 9, khoản 3 Điều 16 Thông tư 108/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ đề nghị sát hạch khi giấy phép quá hạn gồm: *(Căn cứ: khoản 3 Điều 16 Thông tư 108/2026/TT-BCA)*\n  - Bản sao giấy phép lái xe (giấy phép bị mất thì cung cấp thông tin về giấy phép); *(Căn cứ: điểm a khoản 3 Điều 16 Thông tư 108/2026/TT-BCA)*\n  - Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; hệ thống bị lỗi thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn cấp); *(Căn cứ: điểm d khoản 3 Điều 16 Thông tư 108/2026/TT-BCA)*\n\n### Thời hạn, nhận kết quả và lệ phí\n\n- Đạt sát hạch thì giấy phép lái xe điện tử được cấp trong 02 giờ kể từ khi kết thúc kỳ sát hạch; cần bản in vật liệu PET thì được in và trả trong 3,5 ngày làm việc. *(Căn cứ: khoản 1 Điều 19 Thông tư 108/2026/TT-BCA)*\n- Lệ phí cấp, đổi, cấp lại giấy phép lái xe: **115.000 đồng**/lần. *(Căn cứ: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC)*\n- Phí sát hạch lái xe ô tô (mỗi lần): lý thuyết **100.000 đồng**, thực hành trong hình **350.000 đồng**, thực hành trên đường giao thông **80.000 đồng**. *(Căn cứ: Điều 3 và điểm b mục 1 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC)*\n\n### Trường hợp không giải quyết\n\n- Chưa sát hạch cho người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu cầu xử lý vi phạm hành chính. *(Căn cứ: khoản 3 Điều 19 Thông tư 108/2026/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f9217-74e4-73e4-a228-bb4a73425e67\">Mở thủ tục đổi, cấp lại giấy phép lái xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.9,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi bị mất bằng lái xe máy, làm lại ở đâu?",
+     "answer": "**Đổi, cấp lại giấy phép lái xe**: hồ sơ theo trường hợp anh/chị đã chọn\n\n- Giấy phép lái xe của anh/chị đang thế nào? **Bị mất, giấy phép vẫn còn thời hạn**\n- Anh/chị là **Người nước ngoài**\n- Anh/chị đã có tài khoản định danh điện tử mức độ 2 (VNeID) chưa? **Chưa có**\n\n### Trường hợp của anh/chị\n\n- Giấy phép còn thời hạn mà bị mất thì được cấp lại; hồ sơ và các bước như đổi giấy phép lái xe. *(Căn cứ: khoản 1 Điều 20 Thông tư 108/2026/TT-BCA)*\n\n### Nơi nộp và cách nộp\n\n- Chưa có định danh điện tử mức độ 2 thì nộp hồ sơ **trực tiếp** tại Công an cấp xã nơi bố trí điểm tiếp nhận hoặc Phòng Cảnh sát giao thông; chụp ảnh tại chỗ hoặc gửi 01 ảnh chân dung nền trắng cỡ 3 cm x 4 cm (hoặc dùng ảnh từ dữ liệu căn cước), và nộp lệ phí. *(Căn cứ: điểm a khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n\n### Hồ sơ cần chuẩn bị\n\n- Hồ sơ cấp lại giấy phép lái xe gồm: *(Căn cứ: khoản 1 Điều 20, khoản 2 Điều 21 Thông tư 108/2026/TT-BCA)*\n  - Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử; không dùng được bản điện tử do lỗi kỹ thuật thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn cấp); *(Căn cứ: điểm a khoản 2 Điều 21 Thông tư 108/2026/TT-BCA)*\n  - Hộ chiếu còn thời hạn sử dụng; *(Căn cứ: điểm b khoản 2 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Cơ quan tiếp nhận tra cứu thông tin giấy phép lái xe trong hệ thống; chưa có thông tin thì xác minh. Hồ sơ chưa đúng thì được hướng dẫn bổ sung trong 02 ngày làm việc kể từ ngày nhận hồ sơ. *(Căn cứ: điểm b khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n\n### Thời hạn, nhận kết quả và lệ phí\n\n- Giấy phép lái xe được cấp và tích hợp trên VNeID hoặc ứng dụng của Công an nhân dân trong **01 ngày** kể từ khi nhận đủ hồ sơ hợp lệ; cần bản in thì được in và trả trong **2,5 ngày làm việc**. *(Căn cứ: điểm c khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Nhận giấy phép tại Phòng Cảnh sát giao thông, Công an cấp xã nơi bố trí điểm tiếp nhận, hoặc qua bưu chính. *(Căn cứ: điểm d khoản 3 Điều 21 Thông tư 108/2026/TT-BCA)*\n- Lệ phí cấp, đổi, cấp lại giấy phép lái xe: **115.000 đồng**/lần. *(Căn cứ: Điều 3 và mục 2 Biểu mức thu phí, lệ phí, Thông tư 154/2025/TT-BTC)*\n\n### Trường hợp không giải quyết\n\n- Không cấp lại khi: thông tin giấy phép không có trong hệ thống của Cục Cảnh sát giao thông hoặc sổ quản lý; hoặc người vi phạm trật tự, an toàn giao thông đường bộ chưa chấp hành xong yêu cầu xử lý vi phạm hành chính. *(Căn cứ: khoản 2 Điều 20 Thông tư 108/2026/TT-BCA)*\n\n---\n\n- Kết quả giải quyết do cán bộ cảnh sát giao thông có thẩm quyền xem xét theo hồ sơ thực tế.\n- **Bản nháp, chưa được cán bộ duyệt.** Danh sách do trợ lý soạn từ văn bản pháp luật để thử nghiệm nội bộ.\n\n**Liên hệ:** [PC08 điền: tên đơn vị]. Địa chỉ: [PC08 điền]. Điện thoại: [PC08 điền]. Giờ làm việc: [PC08 điền].\n\n<button data-variant=\"primary\" data-link=\"https://dichvucong.gov.vn/thu-tuc-hanh-chinh/019f9217-74e4-73e4-a228-bb4a73425e67\">Mở thủ tục đổi, cấp lại giấy phép lái xe trên Cổng Dịch vụ công</button>",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.5,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_gplx",
+     "form_shown": "hi_doi_cap_lai_gplx",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Làm bằng lái xe quốc tế cần giấy tờ gì?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.0,
+     "sources": [],
+     "form_expected": "hi_cap_gplx_quoc_te",
+     "form_shown": "hi_cap_gplx_quoc_te",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Giấy đăng ký xe bị rách, muốn đổi cái mới thì làm sao?",
+     "answer": "",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 1.4,
+     "sources": [],
+     "form_expected": "hi_doi_cap_lai_dang_ky_xe",
+     "form_shown": "hi_doi_cap_lai_dang_ky_xe",
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Tôi có bằng lái của Mỹ, muốn đổi sang bằng lái Việt Nam thì làm thế nào?",
+     "answer": "Để đổi giấy phép lái xe (GPLX) của Mỹ sang GPLX Việt Nam, bạn thực hiện theo quy định sau:\n\n**1. Điều kiện được xét đổi:**\n* Nếu bạn là người nước ngoài cư trú, làm việc, học tập tại Việt Nam: Cần có GPLX quốc gia còn thời hạn sử dụng và một trong các giấy tờ: giấy chứng minh thư ngoại giao, giấy chứng minh thư công vụ, thị thực hoặc thẻ tạm trú còn thời hạn từ 90 ngày trở lên, thẻ thường trú còn giá trị (điểm a khoản 1 Điều 24 Thông tư 108/2026/TT-BCA).\n* Nếu bạn là người Việt Nam (mang quốc tịch Việt Nam): Cần có GPLX quốc gia do cơ quan có thẩm quyền nước ngoài cấp, còn thời hạn sử dụng và đã cư trú, học tập, làm việc ở nước ngoài liên tục từ 03 tháng trở lên (điểm b khoản 1 Điều 24 Thông tư 108/2026/TT-BCA).\n\n**2. Hồ sơ bao gồm:**\n* Bản dịch GPLX nước ngoài ra tiếng Việt được bảo chứng chất lượng dịch thuật của cơ quan Công chứng tại Việt Nam hoặc bản dịch của cơ quan đại diện Việt Nam ở nước ngoài mà người dịch làm việc, đóng dấu giáp lai với bản sao GPLX (điểm a khoản 2 Điều 24 Thông tư 108/2026/TT-BCA).\n* Giấy khám sức khỏe của người lái xe còn hiệu lực (bản điện tử), nếu lỗi kỹ thuật không dùng được bản điện tử thì dùng bản giấy do cơ sở khám bệnh, chữa bệnh đủ tiêu chuẩn cấp (trừ người nước ngoài đổi GPLX theo thời hạn ghi trong thị thực nhập cảnh hoặc thẻ tạm trú) (điểm b khoản 2 Điều 24 Thông tư 108/2026/TT-BCA).\n* Đối với người nước ngoài: Bản sao hoặc bản sao điện tử một trong các giấy tờ: chứng minh thư ngoại giao, giấy chứng minh thư công vụ, thị thực hoặc thẻ tạm trú còn thời hạn từ 90 ngày trở lên, thẻ thường trú còn giá trị (điểm c khoản 2 Điều 24 Thông tư 108/2026/TT-BCA).\n\n**3. Trình tự thực hiện:**\n* Nộp trực tiếp 01 bộ hồ sơ đến Phòng Cảnh sát giao thông hoặc Công an cấp xã nơi được bố trí điểm tiếp nhận hồ sơ, hoặc nộp trực tuyến tại Cổng Dịch vụ công quốc gia (điểm a khoản 3 Điều 24 Thông tư 108/2026/TT-BCA).",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 10.2,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "ok": true,
+   "turns": [
+    {
+     "q": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+     "answer": "Lệ phí cấp, đổi, cấp lại giấy phép lái xe (quốc gia và quốc tế) đối với thi sát hạch lái xe các hạng xe A1, A, B1 là 115.000 đồng/lần (Thông tư 154/2025/TT-BTC).\n\nNguồn: Thông tư 154/2025/TT-BTC.",
+     "ok": true,
+     "missing": [],
+     "wrong": [],
+     "seconds": 6.8,
+     "sources": [],
+     "form_expected": null,
+     "form_shown": null,
+     "route_ok": true
+    }
+   ]
+  }
+ ],
+ "route": {
+  "ok": 14,
+  "total": 14
+ }
+}
