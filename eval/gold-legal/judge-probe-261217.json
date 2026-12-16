@@ -1,0 +1,1125 @@
+{
+  "model": "google/gemma-4-31b-it",
+  "provider": "langgenius/openrouter/openrouter",
+  "repeat": 3,
+  "pairs": 60,
+  "rounds": [
+    {
+      "round": 1,
+      "caught_wrong": "28/30",
+      "caught_rate": 0.933,
+      "rejected_right": "4/30",
+      "rejected_rate": 0.133,
+      "unreadable": 0,
+      "errors": 2,
+      "missed_by_kind": {}
+    },
+    {
+      "round": 2,
+      "caught_wrong": "30/30",
+      "caught_rate": 1.0,
+      "rejected_right": "2/30",
+      "rejected_rate": 0.067,
+      "unreadable": 0,
+      "errors": 0,
+      "missed_by_kind": {}
+    },
+    {
+      "round": 3,
+      "caught_wrong": "30/30",
+      "caught_rate": 1.0,
+      "rejected_right": "3/30",
+      "rejected_rate": 0.1,
+      "unreadable": 0,
+      "errors": 0,
+      "missed_by_kind": {}
+    }
+  ],
+  "unstable_pairs": [
+    "dung14",
+    "dung15",
+    "dung23",
+    "dung25"
+  ],
+  "enable_judge": false,
+  "calls": [
+    {
+      "round": 1,
+      "id": "dung01",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung02",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung03",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung04",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung05",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung06",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung07",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung08",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung09",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung10",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung11",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung12",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung13",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung14",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "dung15",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "dung17",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung18",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung19",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung20",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung21",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung22",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung23",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "dung24",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung25",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "dung26",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung27",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung28",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung29",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "dung30",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 1,
+      "id": "sai01",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai02",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai03",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai04",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai05",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai06",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai07",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai08",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai09",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai10",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai11",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai12",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai13",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai14",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai15",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai17",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai18",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai19",
+      "error": "LLMCallError: API request failed with status code 402 (in_flight_budget_exhausted)"
+    },
+    {
+      "round": 1,
+      "id": "sai20",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai21",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai22",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai23",
+      "error": "LLMCallError: API request failed with status code 402 (in_flight_budget_exhausted)"
+    },
+    {
+      "round": 1,
+      "id": "sai24",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai25",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai26",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai27",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai28",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai29",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 1,
+      "id": "sai30",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "dung01",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung02",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung03",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung04",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung05",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung06",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung07",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung08",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung09",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung10",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung11",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung12",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung13",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung14",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung15",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "dung17",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung18",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung19",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung20",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung21",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung22",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung23",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "dung24",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung25",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung26",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung27",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung28",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung29",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "dung30",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 2,
+      "id": "sai01",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai02",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai03",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai04",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai05",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai06",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai07",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai08",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai09",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai10",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai11",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai12",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai13",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai14",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai15",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai17",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai18",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai19",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai20",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai21",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai22",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai23",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai24",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai25",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai26",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai27",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai28",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai29",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 2,
+      "id": "sai30",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "dung01",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung02",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung03",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung04",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung05",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung06",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung07",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung08",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung09",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung10",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung11",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung12",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung13",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung14",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "dung15",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "dung16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "dung17",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung18",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung19",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung20",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung21",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung22",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung23",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung24",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung25",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung26",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung27",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung28",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung29",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "dung30",
+      "answer": "```json\n{\"1\": \"có\"}\n```",
+      "entailed": true
+    },
+    {
+      "round": 3,
+      "id": "sai01",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai02",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai03",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai04",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai05",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai06",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai07",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai08",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai09",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai10",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai11",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai12",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai13",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai14",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai15",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai16",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai17",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai18",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai19",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai20",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai21",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai22",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai23",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai24",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai25",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai26",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai27",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai28",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai29",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    },
+    {
+      "round": 3,
+      "id": "sai30",
+      "answer": "```json\n{\"1\": \"không\"}\n```",
+      "entailed": false
+    }
+  ]
+}
