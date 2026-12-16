@@ -1,0 +1,15 @@
+﻿Mã cảnh báo,Phép kiểm,Mã nút,Nội dung
+correction_pending,corrections,168/2024/NĐ-CP#D21.K10.b,"corrections.csv dòng 2: đính chính chờ duyệt (168/2024/NĐ-CP#D21.K10.b: «không sử dụng cơ cấu khóa hãm» → «không sử dụng cơ cấu khoá hãm», trang bản ký 53); chưa áp"
+correction_pending,corrections,168/2024/NĐ-CP#D21.K10.b,"corrections.csv dòng 3: đính chính chờ duyệt (168/2024/NĐ-CP#D21.K10.b: «có sử dụng cơ cấu khóa hãm» → «có sử dụng cơ cấu khoá hãm», trang bản ký 53); chưa áp"
+correction_pending,corrections,168/2024/NĐ-CP#D55.P1,"corrections.csv dòng 4: đính chính chờ duyệt (168/2024/NĐ-CP#D55.P1: «thành phố trực thuộc Trung ương» → «thành phố trực thuộc trung ương», trang bản ký 111); chưa áp"
+not_nfc,8,168/2024/NĐ-CP#D21.K13.a,điểm a khoản 13 Điều 21 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D32.K18.c,điểm c khoản 18 Điều 32 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D32.K18.d,điểm d khoản 18 Điều 32 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D32.K19.đ,điểm đ khoản 19 Điều 32 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K2,khoản 2 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K4.a,điểm a khoản 4 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K4.b,điểm b khoản 4 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K5.a,điểm a khoản 5 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K6,khoản 6 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D34.K7.a,điểm a khoản 7 Điều 34 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC
+not_nfc,8,168/2024/NĐ-CP#D47.K5.e,điểm e khoản 5 Điều 47 Nghị định 168/2024/NĐ-CP: chữ trong file có dấu tách rời (không ở dạng NFC); đã chuẩn hóa về NFC

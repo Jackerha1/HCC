@@ -1,0 +1,42 @@
+{
+ "8acfa7d5-7e4d-41fd-bdcd-ead596204f7e": [
+  {
+   "question": "Lệ phí đổi giấy phép lái xe là bao nhiêu tiền?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  },
+  {
+   "question": "Tôi có bằng lái của Mỹ, muốn đổi sang bằng lái Việt Nam thì làm thế nào?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  },
+  {
+   "question": "Bằng lái xe hạng C có thời hạn sử dụng bao lâu?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  }
+ ],
+ "860ac60f-c62d-4302-9a49-bd35b12b3371": [
+  {
+   "question": "Bằng lái xe hạng C có thời hạn sử dụng bao lâu?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  },
+  {
+   "question": "Bao nhiêu tuổi thì được cấp bằng lái xe hạng CE?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  },
+  {
+   "question": "Giấy phép lái xe quốc tế có thời hạn tối đa bao lâu?",
+   "http_200": true,
+   "answer": true,
+   "source": true
+  }
+ ]
+}

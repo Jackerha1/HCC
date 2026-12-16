@@ -1,0 +1,38 @@
+{
+  "doc_number": "168/2024/NĐ-CP",
+  "doc_type": "Nghị định",
+  "official_source": {
+    "kind": "bản ký",
+    "note": "PDF bản ký tải từ Cổng Thông tin điện tử Chính phủ"
+  },
+  "arbiter": "bản ký PDF của Cổng Thông tin điện tử Chính phủ",
+  "signed_scan": {
+    "table": "../signed-scan/README.md",
+    "sha256": "c153fd824d365496d9df5f103715c7831eb2bf52f7ea5ec8f8e950c7ac6b5f1c",
+    "none": ""
+  },
+  "files": [
+    {
+      "role": "body",
+      "path": "body.docx",
+      "sha256": "48b6b103aad1fa94d8ba5004cbcba19e3824794e6b7c9f0600767aae6f3fcb29",
+      "origin": "168_2024_ND-CP_619502.docx"
+    },
+    {
+      "role": "compare",
+      "path": "../compare/168-vbpl.doc",
+      "sha256": "174e395eecce018d603dd6c2f8aa301d1ce1dd6886ee8594fa9c68c5da7418f7",
+      "origin": "vbpl-168_2024_ND-CP/168.2024.NĐ.CP.doc",
+      "derived": {
+        "path": "../compare/168-vbpl.converted.docx",
+        "sha256": "285bb317069b26f4a5efa4af13edb65c36c77b83c4f53ed8caae87d1f7e71817"
+      }
+    },
+    {
+      "role": "compare",
+      "path": "../compare/168-vbpl-noi-dung.html",
+      "sha256": "067325c4268d85b3cad3c2c8a491a5f6682a9313305b213d6850732b8ef75862",
+      "origin": "vbpl-168_2024_ND-CP/168_2024_ND-CP.noi-dung.html"
+    }
+  ]
+}

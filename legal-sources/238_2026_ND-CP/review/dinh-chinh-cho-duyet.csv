@@ -1,0 +1,5 @@
+﻿Dòng trong corrections.csv,Mã nút,Loại,Chữ cũ,Chữ mới,Mã dòng
+2,238/2026/NĐ-CP#D21.P1,join_next,trong lĩnh vực giao thông đường bộ,xảy ra và kết thúc trước ngày,L2-1259f7510197
+3,238/2026/NĐ-CP#D19.K6,replace,"cụm từ"", xe vận tải nội bộ""","cụm từ "", xe vận tải nội bộ""",L3-4fcda986d28a
+4,238/2026/NĐ-CP#D19.K7,replace,"cụm từ"", điểm l""","cụm từ "", điểm l""",L4-8fd732049b9c
+5,238/2026/NĐ-CP#D19.K8,replace,"cụm từ""; khoản 9a""","cụm từ ""; khoản 9a""",L5-527fe7460b7c

@@ -2,3 +2,8 @@ __pycache__/
 .DS_Store
 # the pilot stack's pid files and logs
 pilot-stack/.state/
+# source files of the legal acts: each manifest.json pins them by SHA-256 and names their origin; the same files are
+# kept in HCC-BE/tests/data/legal
+legal-sources/**/*.doc
+legal-sources/**/*.docx
+legal-sources/**/*.html

@@ -1,0 +1,66 @@
+{
+ "apps": {
+  "30b9e1c9-6d24-4d4b-8c34-b72f5585dbd6": {
+   "model_config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "name": "Trợ lý Hành chính công",
+   "published_workflow": "97504b71-003d-4217-ac3a-577ddac7b62f",
+   "updated_at": "2026-11-28 11:07:01.630471",
+   "workflows": "9b3727c75bcef6a5239dd11a618b0ecb9701b241ac4f8b150e541cbbd6caa521"
+  },
+  "860ac60f-c62d-4302-9a49-bd35b12b3371": {
+   "model_config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "name": "Trợ lý Hành chính công (kiểm chứng trích dẫn)",
+   "published_workflow": "51f6a0e7-5cd6-42b7-9c93-39127b5abed2",
+   "updated_at": "2026-12-15 13:27:57",
+   "workflows": "f6423efcfd2e75ccdf702b6acb76bf6331cfacbe4661188b46d321c6eb32078c"
+  },
+  "8acfa7d5-7e4d-41fd-bdcd-ead596204f7e": {
+   "model_config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "name": "Trợ lý thủ tục giao thông (thử nghiệm)",
+   "published_workflow": "375d79de-0732-4d23-9c73-b7298ba05fc4",
+   "updated_at": "2026-12-15 13:27:06",
+   "workflows": "611c2759c3c247348fb5f675b14820fa4885379f177e5be626fe2b5030e69c37"
+  },
+  "a95d0830-c9ee-4201-9128-ecc70a5b78fd": {
+   "model_config": "6135269478ed0689abc683149a310f3d13c881777e933e3e4167c73afb383814",
+   "name": "Parity B app",
+   "published_workflow": "",
+   "updated_at": "2026-11-29 10:00:46.040049",
+   "workflows": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "e360be9d-056b-4a26-9f0a-b979a1dededc": {
+   "model_config": "982914d1265dc33c4ab2d88b878f7eb948c37f6f6f2a7b4d04ed2789508f7187",
+   "name": "parity v nb18deb72a4 chat",
+   "published_workflow": "",
+   "updated_at": "2026-12-02 14:18:24.055381",
+   "workflows": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "eeca3548-7744-4ac0-8537-aa69a57ce3b6": {
+   "model_config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "name": "zf probe",
+   "published_workflow": "",
+   "updated_at": "2026-12-02 04:36:26",
+   "workflows": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "f0ae5c10-ab70-4bda-81a4-5cdf02617bea": {
+   "model_config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "name": "Trợ lý Hành chính công (parity, model-proxy)",
+   "published_workflow": "6665b465-ea91-4216-9653-89b06e01493a",
+   "updated_at": "2026-11-29 08:56:00.513679",
+   "workflows": "dfd6eedd547d0602bec285e4a8a74d335e9a6f3ff42699be6fd669d275f2e55f"
+  }
+ },
+ "knowledge_base": {
+  "c996d17c-dbf7-47ee-a316-49932bba2ca3": {
+   "child_chunks": 11662,
+   "child_chunks_hash": "2f8619b06339037cc25cc1d5c62d22c22188bbebe0f2ce6d6e3e76b391943950",
+   "dataset": "eaa0247c4f64b85a6a071781a68ca8ec3a954f6f9fd48243aea419438c2c6842",
+   "documents": 15,
+   "documents_hash": "ca2095c2f1009e2fd68f0cba6314a84b584d7938bc30b5c2e31410edfc9ddfc2",
+   "segments": 746,
+   "segments_hash": "db170839301457c08efbdf63b73d1d96f51b6f9800024fb037e519b00ff045b1",
+   "weaviate_class": "Vector_index_c996d17c_dbf7_47ee_a316_49932bba2ca3_Node",
+   "weaviate_objects": 11662
+  }
+ }
+}

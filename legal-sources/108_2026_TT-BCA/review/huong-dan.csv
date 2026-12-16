@@ -1,0 +1,10 @@
+﻿Hướng dẫn
+Mỗi trang là một loại đề xuất; mỗi dòng là một đề xuất kèm mã nút và câu gốc làm căn cứ.
+"Người nhập (AI) điền 'Đề nghị của AI' và 'Ghi chú của AI'. Người duyệt điền 'Quyết định': Đúng, Sai hoặc Sửa."
+"Sửa: ghi giá trị mới vào 'Giá trị sửa' dưới dạng JSON, chỉ các khóa cần đổi, ví dụ {""label"": ""xe ô tô""}."
+Không sửa cột 'Nội dung đề xuất' khi quyết định là Đúng hoặc Sai: dòng như vậy bị từ chối khi nhận file.
+Ứng viên chủ đề: đánh x ở cột 'Chọn' cho các nút thuộc phạm vi của quy tắc theo chủ đề.
+Kiểu áp dụng: ghi 'Cả nút' hoặc 'Một phần nút' cho từng nút của quy tắc vừa nêu địa chỉ vừa giới hạn theo chủ đề.
+Nhóm gần trùng: 'Thành viên mặc định' là mã nút dùng khi câu hỏi không nêu đối tượng; để trống thì luôn hỏi lại.
+Mang sang: quyết định của phiên bản trước có cùng căn cứ; lời ký của người duyệt (legal_approve) làm chúng có hiệu lực.
+"Cảnh báo, Lệch hai nguồn, Đính chính chờ duyệt: chỉ để đọc. Cảnh báo và bảng lệch được xác nhận bằng legal_acknowledge; dòng đính chính được duyệt bằng cách ghi tên người duyệt và ngày vào corrections.csv, rồi nạp lại văn bản."

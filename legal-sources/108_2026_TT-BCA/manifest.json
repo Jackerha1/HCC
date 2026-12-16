@@ -1,0 +1,140 @@
+{
+  "doc_number": "108/2026/TT-BCA",
+  "doc_type": "Thông tư",
+  "official_source": {
+    "kind": "bản ký (phần thân)",
+    "note": "PDF bản ký đăng kèm văn bản trên vbpl.vn; không kèm phụ lục"
+  },
+  "arbiter": "bản ký PDF của phần thân; phụ lục không có bản ký",
+  "signed_scan": {
+    "table": "../signed-scan/README.md",
+    "sha256": "c153fd824d365496d9df5f103715c7831eb2bf52f7ea5ec8f8e950c7ac6b5f1c",
+    "none": "Phụ lục I đến XIV (bản ký không kèm phụ lục)"
+  },
+  "node_notes": {
+    "PL": "phụ lục chưa đối chiếu được với bản ký"
+  },
+  "files": [
+    {
+      "role": "body",
+      "path": "body.docx",
+      "sha256": "9ee23ebdb8a7ec8807fc1e0dccb53448ac87ab840e75be457228dc6f64b143ab",
+      "origin": "vbpl-108_2026_TT-BCA/108.2026.TT.BCA.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 1,
+      "path": "annex-01.docx",
+      "sha256": "494fba06cd9cfb3b3dc9f2e7436c606bc40db10ed26978bd7e39f56bb3b2c325",
+      "origin": "vbpl-108_2026_TT-BCA/2.1. Phụ lục 1 ngay 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 2,
+      "path": "annex-02.docx",
+      "sha256": "b89441a5ab8dc0c19b1ef45628aaee24e2e8fba90b0c3ec673d5a9c6f2d0bd75",
+      "origin": "vbpl-108_2026_TT-BCA/2.2. Phụ lục 2 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 3,
+      "path": "annex-03.docx",
+      "sha256": "b1d2ee620a7b57f4280d9fffec543158a0229f66ce5004c76b6bab558f34c3c4",
+      "origin": "vbpl-108_2026_TT-BCA/2.3. Phụ luc 3 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 4,
+      "path": "annex-04.docx",
+      "sha256": "82b055d44307c9fbfe4f62d01400bd33e1dcfd864b12611a9463bb594f5d5e62",
+      "origin": "vbpl-108_2026_TT-BCA/2.4. Phụ lục 4 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 5,
+      "path": "annex-05.docx",
+      "sha256": "a9eaf983c02a0b7f7e208f77262fe37c3b05d377075e778c39e735c3f3633602",
+      "origin": "vbpl-108_2026_TT-BCA/2.5. Phụ lục 5 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 6,
+      "path": "annex-06.docx",
+      "sha256": "fe59d6e031fb118392fed6b0cc034a199f47624f1cf7eda758d6fc4e1773c05c",
+      "origin": "vbpl-108_2026_TT-BCA/2.6. Phụ lục 6 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 7,
+      "path": "annex-07.docx",
+      "sha256": "7c92faa85eff4199aae047bc53c91df90f45098a268a931f09a9b1fa1bf4375c",
+      "origin": "vbpl-108_2026_TT-BCA/2.7. Phụ lục 7 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 8,
+      "path": "annex-08.docx",
+      "sha256": "f6c8c5d46bc58b101d348eef8803b94d26c86f4861ccb43d390d423e42234165",
+      "origin": "vbpl-108_2026_TT-BCA/2.8. Phụ lục 8 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 9,
+      "path": "annex-09.docx",
+      "sha256": "24b6202cc4c1c590e0d41ad828e8af370888c36ab4e773771e2636c445f01096",
+      "origin": "vbpl-108_2026_TT-BCA/2.9. Phu luc 9 ngay 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 10,
+      "path": "annex-10.docx",
+      "sha256": "27212a83477fcac360f8e81b52222c6333c371962d504e4dfb0af2a166111057",
+      "origin": "vbpl-108_2026_TT-BCA/2.10. Phụ lục 10 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 11,
+      "path": "annex-11.docx",
+      "sha256": "abb8b74956db0b6462c29db904b53e0a6a98a022f0e286021f79f0d58afcec28",
+      "origin": "vbpl-108_2026_TT-BCA/2.11. Phụ lục 11 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 12,
+      "path": "annex-12.docx",
+      "sha256": "b87ac00f257aee3ed15daef75ccd139542e974a796a393b2b8495aef3e19aaaa",
+      "origin": "vbpl-108_2026_TT-BCA/2.12. Phụ lục 12 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 13,
+      "path": "annex-13.docx",
+      "sha256": "3dffb9ec4af8d426d40b6629d7c859c1f65c853ec2665e662adddc7000c8a2f2",
+      "origin": "vbpl-108_2026_TT-BCA/2.13. Phụ lục 13 ngày 29.6.2026.docx"
+    },
+    {
+      "role": "annex",
+      "annex": 14,
+      "path": "annex-14.doc",
+      "sha256": "31c6d8a7e02ef5892ca968104bd3278be7d3fbc4112570ff762273d9c29602a3",
+      "origin": "vbpl-108_2026_TT-BCA/2.14. Phụ lục 14 ngay 29.6.2026.doc",
+      "derived": {
+        "path": "annex-14.converted.docx",
+        "sha256": "16e04c232a4e85538a055e61fb7ffb1258dd8d2ae7d77a43e4b3e076d2600fbc"
+      }
+    },
+    {
+      "role": "compare",
+      "path": "../compare/108-old.docx",
+      "sha256": "28e98ad4465bc8e98a7dd3e392091d5ef6b9004da8552f2f32b0a3fca27a1384",
+      "origin": "108_2026_TT-BCA_704772.docx",
+      "printed_numbers": true
+    },
+    {
+      "role": "compare",
+      "path": "../compare/108-vbpl-121226.html",
+      "sha256": "2ae73c5cd44edc7bf97bfa15cab962656de14a4556595163889e601f39892eef",
+      "origin": "108_2026_TT-BCA.html"
+    }
+  ]
+}

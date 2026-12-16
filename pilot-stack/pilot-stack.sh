@@ -17,6 +17,8 @@
 #                           `docker compose up` of the parity harness or the e2e runs creates them on the shared data
 #                           again, and a plain `docker compose start` fails instead of running on the pilot's data
 #   pilot-stack.sh status
+#   pilot-stack.sh manage <command> [args]   HCC-BE's manage.py with the pilot's environment (database hcc_pilot, the
+#                           legal knowledge base switches), for the legal_* commands and weaviate_backup
 #
 # The web console and chat: HCC-FE/e2e/backend/fe.sh start (:3100) once the backend is up.
 # Logs and pid files: pilot-stack/.state/.
@@ -49,6 +51,9 @@ backend_env() {
   export PLUGIN_DAEMON_URL=http://localhost:5013 ENDPOINT_URL_TEMPLATE="http://localhost:5013/e/{hook_id}"
   export CODE_EXECUTION_ENDPOINT=http://127.0.0.1:8194 AGENT_BACKEND_BASE_URL=http://localhost:$AGENT_PORT
   export HOSTED_FETCH_APP_TEMPLATES_MODE=builtin HOSTED_FETCH_PIPELINE_TEMPLATES_MODE=builtin
+  # the legal knowledge base workflow runs on the pilot only; the real knowledge base is never written by it
+  export LEGAL_KB_ENABLED=true LEGAL_KB_PROTECTED_DATASET_IDS=c996d17c-dbf7-47ee-a316-49932bba2ca3
+  export LEGAL_KB_GATE_REQUIRED_DATASET_IDS=
 }
 
 agent_env() {
@@ -141,6 +146,13 @@ stop() {
   echo "pilot stopped (weaviate and plugin daemon containers removed; their data stays in the pilot's volumes)"
 }
 
+manage() {
+  cd "$BE"
+  unset VIRTUAL_ENV
+  backend_env
+  exec uv run --quiet python manage.py "$@"
+}
+
 status() {
   local name
   for name in server worker worker-runs agent; do
@@ -155,5 +167,6 @@ case ${1:-} in
   stop) stop ;;
   restart) stop; start ;;
   status) status ;;
-  *) sed -n '2,22p' "$0"; exit 2 ;;
+  manage) shift; manage "$@" ;;
+  *) sed -n '2,24p' "$0"; exit 2 ;;
 esac

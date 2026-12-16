@@ -1,0 +1,32 @@
+{
+  "doc_number": "238/2026/NĐ-CP",
+  "doc_type": "Nghị định",
+  "official_source": {
+    "kind": "bản ký",
+    "note": "PDF bản ký đăng kèm văn bản trên vbpl.vn"
+  },
+  "arbiter": "bản ký PDF, đối chiếu qua nhận dạng chữ trên máy",
+  "signed_scan": {
+    "table": "../signed-scan/README.md",
+    "sha256": "c153fd824d365496d9df5f103715c7831eb2bf52f7ea5ec8f8e950c7ac6b5f1c",
+    "none": ""
+  },
+  "files": [
+    {
+      "role": "body",
+      "path": "body.doc",
+      "sha256": "23d9ab9c40b084a9688ba81bf5f76adca405d58698740a36586b808c89454318",
+      "origin": "vbpl-238_2026_ND-CP/238.2026.NĐ.CP.doc",
+      "derived": {
+        "path": "body.converted.docx",
+        "sha256": "36d109d3a067c66c3b96627ba738ba76cc46a96a23baf002c8aac232ec030d5e"
+      }
+    },
+    {
+      "role": "compare",
+      "path": "noi-dung.html",
+      "sha256": "5fa63286122ca07243bcbbac4a1964876d5c5d493abcabd68421f0006467f7e2",
+      "origin": "vbpl-238_2026_ND-CP/238_2026_ND-CP.noi-dung.html"
+    }
+  ]
+}

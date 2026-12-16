@@ -1,0 +1,8 @@
+﻿Mã cảnh báo,Phép kiểm,Mã nút,Nội dung
+correction_pending,corrections,238/2026/NĐ-CP#D21.P1,"corrections.csv dòng 2: đính chính chờ duyệt (238/2026/NĐ-CP#D21.P1: «trong lĩnh vực giao thông đường bộ» → «xảy ra và kết thúc trước ngày», trang bản ký 14); chưa áp"
+correction_pending,corrections,238/2026/NĐ-CP#D19.K6,"corrections.csv dòng 3: đính chính chờ duyệt (238/2026/NĐ-CP#D19.K6: «cụm từ"", xe vận tải nội bộ""» → «cụm từ "", xe vận tải nội bộ""», trang bản ký 13); chưa áp"
+correction_pending,corrections,238/2026/NĐ-CP#D19.K7,"corrections.csv dòng 4: đính chính chờ duyệt (238/2026/NĐ-CP#D19.K7: «cụm từ"", điểm l""» → «cụm từ "", điểm l""», trang bản ký 13); chưa áp"
+correction_pending,corrections,238/2026/NĐ-CP#D19.K8,"corrections.csv dòng 5: đính chính chờ duyệt (238/2026/NĐ-CP#D19.K8: «cụm từ""; khoản 9a""» → «cụm từ ""; khoản 9a""», trang bản ký 13); chưa áp"
+quote_open_missing,11,238/2026/NĐ-CP#D8.K3.Q1,"khoản 3 Điều 8 Nghị định 238/2026/NĐ-CP: khối lời văn sửa đổi thiếu dấu mở ngoặc («3. Sửa đổi, bổ sung điểm c khoản 5 như sau:»)"
+mid_sentence_break,12,238/2026/NĐ-CP#D21.P1,"Nghi ngắt đoạn giữa câu: 238/2026/NĐ-CP#D21.P1 («…thông trong lĩnh vực giao thông đường bộ») và 238/2026/NĐ-CP#D21.P2 («xảy ra và kết thúc trước ngày Nghị định …»); nếu đúng, sửa bằng dòng đính chính join_next"
+compare_identical,13,,"Nguồn để so (noi-dung.html) trùng hoàn toàn với nguồn chữ (ngoài các chỗ đã đính chính), không dùng để bắt lỗi chữ được; cần bảng đối chiếu bản ký"

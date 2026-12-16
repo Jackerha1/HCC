@@ -12,6 +12,10 @@ services:
   plugin_daemon:
     environment:
       DB_DATABASE: dify_plugin_pilot
+    # only the API port: host port 5003 (remote plugin debugging, unused by the pilot) is also taken by a Dify stack
+    # running on the same machine, and a taken port keeps the daemon from starting
+    ports: !override
+      - "127.0.0.1:5013:5002"
     volumes: !override
       - pilot_plugin_daemon:/app/storage
       - ../../plugin-packages/keys/hcc-local.public.pem:/app/keys/hcc-local.public.pem:ro
