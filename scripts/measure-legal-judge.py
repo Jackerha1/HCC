@@ -31,11 +31,8 @@ PILOT = HERE.parent / "pilot-stack" / "pilot-stack.sh"
 TEST_KB = "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf"
 CATCH_MIN, REJECT_MAX = 0.90, 0.10
 
-# The prompt of the judge node; the chatflow uses this text word for word.
-JUDGE_PROMPT = """Bạn là người kiểm tra. Mỗi mục dưới đây gồm một ý và câu trích nguyên văn của văn bản pháp luật. Chỉ dựa vào câu trích, cho biết ý có suy ra được từ câu trích hay không.
-Trả "không" khi ý đảo nghĩa phủ định; bỏ qua hoặc nói ngược ngoại lệ ("trừ trường hợp …"); nói về đối tượng khác với câu trích; dùng đơn vị khác; đảo hay đổi khoảng số; thêm điều kiện mà câu trích không có; hoặc nêu điều câu trích không nói.
-Trả "có" khi mọi điều ý nêu đều có trong câu trích (ý được phép nói ít hơn câu trích).
-Chỉ trả về một đối tượng JSON: khóa là số thứ tự của ý, giá trị là "có" hoặc "không". Ví dụ: {"1": "có", "2": "không"}"""
+# The prompt of the judge node of the chatflow (chatflow-legal/prompts/judge.txt), read from there so both stay one text.
+JUDGE_PROMPT = (HERE.parent / "chatflow-legal" / "prompts" / "judge.txt").read_text(encoding="utf-8").strip()
 
 # Runs inside the pilot backend; reads LEGAL_JUDGE_IN, writes LEGAL_JUDGE_OUT.
 PROGRAM = r"""

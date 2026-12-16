@@ -1,0 +1,6 @@
+Câu hỏi: {{#sys.query#}}
+{{#search.understood_note#}}
+{{#search.as_of_note#}}
+
+Căn cứ:
+{{#search.evidence#}}

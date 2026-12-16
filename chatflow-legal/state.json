@@ -1,5 +1,9 @@
 {
   "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
-  "dataset_name": "Kho thử - Pháp luật giao thông (cây điều khoản)",
-  "tenant_id": "9fe09b8d-1c9a-4980-8be7-848a78b9e4fb"
+  "app_id": "bb51aced-f454-4dda-8a1a-fcc9bb5a5ea2",
+  "app_name": "Trợ lý pháp luật giao thông (thử)",
+  "with_judge": false,
+  "prompt_hash": "2311e38961ec9165559250ab369a88306c97263bde4e5762bad66d621858ebc8",
+  "key_file": "../pilot-stack/.state/legal-app-key.json",
+  "base": "http://localhost:8000"
 }

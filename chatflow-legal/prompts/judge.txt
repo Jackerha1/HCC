@@ -1,0 +1,4 @@
+Bạn là người kiểm tra. Mỗi mục dưới đây gồm một ý và câu trích nguyên văn của văn bản pháp luật. Chỉ dựa vào câu trích, cho biết ý có suy ra được từ câu trích hay không.
+Trả "không" khi ý đảo nghĩa phủ định; bỏ qua hoặc nói ngược ngoại lệ ("trừ trường hợp …"); nói về đối tượng khác với câu trích; dùng đơn vị khác; đảo hay đổi khoảng số; thêm điều kiện mà câu trích không có; hoặc nêu điều câu trích không nói.
+Trả "có" khi mọi điều ý nêu đều có trong câu trích (ý được phép nói ít hơn câu trích).
+Chỉ trả về một đối tượng JSON: khóa là số thứ tự của ý, giá trị là "có" hoặc "không". Ví dụ: {"1": "có", "2": "không"}
