@@ -32,10 +32,25 @@ def norm(text):
     return re.sub(r"\s+", " ", text).lower()
 
 
+# a pattern that starts with a number ("5 ngày", "re:\\b0?5 ngày") matches only where a number starts: not inside "15" or "2,5"
+NUMBER_START = re.compile(r"^(?:\\b|\^|\(\?:|\()*(?:\d|\\d|\[\d)")
+
+
+def _starts_a_number(text, at):
+    return re.search(r"\d[.,]?$", text[:at]) is None
+
+
 def matches(alt, text):
     if alt.startswith("re:"):
-        return re.search(alt[3:], text) is not None
-    return norm(alt) in text
+        pattern = alt[3:]
+        found = list(re.finditer(pattern, text))
+        if NUMBER_START.match(pattern):
+            return any(_starts_a_number(text, m.start()) for m in found)
+        return bool(found)
+    needle = norm(alt)
+    if not needle[:1].isdigit():
+        return needle in text
+    return any(_starts_a_number(text, m.start()) for m in re.finditer(re.escape(needle), text))
 
 
 def grade(turn, answer):

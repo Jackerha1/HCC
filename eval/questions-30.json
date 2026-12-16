@@ -184,7 +184,7 @@
       ]
      ],
      "must_not": [
-      "re:\\b0?5 ngày làm việc"
+      "re:(?<![\\d,.])0?5 ngày làm việc"
      ]
     }
    ]
