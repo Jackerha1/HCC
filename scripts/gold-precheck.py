@@ -338,6 +338,17 @@ def _fact_problems(qid: str, n: int, turn: dict, trees: Trees, required: list[st
     return out
 
 
+def deferred_part(trees: Trees, key: str, required: list[str], day: str) -> bool:
+    """Whether a node in force only in part has that part deferred past the day by an effect rule whose clause the turn
+    also requires (a question about the deferred part is then 'not in force')."""
+    if trees.status(key, day) != "partial":
+        return False
+    return any(
+        rule["key"] in required and (rule["start"] or "") > day and any(covers(outer, key) for outer in [*rule["part"], *rule["whole"]])
+        for rule in trees.rules
+    )
+
+
 def turn_problems(qid: str, n: int, turn: dict, trees: Trees) -> list[dict]:
     out = []
     expected = turn.get("expected")
@@ -377,7 +388,11 @@ def turn_problems(qid: str, n: int, turn: dict, trees: Trees) -> list[dict]:
                 held, _code = trees.resolve(doc_of(key), path_of(key), day)
                 if held != key:
                     out.append(problem(qid, n, "node_replaced_at_date", f"{key} -> {held} {day}"))
-    if expected == "not_in_force" and required and all(trees.status(k, day) not in NOT_APPLIED for k in required):
+    if (
+        expected == "not_in_force"
+        and required
+        and all(trees.status(k, day) not in NOT_APPLIED and not deferred_part(trees, k, required, day) for k in required)
+    ):
         out.append(problem(qid, n, "expected_not_in_force_but_in_force", day))
     if expected in ("refuse",) and required:
         out.append(problem(qid, n, "refuse_has_nodes"))

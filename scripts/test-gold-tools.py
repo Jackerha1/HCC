@@ -122,6 +122,33 @@ def test_not_in_force_at_date():
     check("3 'not in force' for a rule in force", "expected_not_in_force_but_in_force" in codes(row_problems([row(turns=[q])])))
 
 
+def test_not_in_force_for_a_deferred_part():
+    """A node in force in part (its other part deferred by an effect rule) can be 'not in force' for a question about the
+    deferred part, when the turn also requires the clause that defers it and the question's date is before that day."""
+    point, deferring = f"{D238}#D11.K1.Q1.K9a.b", f"{D238}#D18.Q1.K3"
+
+    def deferred_turn(required, day):
+        return turn(
+            required_nodes=required,
+            allowed_nodes=[],
+            quotes=[],
+            required_facts=[],
+            ask_date=day,
+            as_of=day,
+            expected="not_in_force",
+        )
+
+    found = codes(row_problems([row(turns=[deferred_turn([point, deferring], "2027-06-01")])]))
+    check("3 the deferred part of a node in force in part, with the deferring clause", "expected_not_in_force_but_in_force" not in found)
+    found = codes(row_problems([row(turns=[deferred_turn([point], "2027-06-01")])]))
+    check("3 the same without the deferring clause", "expected_not_in_force_but_in_force" in found)
+    found = codes(row_problems([row(turns=[deferred_turn([point, deferring], "2028-03-01")])]))
+    check("3 the same after the deferred day", "expected_not_in_force_but_in_force" in found)
+    annex, identification = f"{D108}#PL1.A.I.2.1", f"{D108}#D41.K5"
+    found = codes(row_problems([row(turns=[deferred_turn([annex, identification], "2026-12-20")])]))
+    check("3 a deferring rule that names an ancestor of the node", "expected_not_in_force_but_in_force" not in found)
+
+
 def test_fact_values_and_units():
     deadline = f"{D108}#D21.K3.c"
     q = turn(required_nodes=[deadline], allowed_nodes=[], quotes=[], required_facts=["5 ngày làm việc"])
@@ -529,6 +556,7 @@ TESTS = [
     test_quote_one_character_off,
     test_unknown_node_other_node_and_not_allowed,
     test_not_in_force_at_date,
+    test_not_in_force_for_a_deferred_part,
     test_fact_values_and_units,
     test_allocation_duplicates_and_quotas,
     test_colloquial_overlap,

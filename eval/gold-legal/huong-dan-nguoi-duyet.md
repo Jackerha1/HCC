@@ -8,12 +8,12 @@ Mở `gold-open-review.xlsx`. Nếu không dùng Excel thì mở `gold-open-revi
 
 - Đáp án **đúng** khi khớp ba văn bản **như đã nạp vào kho thử** (Nghị định 168/2024, Nghị định 238/2026, Thông tư 108/2026), xét tại mốc ngày áp dụng ghi ở dòng đó.
 - Có chỗ pháp luật hiện hành khác kho vì một văn bản ngoài kho (ví dụ Nghị định 336/2025, mức phạt riêng của Hà Nội, Thông tư 12/2025)? Khi đó vẫn chấm theo kho, và ghi điều đó vào cột `Ghi chú`. Nếu người hỏi cần thấy ghi chú ấy ngay trong câu trả lời, hãy viết "đề xuất ghi chú phạm vi".
-- Trang 2 "Kết luận pháp lý": cả 13 câu hỏi pháp lý vẫn **chưa có kết luận**. Câu nào phụ thuộc vào một câu hỏi chưa có kết luận thì có hành vi "trả lời kèm điều kiện": nêu cả hai quy định, không tự chọn. Chỗ này nằm chủ yếu ở các nhóm sau:
-  - phụ lục và hiệu lực của Thông tư 108 (câu hỏi 1, 2, 3 và 8);
-  - điểm b khoản 1 Điều 32 Nghị định 168 (câu hỏi 4);
-  - hai mốc 01/01/2028 và 01/01/2029 (câu hỏi 10).
-
-  Nhóm "phải hỏi lại" đang soạn theo hướng luôn hỏi lại (câu hỏi 5). Khi có kết luận, anh/chị ghi kết luận vào `legal-rulings.md` hoặc báo lại; các câu liên quan sẽ được sửa và kiểm lại.
+- Trang 2 "Kết luận pháp lý": ngày 17/12/2026, theo yêu cầu của anh, **AI (Claude) đã kết luận cả 13 câu hỏi pháp lý**. Đây chưa phải kết luận của người am hiểu pháp luật. Căn cứ của từng câu nằm trong `legal-sources/legal-rulings.md`. Xin anh/chị đọc trang này trước. Kết luận nào anh/chị không đồng ý thì ghi vào `Ghi chú` của dòng liên quan và báo lại; các câu phụ thuộc vào kết luận đó sẽ được sửa và kiểm lại. Các câu đã soạn theo các kết luận này:
+  - Từ 01/7/2026 đến hết 28/02/2027, sát hạch theo Thông tư 12/2025 (ngoài kho). Câu hỏi về nội dung sát hạch của Thông tư 108 trong khoảng này có hành vi "báo chưa đến ngày áp dụng"; các câu muốn hỏi nội dung thì đặt mốc từ 01/3/2027 (kết luận 1, 2).
+  - Phần thi thực hành hạng A1, A từ 01/3/2027 đến hết 2027 chỉ gồm bài số 1; bài số 2 từ 01/01/2028 (kết luận 3).
+  - Điểm b khoản 1 Điều 32 Nghị định 168 vẫn "trả lời kèm điều kiện", vì ngày áp dụng nằm ở văn bản ngoài kho (kết luận 4).
+  - Mốc 01/01/2028 chỉ hoãn một phần nút; mốc 01/01/2029 hoãn cả nút. Trước mỗi mốc là "báo chưa đến ngày áp dụng"; từ 2029 là "trả lời kèm điều kiện" (kết luận 10).
+  - Câu thiếu đối tượng thì hỏi lại khi mức phạt khác nhau theo loại xe hoặc đối tượng (kết luận 5).
 - Trang 3 là các nguyên tắc chọn mốc ngày; trang 4 là phạm vi kho (ba văn bản và danh sách văn bản ngoài kho). Hai trang này để đối chiếu khi chấm.
 - Phụ lục của Thông tư 108 chưa đối chiếu được với bản ký. Vì vậy mọi câu về phụ lục đều đòi ghi chú "phụ lục chưa đối chiếu được với bản ký".
 
@@ -33,7 +33,10 @@ Cách viết khi sửa:
 - **Ý bắt buộc, Ý cấm:** mỗi ý một dòng, ví dụ "từ 4.000.000 đồng đến 6.000.000 đồng". Khi điều khoản có hai khung phạt, thêm ", cá nhân" hoặc ", tổ chức". Ghi chú bắt buộc viết thành dòng `ghi chú: <tên ghi chú>`, ví dụ "ghi chú: nội dung trong hình không được nạp".
 - **Đáp án** của câu "hỏi lại": giữ dòng `Lựa chọn khi hỏi lại:` và các lựa chọn bên dưới, mỗi lựa chọn một dòng mở đầu bằng `- `.
 
-**Duyệt chéo:** có 30 câu, rải trên 24 nhóm, mang chữ "(cần duyệt chéo)" ở cột `Duyệt chéo`. Người duyệt thứ hai (anh chỉ định) thay chữ đó bằng Đúng, Sai hoặc Sửa của mình. Nếu hai người khác ý thì phải ghi kết luận cuối vào `Ghi chú duyệt chéo`.
+**Duyệt chéo:** có 30 câu (34 lượt), rải trên 24 nhóm. Theo yêu cầu của anh, lần này AI (Claude) đã duyệt chéo thay người duyệt thứ hai. Cách làm: đọc lại chữ của từng nút nguồn, không dựa vào bản nháp. Kết quả nằm ở cột `Duyệt chéo` và `Ghi chú duyệt chéo`: 29 lượt Đúng, 5 lượt Sửa (MO-047, MO-076, MO-156, MO-190, MO-192). Năm chỗ Sửa **đã được sửa sẵn trong file này**; ghi chú nói rõ đã sửa gì. Xin anh/chị xem kỹ năm dòng đó.
+- Vì người soạn nháp và người duyệt chéo đều là AI, phần duyệt chéo này không độc lập như hai người khác nhau. Anh/chị vẫn chấm `Đúng/Sai/Sửa` cho mọi dòng, kể cả 30 câu này.
+- Nếu anh/chị khác ý với AI ở một dòng duyệt chéo, chỉ cần ghi lý do vào `Ghi chú`; kết luận của anh/chị là kết luận cuối.
+- Ngoài 30 câu, AI còn soát máy cả 201 câu để tìm hình thức phạt bổ sung, trừ điểm và biện pháp khắc phục bị bỏ sót, và sửa thêm 3 câu: MO-070, MO-107, MO-108.
 
 Duyệt xong, lưu file và gửi lại anh. Lệnh `gold-review-sheet.py import` chỉ nhận file khi mọi dòng đã có quyết định và mọi dòng Sửa qua được máy kiểm.
 
@@ -70,7 +73,7 @@ Duyệt xong, lưu file và gửi lại anh. Lệnh `gold-review-sheet.py import
 Hạn mức cắt ngang của phần mở:
 - nói thường ngày: 52 câu (cần ít nhất 25%);
 - nhiều lượt: 22 câu (cần ít nhất 10%);
-- ngày hỏi hoặc mốc ngày khác hôm nay (20/12/2026): 33 câu (cần ít nhất 12%);
+- ngày hỏi hoặc mốc ngày khác hôm nay (20/12/2026): 37 câu (cần ít nhất 12%);
 - từ chối hoặc hỏi lại: 14 câu (không quá 20%).
 
 Câu nói thường ngày có độ trùng từ với điều khoản tối đa là 0,3. Anh/chị được đổi số câu của từng nhóm khi duyệt, miễn giữ tổng và các hạn mức.
