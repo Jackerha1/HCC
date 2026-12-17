@@ -211,6 +211,14 @@ class Trees:
 # --- the nodes a turn may cite -------------------------------------------------------------------------------------------
 
 
+def _wording(trees: Trees, key: str, day: str) -> set[str]:
+    """The statements that replaced a phrase in a node by the date (the amending act's default rule has started):
+    quoted with it wherever it is shown, an opening line included."""
+    started = {r["default_of"] for r in trees.rules if r["default_of"] and (r["start"] or "") > day}
+    edits = [row for row in trees.relations.get("phrase_edit", []) if (row["value"].get("target") or row["target"]) == key]
+    return {row["evidence"] for row in edits if doc_of(row["evidence"]) not in started}
+
+
 def _related(trees: Trees, key: str, day: str, opening: bool) -> set[str]:
     """The nodes the answering code adds for a node, one step along the usable relations. A node written only as the
     opening line of another written node stands for itself, not for the other items under it."""
@@ -250,9 +258,7 @@ def _related(trees: Trees, key: str, day: str, opening: bool) -> set[str]:
         for row in trees.addresses.get((doc, path_of(key)), []):
             if row["since"] and row["since"] <= day:
                 out |= {row["node"], trees.statement(row["node"])}
-    for row in trees.relations.get("phrase_edit", []):
-        if (row["value"].get("target") or row["target"]) == key:
-            out.add(row["evidence"])
+    out |= _wording(trees, key, day)
     for row in trees.relations.get("replaces", []):
         if doc_of(row["evidence"]) == doc and any(covers(k, path_of(key)) for k in row["value"].get("kept") or []):
             out.add(row["evidence"])
@@ -261,9 +267,9 @@ def _related(trees: Trees, key: str, day: str, opening: bool) -> set[str]:
 
 def allowed_computed(turn: dict, trees: Trees) -> list[str]:
     """The nodes a turn's answer may cite: the nodes written for it and their parents, and the nodes the answering code
-    adds for its required nodes along one step of the usable relations (with those nodes' parents); never a near-duplicate
-    of a required node that was not written, never a node the answer may not use (a form, a text outside the knowledge
-    base)."""
+    adds for its required nodes along one step of the usable relations (with those nodes' parents), and the statements
+    that worded each of these lines at the date (an opening line is quoted as worded then); never a near-duplicate of a
+    required node that was not written, never a node the answer may not use (a form, a text outside the knowledge base)."""
     day = turn.get("as_of") or turn.get("ask_date") or common.TODAY
     required = [k for k in turn.get("required_nodes", []) if k in trees.nodes]
     authored = required + [k for k in turn.get("allowed_nodes", []) if k in trees.nodes]
@@ -274,6 +280,8 @@ def allowed_computed(turn: dict, trees: Trees) -> list[str]:
         opening = any(other != key and covers(key, other) for other in authored)
         for related in _related(trees, key, day, opening):
             out |= {related, *trees.ancestors(related, day)}
+    for key in list(out):
+        out |= _wording(trees, key, day)
     for key in turn.get("required_nodes", []):
         out -= trees.near(key) - set(authored)
     return sorted(k for k in out if trees.nodes[k]["answer_use"] not in UNUSABLE)

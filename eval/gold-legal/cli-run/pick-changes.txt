@@ -1,0 +1,8 @@
+MO-038#1: picks were grouped by vehicle (all Đ8 first), so the best three named one subject; a reranker scores one behaviour for different vehicles alike -> interleaved.
+MO-175#1: picked only the effect clause D41.K5; the provision asked about is PL1.A.I.2.1 (rank 3 in the pool) -> PL1.A.I.2.1 first, then D41.K5.
+MO-130#1: D26.K2 is about storing exchange files, not what the file contains -> dropped (D23.K2, the police licence, is not in the full-text pool).
+MO-156#1: the question asks who forms the council and who sits on it; D6.K2 (the council the national traffic police department forms when needed, rank 25 in the pool) answers the same question and was left out -> added after the K1 list.
+MO-165#1: the question asks how long the test may take; PL1.B.III.2.4 (rank 15) states that limit and was left out, only the penalty line 3.8 was picked -> 2.4 first, then 3.8.
+MO-178#1, MO-179#1: the questions say the licence was issued before 01/01/2025; PL12.P1 (rank 1 and 2 in the pool) is the line that limits the table to those licences and was left out -> added after the table row.
+MO-130#1 (again): D23.K2 itself is not in the full-text pool, but its point b (a document of the police licence exchange file, rank 13) is, and it answers "giấy tờ gì" for that licence -> added as the third pick.
+MO-156#1 (again): seven picks put D6.K2 seventh, below the best-match margin (harness scores fall 0.01 a pick), so it never reached the evidence; the picks are now the two clause openings D6.K1 and D6.K2 (their points come with them as the whole list).

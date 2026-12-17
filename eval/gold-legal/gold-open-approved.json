@@ -2,10 +2,10 @@
  "format": 1,
  "part": "open",
  "reviewer": "Claude (AI)",
- "cross_reviewer": "Claude (AI)",
+ "cross_reviewer": "",
  "approved_on": "2026-12-17",
  "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
- "kb_revision": 13,
+ "kb_revision": 15,
  "sources": {
   "108/2026/TT-BCA": {
    "version_id": "55a992ae-e142-48aa-aad5-5a7943c98d95",
@@ -100,7 +100,7 @@
    "corrections_sha256": "8138049b5a064debdc93eaa4d944138e59af9efb2967210f7182016c50c82fe8"
   },
   "238/2026/NĐ-CP": {
-   "version_id": "544561e9-e61a-46f2-bc69-01ea42225155",
+   "version_id": "ba5cf981-16bf-408f-87bf-64f071553c89",
    "sources": [
     {
      "path": "body.doc",
@@ -3857,44 +3857,20 @@
     {
      "question": "Tôi cho bạn chưa có bằng lái mượn ô tô của tôi, bạn tôi bị cảnh sát dừng xe. Tôi và bạn tôi mỗi người bị phạt thế nào?",
      "ask_date": "2026-12-20",
-     "expected": "answer",
+     "expected": "ask_subject",
      "as_of": "2026-12-20",
      "as_of_kind": "ask_date",
-     "required_nodes": [
-      "168/2024/NĐ-CP#D32.K14.i",
-      "168/2024/NĐ-CP#D32.K14",
-      "168/2024/NĐ-CP#D18.K9.b",
-      "168/2024/NĐ-CP#D18.K9"
-     ],
+     "required_nodes": [],
      "allowed_nodes": [],
-     "quotes": [
-      {
-       "node": "168/2024/NĐ-CP#D32.K14.i",
-       "text": "i) Giao xe hoặc để cho người không đủ điều kiện theo quy định tại khoản 1 Điều 56 (đối với xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ và các loại xe tương tự xe ô tô), khoản 2 Điều 56 (đối với xe máy chuyên dùng) của Luật Trật tự, an toàn giao thông đường bộ điều khiển xe tham gia giao thông (bao gồm cả trường hợp người điều khiển phương tiện có giấy phép lái xe nhưng đã hết hạn sử dụng hoặc đang trong thời gian bị tước quyền sử dụng;"
-      },
-      {
-       "node": "168/2024/NĐ-CP#D32.K14",
-       "text": "14. Phạt tiền từ 28.000.000 đồng đến 30.000.000 đồng đối với cá nhân, từ 56.000.000 đồng đến 60.000.000 đồng đối với tổ chức là chủ xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây:"
-      },
-      {
-       "node": "168/2024/NĐ-CP#D18.K9.b",
-       "text": "b) Không có giấy phép lái xe hoặc sử dụng giấy phép lái xe đã bị trừ hết điểm hoặc sử dụng giấy phép lái xe không do cơ quan có thẩm quyền cấp, giấy phép lái xe bị tẩy xóa, giấy phép lái xe không còn hiệu lực."
-      },
-      {
-       "node": "168/2024/NĐ-CP#D18.K9",
-       "text": "9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe ô tô và các loại xe tương tự xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ vi phạm một trong các hành vi sau đây:"
-      }
-     ],
-     "required_facts": [
-      "từ 28.000.000 đồng đến 30.000.000 đồng, cá nhân",
-      "từ 18.000.000 đồng đến 20.000.000 đồng"
-     ],
+     "quotes": [],
+     "required_facts": [],
      "forbidden_facts": [],
-     "required_notes": [
-      "outside_kb"
+     "required_notes": [],
+     "options": [
+      "chủ phương tiện",
+      "xe cơ giới"
      ],
-     "options": [],
-     "answer": "Chủ xe (cá nhân) giao xe cho người không đủ điều kiện bị phạt tiền từ 28.000.000 đồng đến 30.000.000 đồng theo điểm i khoản 14 Điều 32; người lái ô tô không có giấy phép lái xe bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng theo điểm b khoản 9 Điều 18."
+     "answer": "Hỏi lại đối tượng (chủ phương tiện hay người điều khiển xe cơ giới) vì mức phạt của chủ xe giao xe cho người không đủ điều kiện (Điều 32) và của người lái không có giấy phép lái xe (Điều 18) khác nhau."
     }
    ],
    "review": {
@@ -3902,17 +3878,17 @@
      "Đúng"
     ],
     "notes": [
-     ""
+     "Đổi sau lượt chạy thử 17/12 (hướng A anh đã duyệt): câu hỏi chỉ tả đối tượng, máy hỏi lại chủ phương tiện hay người lái."
     ],
     "cross": [
-     "Đúng"
+     ""
     ],
     "cross_notes": [
-     "Claude (AI), 17/12/2026: Khớp điểm i khoản 14 Điều 32 và điểm b khoản 9 Điều 18; khoản 10, 11 Điều 18 chỉ áp cho giấy phép tẩy xóa hoặc giả, không áp cho người không có giấy phép; điểm i không có trong khoản 21 Điều 32."
+     ""
     ],
     "reviewer": "Claude (AI)",
     "reviewed_on": "2026-12-17",
-    "cross_reviewer": "Claude (AI)"
+    "cross_reviewer": ""
    }
   },
   {
@@ -4862,7 +4838,11 @@
       "168/2024/NĐ-CP#D47.K3.a",
       "168/2024/NĐ-CP#D47.K3"
      ],
-     "allowed_nodes": [],
+     "allowed_nodes": [
+      "168/2024/NĐ-CP#D32.K13.d",
+      "168/2024/NĐ-CP#D32.K18.a",
+      "168/2024/NĐ-CP#D32.K21.g"
+     ],
      "quotes": [
       {
        "node": "168/2024/NĐ-CP#D47.K3.a",
@@ -4885,7 +4865,7 @@
      "Đúng"
     ],
     "notes": [
-     ""
+     "Bổ sung nút được phép sau lượt chạy thử 17/12: điểm d khoản 13 Điều 32 và phần đi kèm của nó."
     ],
     "cross": [
      ""
@@ -5956,7 +5936,8 @@
      "required_nodes": [
       "168/2024/NĐ-CP#D3.K1",
       "168/2024/NĐ-CP#D3.K1.a",
-      "168/2024/NĐ-CP#D3.K1.b"
+      "168/2024/NĐ-CP#D3.K1.b",
+      "168/2024/NĐ-CP#D3.K1.c"
      ],
      "allowed_nodes": [],
      "quotes": [
@@ -5971,13 +5952,17 @@
       {
        "node": "168/2024/NĐ-CP#D3.K1.b",
        "text": "b) Phạt tiền;"
+      },
+      {
+       "node": "168/2024/NĐ-CP#D3.K1.c",
+       "text": "c) Tịch thu phương tiện được sử dụng để vi phạm hành chính."
       }
      ],
      "required_facts": [],
      "forbidden_facts": [],
      "required_notes": [],
      "options": [],
-     "answer": "Mỗi hành vi vi phạm phải chịu một trong hai hình thức xử phạt chính: cảnh cáo hoặc phạt tiền."
+     "answer": "Mỗi hành vi vi phạm phải chịu một trong các hình thức xử phạt chính: cảnh cáo, phạt tiền, tịch thu phương tiện được sử dụng để vi phạm hành chính."
     }
    ],
    "review": {
@@ -5985,7 +5970,7 @@
      "Đúng"
     ],
     "notes": [
-     ""
+     "Sửa lỗi đáp án (phát hiện qua lượt chạy thử 17/12): khoản 1 Điều 3 có ba hình thức chính, điểm c khoản 2 dẫn chiếu lại điểm c khoản 1."
     ],
     "cross": [
      ""
@@ -7616,7 +7601,8 @@
      "as_of_kind": "ask_date",
      "required_nodes": [
       "108/2026/TT-BCA#D19.K2.a.P2",
-      "108/2026/TT-BCA#D19.K2.a"
+      "108/2026/TT-BCA#D19.K2.a",
+      "108/2026/TT-BCA#D19.K2"
      ],
      "allowed_nodes": [],
      "quotes": [
@@ -7642,8 +7628,8 @@
      "Đúng"
     ],
     "notes": [
-     "",
-     ""
+     "Lượt 2 bổ sung sau lượt chạy thử 17/12: dòng khoản 2 Điều 19 (giấy phép lái xe ô tô), như lượt 1.",
+     "Lượt 2 bổ sung sau lượt chạy thử 17/12: dòng khoản 2 Điều 19 (giấy phép lái xe ô tô), như lượt 1."
     ],
     "cross": [
      "",
@@ -8580,24 +8566,21 @@
     {
      "question": "Muốn đổi giấy phép lái xe xuống hạng thấp hơn thì phải làm gì?",
      "ask_date": "2026-12-20",
-     "expected": "answer",
+     "expected": "ask_subject",
      "as_of": "2026-12-20",
      "as_of_kind": "ask_date",
-     "required_nodes": [
-      "108/2026/TT-BCA#D21.K4"
-     ],
+     "required_nodes": [],
      "allowed_nodes": [],
-     "quotes": [
-      {
-       "node": "108/2026/TT-BCA#D21.K4",
-       "text": "4. Trường hợp người lái xe có nhu cầu đổi giấy phép lái xe xuống hạng thấp hơn, phải đăng ký với cơ quan tiếp nhận hồ sơ."
-      }
-     ],
+     "quotes": [],
      "required_facts": [],
      "forbidden_facts": [],
      "required_notes": [],
-     "options": [],
-     "answer": "Người lái xe có nhu cầu đổi giấy phép lái xe xuống hạng thấp hơn phải đăng ký với cơ quan tiếp nhận hồ sơ."
+     "options": [
+      "người có giấy phép lái xe (chung)",
+      "giấy phép lái xe quân sự",
+      "giấy phép lái xe trong Công an nhân dân"
+     ],
+     "answer": "Hỏi lại loại giấy phép lái xe (giấy phép thông thường, quân sự hay trong Công an nhân dân): khoản 4 Điều 21, 22, 23 cùng bắt đăng ký với cơ quan tiếp nhận hồ sơ, nhưng nơi và cách nộp hồ sơ khác nhau (Điều 21 nộp trực tuyến; Điều 22, 23 nộp trực tiếp tại Phòng Cảnh sát giao thông hoặc Công an cấp xã)."
     }
    ],
    "review": {
@@ -8605,7 +8588,7 @@
      "Đúng"
     ],
     "notes": [
-     ""
+     "Đổi sau lượt chạy thử 17/12 theo kết luận 5: khoản 4 Điều 21, 22, 23 giống chữ nhưng nơi và cách nộp hồ sơ khác nhau theo loại giấy phép (Điều 21 trực tuyến; Điều 22, 23 trực tiếp), nên hỏi lại như MO-130, MO-192."
     ],
     "cross": [
      ""
@@ -9193,7 +9176,8 @@
      "as_of_kind": "question",
      "required_nodes": [
       "108/2026/TT-BCA#D4.K4.a",
-      "108/2026/TT-BCA#D41.K2"
+      "108/2026/TT-BCA#D41.K2",
+      "108/2026/TT-BCA#D41.K6"
      ],
      "allowed_nodes": [
       "108/2026/TT-BCA#D4.K4"
@@ -9210,11 +9194,17 @@
       {
        "node": "108/2026/TT-BCA#D41.K2",
        "text": "2. Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường quy định tại khoản 4 Điều 4 Thông tư này áp dụng từ ngày 01 tháng 3 năm 2027; nội dung bài sát hạch số 2 quy định tại khoản 4 Điều 4 và Phụ lục I ban hành kèm theo Thông tư này áp dụng từ ngày 01 tháng 01 năm 2028."
+      },
+      {
+       "node": "108/2026/TT-BCA#D41.K6",
+       "text": "6. Thông tư số 12/2025/TT-BCA ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Công an quy định về sát hạch, cấp giấy phép lái xe; cấp, sử dụng giấy phép lái xe quốc tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành, trừ các trường hợp quy định tại khoản 1, khoản 2, khoản 3 Điều 4, Phụ lục II, Phụ lục III, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục IV, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục V, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục VI ban hành kèm theo Thông tư số 12/2025/TT-BCA tiếp tục có hiệu lực thi hành đến hết ngày 28 tháng 02 năm 2027."
       }
      ],
      "required_facts": [],
      "forbidden_facts": [],
-     "required_notes": [],
+     "required_notes": [
+      "outside_kb"
+     ],
      "options": [],
      "answer": "Chưa: nội dung sát hạch theo khoản 4 Điều 4 (Phụ lục I với hạng A1, A) áp dụng từ ngày 01/3/2027; riêng bài sát hạch số 2 của Phụ lục I áp dụng từ ngày 01/01/2028 (khoản 2 Điều 41)."
     }
@@ -9224,7 +9214,7 @@
      "Đúng"
     ],
     "notes": [
-     "Đã sửa ngày 17/12/2026 (chiều), trước khi duyệt: mốc ngày 2027-01-15 -> 2027-01-01: câu hỏi chỉ nêu tháng hoặc năm, máy dùng ngày đầu kỳ; kết quả mong đợi không đổi. câu trả lời 'chưa có hiệu lực' nêu nhãn quy định được hỏi, không trích lời văn; chuyển sang nút được phép: 108/2026/TT-BCA#D4.K4"
+     "Bổ sung sau lượt chạy thử 17/12: khoản 6 Điều 41 và ghi chú Thông tư 12/2025 ngoài kho, như MO-162, 169, 172."
     ],
     "cross": [
      ""
@@ -9810,18 +9800,15 @@
      "as_of": "2028-02-01",
      "as_of_kind": "question",
      "required_nodes": [
-      "108/2026/TT-BCA#PL1.B.III.5.2",
+      "108/2026/TT-BCA#PL1.B.III.5.2"
+     ],
+     "allowed_nodes": [
       "108/2026/TT-BCA#PL1.B.III.5.1"
      ],
-     "allowed_nodes": [],
      "quotes": [
       {
        "node": "108/2026/TT-BCA#PL1.B.III.5.2",
        "text": "5.2. Điểm đạt: từ 80 điểm trở lên."
-      },
-      {
-       "node": "108/2026/TT-BCA#PL1.B.III.5.1",
-       "text": "5.1. Thang điểm: 100 điểm."
       }
      ],
      "required_facts": [
@@ -9841,8 +9828,8 @@
      "Đúng"
     ],
     "notes": [
-     "",
-     ""
+     "Lượt 2 sửa sau lượt chạy thử 17/12: chỉ bắt buộc dòng điểm đạt, dòng thang điểm được phép, như MO-171, MO-177.",
+     "Lượt 2 sửa sau lượt chạy thử 17/12: chỉ bắt buộc dòng điểm đạt, dòng thang điểm được phép, như MO-171, MO-177."
     ],
     "cross": [
      "",
@@ -11149,7 +11136,8 @@
      "as_of_kind": "question",
      "required_nodes": [
       "108/2026/TT-BCA#D4.K4.b",
-      "108/2026/TT-BCA#D41.K2"
+      "108/2026/TT-BCA#D41.K2",
+      "108/2026/TT-BCA#D41.K6"
      ],
      "allowed_nodes": [
       "108/2026/TT-BCA#D4.K4"
@@ -11166,11 +11154,17 @@
       {
        "node": "108/2026/TT-BCA#D41.K2",
        "text": "2. Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường quy định tại khoản 4 Điều 4 Thông tư này áp dụng từ ngày 01 tháng 3 năm 2027; nội dung bài sát hạch số 2 quy định tại khoản 4 Điều 4 và Phụ lục I ban hành kèm theo Thông tư này áp dụng từ ngày 01 tháng 01 năm 2028."
+      },
+      {
+       "node": "108/2026/TT-BCA#D41.K6",
+       "text": "6. Thông tư số 12/2025/TT-BCA ngày 28 tháng 02 năm 2025 của Bộ trưởng Bộ Công an quy định về sát hạch, cấp giấy phép lái xe; cấp, sử dụng giấy phép lái xe quốc tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành, trừ các trường hợp quy định tại khoản 1, khoản 2, khoản 3 Điều 4, Phụ lục II, Phụ lục III, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục IV, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục V, mục A, C, mẫu số 01, 02, 03 mục D Phụ lục VI ban hành kèm theo Thông tư số 12/2025/TT-BCA tiếp tục có hiệu lực thi hành đến hết ngày 28 tháng 02 năm 2027."
       }
      ],
      "required_facts": [],
      "forbidden_facts": [],
-     "required_notes": [],
+     "required_notes": [
+      "outside_kb"
+     ],
      "options": [],
      "answer": "Chưa: nội dung sát hạch theo khoản 4 Điều 4 (Phụ lục III với các hạng B, C1, C, D1, D2, D) áp dụng từ ngày 01/3/2027 (khoản 2 Điều 41)."
     }
@@ -11180,7 +11174,7 @@
      "Đúng"
     ],
     "notes": [
-     "Đã sửa ngày 17/12/2026 (chiều), trước khi duyệt: mốc ngày 2027-01-10 -> 2027-01-01: câu hỏi chỉ nêu tháng hoặc năm, máy dùng ngày đầu kỳ; kết quả mong đợi không đổi. câu trả lời 'chưa có hiệu lực' nêu nhãn quy định được hỏi, không trích lời văn; chuyển sang nút được phép: 108/2026/TT-BCA#D4.K4"
+     "Bổ sung sau lượt chạy thử 17/12: khoản 6 Điều 41 và ghi chú Thông tư 12/2025 ngoài kho, như MO-162, 169, 172."
     ],
     "cross": [
      ""
@@ -11582,34 +11576,21 @@
     {
      "question": "Đổi bằng lái thì nộp hồ sơ ở công an xã được không?",
      "ask_date": "2026-12-20",
-     "expected": "answer",
+     "expected": "ask_subject",
      "as_of": "2026-12-20",
      "as_of_kind": "ask_date",
-     "required_nodes": [
-      "108/2026/TT-BCA#D38.K1",
-      "108/2026/TT-BCA#D21.K3.a",
-      "108/2026/TT-BCA#D21.K3.a.P1"
-     ],
+     "required_nodes": [],
      "allowed_nodes": [],
-     "quotes": [
-      {
-       "node": "108/2026/TT-BCA#D38.K1",
-       "text": "1. Tiếp nhận, kiểm tra hồ sơ đề nghị đổi, cấp lại giấy phép lái xe."
-      },
-      {
-       "node": "108/2026/TT-BCA#D21.K3.a",
-       "text": "a) Cá nhân lập 01 bộ hồ sơ theo quy định tại khoản 2 Điều này gửi trực tuyến tại Cổng Dịch vụ công quốc gia hoặc ứng dụng định danh Quốc gia hoặc các ứng dụng của lực lượng Công an nhân dân; hồ sơ phải kê khai theo hướng dẫn, chịu trách nhiệm về tính chính xác, tính hợp pháp của nội dung đã kê khai và phải hoàn thành nghĩa vụ nộp lệ phí đổi giấy phép lái xe theo quy định và nộp phí sử dụng dịch vụ khác theo nhu cầu của cá nhân."
-      },
-      {
-       "node": "108/2026/TT-BCA#D21.K3.a.P1",
-       "text": "Trường hợp người dân chưa có định danh mức độ 2 hoặc chưa có dữ liệu giấy phép lái xe trong hệ thống thông tin giấy phép lái xe hoặc do lỗi hệ thống Cổng Dịch vụ công quốc gia thì nộp hồ sơ trực tiếp tại Công an cấp xã nơi bố trí điểm tiếp nhận hoặc Phòng Cảnh sát giao thông. Cá nhân chụp ảnh trực tiếp hoặc gửi 01 ảnh chân dung, nền trắng, kích thước 3 cm x 4 cm tại nơi tiếp nhận hồ sơ hoặc sử dụng ảnh từ dữ liệu căn cước và phải hoàn thành nghĩa vụ nộp lệ phí;"
-      }
-     ],
+     "quotes": [],
      "required_facts": [],
      "forbidden_facts": [],
      "required_notes": [],
-     "options": [],
-     "answer": "Hồ sơ đổi giấy phép lái xe nộp trực tuyến tại Cổng Dịch vụ công quốc gia, ứng dụng định danh Quốc gia hoặc các ứng dụng của Công an nhân dân (điểm a khoản 3 Điều 21). Chỉ nộp trực tiếp tại Công an cấp xã nơi bố trí điểm tiếp nhận (hoặc Phòng Cảnh sát giao thông) khi chưa có định danh mức độ 2, chưa có dữ liệu giấy phép lái xe trong hệ thống thông tin giấy phép lái xe, hoặc Cổng Dịch vụ công quốc gia bị lỗi. Công an cấp xã có trách nhiệm tiếp nhận, kiểm tra hồ sơ đề nghị đổi, cấp lại giấy phép lái xe (khoản 1 Điều 38)."
+     "options": [
+      "người có giấy phép lái xe (chung)",
+      "giấy phép lái xe quân sự",
+      "giấy phép lái xe trong Công an nhân dân"
+     ],
+     "answer": "Hỏi lại loại giấy phép lái xe (giấy phép thông thường, quân sự hay trong Công an nhân dân) vì nơi và cách nộp hồ sơ đổi ở Điều 21, 22, 23 khác nhau: giấy phép thông thường nộp trực tuyến, chỉ nộp trực tiếp tại Công an cấp xã trong một số trường hợp."
     }
    ],
    "review": {
@@ -11617,17 +11598,17 @@
      "Đúng"
     ],
     "notes": [
-     ""
+     "Đổi sau lượt chạy thử 17/12: nơi nộp hồ sơ đổi khác nhau theo Điều 21, 22, 23 (giấy phép thường chỉ nộp tại Công an cấp xã trong một số trường hợp), nên hỏi lại như MO-130."
     ],
     "cross": [
-     "Đúng"
+     ""
     ],
     "cross_notes": [
-     "Claude (AI), 17/12/2026: 'Được' là quá rộng: theo điểm a khoản 3 Điều 21, hồ sơ đổi giấy phép lái xe nộp trực tuyến; chỉ nộp trực tiếp tại Công an cấp xã nơi bố trí điểm tiếp nhận (hoặc Phòng Cảnh sát giao thông) khi chưa có định danh mức độ 2, chưa có dữ liệu giấy phép trong hệ thống, hoặc Cổng Dịch vụ công lỗi. Đã thêm hai nút này vào nguồn bắt buộc và viết lại đáp án."
+     ""
     ],
     "reviewer": "Claude (AI)",
     "reviewed_on": "2026-12-17",
-    "cross_reviewer": "Claude (AI)"
+    "cross_reviewer": ""
    }
   },
   {
@@ -11996,7 +11977,10 @@
       "168/2024/NĐ-CP#D4.K1",
       "168/2024/NĐ-CP#D4.K3.b"
      ],
-     "allowed_nodes": [],
+     "allowed_nodes": [
+      "168/2024/NĐ-CP#D4.K2",
+      "168/2024/NĐ-CP#D4.K2.P1"
+     ],
      "quotes": [
       {
        "node": "168/2024/NĐ-CP#D4.K1",
@@ -12057,20 +12041,20 @@
      "Đúng"
     ],
     "notes": [
+     "Bổ sung nút được phép sau lượt chạy thử 17/12: khoản 2 Điều 4 (thời hạn dùng kết quả ghi bằng thiết bị).",
+     "Bổ sung nút được phép sau lượt chạy thử 17/12: khoản 2 Điều 4 (thời hạn dùng kết quả ghi bằng thiết bị)."
+    ],
+    "cross": [
      "",
      ""
     ],
-    "cross": [
-     "Đúng",
-     "Đúng"
-    ],
     "cross_notes": [
-     "Claude (AI), 17/12/2026: Khớp khoản 1 và điểm b khoản 3 Điều 4; có dòng cố định về thẩm quyền áp dụng.",
-     "Claude (AI), 17/12/2026: Khớp điểm đ khoản 5 và điểm a khoản 16 Điều 6; Nghị định 238 không sửa điểm này."
+     "",
+     ""
     ],
     "reviewer": "Claude (AI)",
     "reviewed_on": "2026-12-17",
-    "cross_reviewer": "Claude (AI)"
+    "cross_reviewer": ""
    }
   },
   {

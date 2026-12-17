@@ -445,6 +445,10 @@ def test_allowed_computed():
     check("12 parents, companions and the act's transitional provisions", expected <= set(first), str(sorted(expected - set(first))))
     check("12 no near-duplicate point of another vehicle", f"{D168}#D6.K9.b" not in first)
     check("12 the rule of effect of the act", f"{D168}#D53.K1" in first)
+    papers = precheck.allowed_computed(turn(required_nodes=[f"{D168}#D48.K3.c"], allowed_nodes=[]), trees)
+    check("12 the statement that worded an opening line", f"{D238}#D19.K11" in papers)
+    earlier = precheck.allowed_computed(turn(required_nodes=[f"{D168}#D48.K3.c"], allowed_nodes=[], as_of="2026-08-01"), trees)
+    check("12 no statement before the amending act applies", f"{D238}#D19.K11" not in earlier)
 
 
 def test_applies_to():

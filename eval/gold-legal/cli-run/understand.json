@@ -1,0 +1,1352 @@
+{
+ "MO-001#1": {
+  "standalone": "Người lái xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị xử phạt như thế nào?",
+  "legal_query": "Người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-002#1": {
+  "standalone": "Lái ô tô sau khi nhậu, thổi ra hơn 0,4 miligam trên một lít khí thở thì bị xử lý sao?",
+  "legal_query": "Người điều khiển xe ô tô trên đường mà trong hơi thở có nồng độ cồn vượt quá 0,4 miligam/1 lít khí thở bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-003#1": {
+  "standalone": "Người điều khiển xe ô tô có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu bị phạt bao nhiêu và có bị trừ điểm không?",
+  "legal_query": "Người điều khiển xe ô tô trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu bị phạt tiền bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-004#1": {
+  "standalone": "Ô tô chạy quá tốc độ quy định trên 35 km/h bị phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô chạy quá tốc độ quy định trên 35 km/h bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-005#1": {
+  "standalone": "Lái xe hơi vượt giới hạn cho phép khoảng 25 cây số một giờ thì bị phạt nhiêu, có mất điểm bằng không?",
+  "legal_query": "Người điều khiển xe ô tô chạy quá tốc độ quy định khoảng 25 km/h bị phạt tiền bao nhiêu, có bị trừ điểm giấy phép lái xe không?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-006#1": {
+  "standalone": "Tài xế ô tô dùng tay cầm và sử dụng điện thoại khi xe đang di chuyển trên đường bị xử phạt ra sao?",
+  "legal_query": "Người điều khiển xe ô tô dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-007#1": {
+  "standalone": "Người điều khiển xe ô tô không thắt dây đai an toàn khi xe chạy trên đường bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô không thắt dây đai an toàn khi điều khiển xe chạy trên đường bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-008#1": {
+  "standalone": "Ô tô quay đầu xe trên đường cao tốc thì bị xử phạt và trừ điểm thế nào?",
+  "legal_query": "Người điều khiển xe ô tô quay đầu xe trên đường cao tốc bị xử phạt và trừ điểm giấy phép lái xe như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-009#1": {
+  "standalone": "Người lái ô tô lạng lách, đánh võng trên đường bộ bị xử phạt những gì?",
+  "legal_query": "Người điều khiển xe ô tô điều khiển xe lạng lách, đánh võng trên đường bộ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-010#1": {
+  "standalone": "Kẹt xe quá nên cho ô tô leo lên lề cho nhanh thì bị phạt không, phạt nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô điều khiển xe chạy trên hè phố bị xử phạt không, phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-011#1": {
+  "standalone": "Người lái xe ô tô không chấp hành yêu cầu kiểm tra chất ma túy của người thi hành công vụ bị xử lý thế nào?",
+  "legal_query": "Người điều khiển xe ô tô không chấp hành yêu cầu kiểm tra về chất ma túy của người thi hành công vụ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-012#1": {
+  "standalone": "Xe hơi chưa dán thẻ thu phí tự động mà chạy vô làn ETC thì phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô không gắn thẻ đầu cuối mà đi vào làn đường dành riêng thu phí theo hình thức điện tử tự động không dừng tại trạm thu phí bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-013#1": {
+  "standalone": "Người điều khiển xe mô tô chở người ngồi sau không đội mũ bảo hiểm thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe mô tô chở người ngồi trên xe không đội mũ bảo hiểm cho người đi mô tô, xe máy bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-014#1": {
+  "standalone": "Người điều khiển xe mô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị xử phạt và trừ điểm thế nào?",
+  "legal_query": "Người điều khiển xe mô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị xử phạt và trừ điểm giấy phép lái xe như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-015#1": {
+  "standalone": "Người điều khiển xe gắn máy có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị xử phạt những gì?",
+  "legal_query": "Người điều khiển xe gắn máy trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe gắn máy"
+ },
+ "MO-016#1": {
+  "standalone": "Xe mô tô có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu thì bị phạt và trừ bao nhiêu điểm?",
+  "legal_query": "Người điều khiển xe mô tô trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu bị phạt tiền và trừ điểm giấy phép lái xe bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-017#1": {
+  "standalone": "Người điều khiển xe mô tô chở theo từ 03 người trở lên trên xe bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe mô tô chở theo từ 03 người trở lên trên xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-018#1": {
+  "standalone": "Vừa chạy xe máy vừa cầm điện thoại nghe gọi thì bị phạt sao?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-019#1": {
+  "standalone": "Người điều khiển xe mô tô đi vào đường cao tốc bị xử phạt và trừ điểm ra sao?",
+  "legal_query": "Người điều khiển xe mô tô đi vào đường cao tốc bị xử phạt và trừ điểm giấy phép lái xe như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-020#1": {
+  "standalone": "Điều khiển xe mô tô lạng lách, đánh võng trên đường bộ bị xử phạt những hình thức nào?",
+  "legal_query": "Người điều khiển xe mô tô điều khiển xe lạng lách, đánh võng trên đường bộ bị xử phạt những hình thức nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-021#1": {
+  "standalone": "Người điều khiển xe mô tô buông cả hai tay khi đang điều khiển xe bị xử lý thế nào?",
+  "legal_query": "Người điều khiển xe mô tô buông cả hai tay khi đang điều khiển xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-022#1": {
+  "standalone": "Mấy đứa chạy xe máy nẹt pô inh ỏi trong xóm đông người thì bị xử ra sao?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy rú ga liên tục, gây tiếng nổ lớn trong khu đông dân cư bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-023#1": {
+  "standalone": "Người điều khiển xe mô tô chạy quá tốc độ quy định trên 20 km/h bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe mô tô chạy quá tốc độ quy định trên 20 km/h bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-024#1": {
+  "standalone": "Đi xe đạp mà một tay cầm điện thoại thì có bị phạt không?",
+  "legal_query": "Người điều khiển xe đạp dùng tay cầm và sử dụng điện thoại khi điều khiển xe đạp có bị xử phạt không?",
+  "date": "",
+  "subject": "xe đạp"
+ },
+ "MO-025#1": {
+  "standalone": "Người điều khiển xe đạp có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe đạp trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe đạp"
+ },
+ "MO-026#1": {
+  "standalone": "Người đi bộ đi qua đường không đúng nơi quy định bị phạt bao nhiêu tiền?",
+  "legal_query": "Người đi bộ đi qua đường không đúng nơi quy định bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "người đi bộ"
+ },
+ "MO-027#1": {
+  "standalone": "Người đi bộ đi vào đường cao tốc bị xử phạt thế nào?",
+  "legal_query": "Người đi bộ đi vào đường cao tốc bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "người đi bộ"
+ },
+ "MO-028#1": {
+  "standalone": "Người điều khiển xe máy chuyên dùng có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe máy chuyên dùng trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe máy chuyên dùng"
+ },
+ "MO-029#1": {
+  "standalone": "Người điều khiển xe mô tô hai bánh dung tích xi-lanh 110 cm3 không có giấy phép lái xe bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe mô tô hai bánh có dung tích xi-lanh 110 cm3 không có giấy phép lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô hai bánh"
+ },
+ "MO-030#1": {
+  "standalone": "Người lái xe ô tô không có giấy phép lái xe bị xử phạt bao nhiêu tiền?",
+  "legal_query": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-031#1": {
+  "standalone": "Điều khiển xe mô tô không gắn biển số thì bị xử phạt những gì?",
+  "legal_query": "Người điều khiển xe mô tô không gắn biển số bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-032#1": {
+  "standalone": "Xe máy dùng còi không đúng quy chuẩn kỹ thuật thì bị phạt thế nào, có buộc phải thay còi không?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy sử dụng còi không đúng quy chuẩn kỹ thuật bị xử phạt như thế nào, có bị áp dụng biện pháp khắc phục hậu quả không?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-033#1": {
+  "standalone": "Vượt đèn đỏ bị phạt bao nhiêu tiền?",
+  "legal_query": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-033#2": {
+  "standalone": "Người điều khiển xe máy chuyên dùng không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt bao nhiêu tiền?",
+  "legal_query": "Người điều khiển xe máy chuyên dùng không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe máy chuyên dùng"
+ },
+ "MO-034#1": {
+  "standalone": "Nhậu xong chạy xe về thì bị phạt nhiêu?",
+  "legal_query": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-034#2": {
+  "standalone": "Đi xe đạp sau khi nhậu, đo ra chưa tới 50 miligam/100 mililít máu thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe đạp trên đường mà trong máu hoặc hơi thở có nồng độ cồn chưa vượt quá 50 miligam/100 mililít máu bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe đạp"
+ },
+ "MO-035#1": {
+  "standalone": "Dùng điện thoại khi đang lái xe thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-035#2": {
+  "standalone": "Dùng điện thoại khi đang lái xe mô tô thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe mô tô dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-036#1": {
+  "standalone": "Không chấp hành hiệu lệnh của cảnh sát giao thông thì bị phạt bao nhiêu?",
+  "legal_query": "Không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-036#2": {
+  "standalone": "Người đi bộ không chấp hành hiệu lệnh của cảnh sát giao thông thì bị phạt bao nhiêu?",
+  "legal_query": "Người đi bộ không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "người đi bộ"
+ },
+ "MO-037#1": {
+  "standalone": "Đi ngược chiều của đường một chiều bị phạt thế nào?",
+  "legal_query": "Người điều khiển xe đi ngược chiều của đường một chiều bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-037#2": {
+  "standalone": "Xe ô tô đi ngược chiều của đường một chiều bị phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô đi ngược chiều của đường một chiều bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-038#1": {
+  "standalone": "Chạy quá tốc độ thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe chạy quá tốc độ quy định bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-038#2": {
+  "standalone": "Xe máy chạy quá tốc độ quy định khoảng 15 km/h thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy chạy quá tốc độ quy định khoảng 15 km/h bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-039#1": {
+  "standalone": "Không đội mũ bảo hiểm thì bị phạt bao nhiêu?",
+  "legal_query": "Không đội mũ bảo hiểm cho người đi mô tô, xe máy bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-039#2": {
+  "standalone": "Người đi xe đạp máy không đội mũ bảo hiểm thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe đạp máy không đội mũ bảo hiểm bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe đạp máy"
+ },
+ "MO-040#1": {
+  "standalone": "Lạng lách, đánh võng thì bị xử phạt ra sao?",
+  "legal_query": "Điều khiển xe lạng lách, đánh võng bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-040#2": {
+  "standalone": "Đi xe đạp lạng lách, đánh võng thì bị xử phạt ra sao?",
+  "legal_query": "Người điều khiển xe đạp điều khiển xe lạng lách, đánh võng bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe đạp"
+ },
+ "MO-041#1": {
+  "standalone": "Chạy xe máy không đội nón bảo hiểm bị phạt nhiêu tiền?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy không đội mũ bảo hiểm cho người đi mô tô, xe máy bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-042#1": {
+  "standalone": "di xe may cho ba thi bi phat bao nhieu",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy chở theo 02 người trên xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-043#1": {
+  "standalone": "GPLX ô tô hết hạn 3 tháng mà vẫn lái thì bị phạt sao?",
+  "legal_query": "Người điều khiển xe ô tô có giấy phép lái xe nhưng đã hết hạn sử dụng dưới 03 tháng bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-044#1": {
+  "standalone": "Chạy xe số 110 phân khối mà ko có bằng lái thì phạt bn?",
+  "legal_query": "Người điều khiển xe mô tô hai bánh có dung tích xi-lanh 110 cm3 không có giấy phép lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô hai bánh"
+ },
+ "MO-045#1": {
+  "standalone": "Nhậu xong lái xe hơi về, CSGT đo ra 0,3 mg trên lít khí thở thì sao?",
+  "legal_query": "Người điều khiển xe ô tô trên đường mà trong hơi thở có nồng độ cồn 0,3 miligam/1 lít khí thở bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-046#1": {
+  "standalone": "Chạy xe máy quẹo trái mà quên xi nhan thì có bị phạt hông?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy chuyển hướng không có tín hiệu báo hướng rẽ có bị xử phạt không?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-047#1": {
+  "standalone": "Dựng xe máy trên lề để đi mua đồ có bị phạt không?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy dừng xe, đỗ xe trên hè phố có bị xử phạt không?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-048#1": {
+  "standalone": "Lái xe hơi ban đêm quên mở đèn thì có bị phạt không?",
+  "legal_query": "Người điều khiển xe ô tô không sử dụng đèn chiếu sáng trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau có bị xử phạt không?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-049#1": {
+  "standalone": "xe may chay vao duong cam thi phat bao nhieu",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy đi vào khu vực cấm, đường có biển báo hiệu có nội dung cấm đi vào đối với loại phương tiện đang điều khiển bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-050#1": {
+  "standalone": "Tấp ô tô dừng ngay trên cầu để chụp hình có bị phạt không?",
+  "legal_query": "Người điều khiển xe ô tô dừng xe, đỗ xe trên cầu có bị xử phạt không?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-051#1": {
+  "standalone": "Đi bộ mà nhảy lên bám đuôi xe tải đang chạy thì có sao không?",
+  "legal_query": "Người đi bộ bám vào xe đang chạy có bị xử phạt không?",
+  "date": "",
+  "subject": "người đi bộ"
+ },
+ "MO-052#1": {
+  "standalone": "Người lái ô tô gây tai nạn giao thông rồi không dừng lại, bỏ chạy khỏi hiện trường bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, bỏ trốn không đến trình báo với cơ quan có thẩm quyền bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-053#1": {
+  "standalone": "Đụng người ta xong chạy luôn xe máy không dừng lại thì bị phạt gì?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy gây tai nạn giao thông không dừng ngay phương tiện, bỏ trốn bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-054#1": {
+  "standalone": "Người điều khiển xe mô tô chạy quá tốc độ quy định gây tai nạn giao thông bị xử phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe mô tô chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-055#1": {
+  "standalone": "Ô tô không chấp hành hiệu lệnh đèn tín hiệu giao thông mà gây tai nạn thì mức phạt là bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông mà gây tai nạn giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-056#1": {
+  "standalone": "Người lái ô tô tái phạm hành vi lạng lách, đánh võng bị xử lý những gì?",
+  "legal_query": "Người điều khiển xe ô tô tái phạm hành vi điều khiển xe lạng lách, đánh võng bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-057#1": {
+  "standalone": "Người điều khiển ô tô lạng lách, đánh võng mà gây tai nạn giao thông bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô điều khiển xe lạng lách, đánh võng mà gây tai nạn giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-058#1": {
+  "standalone": "Người điều khiển xe mô tô tái phạm hành vi lạng lách, đánh võng thì bị xử phạt như thế nào?",
+  "legal_query": "Người điều khiển xe mô tô tái phạm hành vi điều khiển xe lạng lách, đánh võng bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-059#1": {
+  "standalone": "Chủ xe mô tô là cá nhân tự ý thay đổi màu sơn của xe không đúng với chứng nhận đăng ký xe bị xử phạt thế nào?",
+  "legal_query": "Cá nhân là chủ xe mô tô tự ý thay đổi màu sơn của xe không đúng với màu sơn ghi trong chứng nhận đăng ký xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "chủ xe mô tô"
+ },
+ "MO-060#1": {
+  "standalone": "Công ty là chủ xe ô tô đưa xe có tem kiểm định đã hết hạn hơn 01 tháng ra chạy thì công ty bị phạt bao nhiêu?",
+  "legal_query": "Tổ chức là chủ xe ô tô đưa phương tiện có chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường đã hết hiệu lực trên 01 tháng tham gia giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "chủ xe ô tô"
+ },
+ "MO-061#1": {
+  "standalone": "Tôi đứng tên xe máy và cho đứa cháu 15 tuổi chạy xe đó đi học, tôi có bị phạt không?",
+  "legal_query": "Chủ xe mô tô giao xe cho người không đủ điều kiện điều khiển xe tham gia giao thông (người 15 tuổi) có bị xử phạt không?",
+  "date": "",
+  "subject": "chủ xe mô tô"
+ },
+ "MO-062#1": {
+  "standalone": "Tôi cho bạn chưa có bằng lái mượn ô tô của tôi, bạn tôi bị cảnh sát dừng xe. Tôi và bạn tôi mỗi người bị phạt thế nào?",
+  "legal_query": "Chủ xe ô tô giao xe cho người không có giấy phép lái xe điều khiển xe tham gia giao thông và người điều khiển xe ô tô không có giấy phép lái xe, mỗi người bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-063#1": {
+  "standalone": "Cá nhân mua lại xe ô tô cũ nhưng không làm thủ tục cấp chứng nhận đăng ký xe khi thay đổi chủ xe thì bị phạt bao nhiêu?",
+  "legal_query": "Cá nhân là chủ xe ô tô không làm thủ tục cấp chứng nhận đăng ký xe khi thay đổi chủ xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "chủ xe ô tô"
+ },
+ "MO-064#1": {
+  "standalone": "Công ty tổ chức tuyển sinh, đào tạo lái xe khi chưa có giấy phép đào tạo lái xe bị phạt bao nhiêu?",
+  "legal_query": "Cơ sở đào tạo lái xe tổ chức tuyển sinh, đào tạo lái xe khi chưa có giấy phép đào tạo lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "cơ sở đào tạo lái xe"
+ },
+ "MO-065#1": {
+  "standalone": "Giáo viên dạy thực hành để học viên đang tập lái ô tô vượt đèn đỏ thì giáo viên bị xử phạt thế nào?",
+  "legal_query": "Giáo viên dạy thực hành lái xe để học viên tập lái xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông thì giáo viên bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "giáo viên dạy thực hành lái xe"
+ },
+ "MO-066#1": {
+  "standalone": "Đi thi bằng lái mà lén đem điện thoại vô phòng thi lý thuyết, bị bắt thì phạt nhiêu vậy?",
+  "legal_query": "Thí sinh mang điện thoại vào phòng thi lý thuyết khi sát hạch lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "thí sinh sát hạch lái xe"
+ },
+ "MO-067#1": {
+  "standalone": "Cá nhân dùng giấy tờ không đúng sự thật để được sát hạch cấp giấy phép lái xe, chưa đến mức truy cứu trách nhiệm hình sự, bị xử lý thế nào?",
+  "legal_query": "Cá nhân sử dụng giấy tờ không đúng sự thật để được sát hạch, cấp giấy phép lái xe mà chưa đến mức truy cứu trách nhiệm hình sự bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-068#1": {
+  "standalone": "Người lái xe ô tô kinh doanh vận tải đưa đón học sinh mà xe không có thiết bị cảnh báo, chống bỏ quên trẻ em thì bị phạt bao nhiêu, có bị trừ điểm không?",
+  "legal_query": "Người điều khiển xe ô tô kinh doanh vận tải đưa đón học sinh không có thiết bị có chức năng cảnh báo, chống bỏ quên trẻ em trên xe bị phạt tiền bao nhiêu, có bị trừ điểm giấy phép lái xe không?",
+  "date": "",
+  "subject": "xe ô tô kinh doanh vận tải"
+ },
+ "MO-069#1": {
+  "standalone": "Xe khách chạy tuyến cố định trên 300 km chở quá số người được phép chở thì người lái bị phạt thế nào?",
+  "legal_query": "Người điều khiển xe chở hành khách chạy tuyến có cự ly lớn hơn 300 km chở quá số người quy định được phép chở của phương tiện bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe chở hành khách"
+ },
+ "MO-069#2": {
+  "standalone": "Xe khách chạy tuyến cố định trên 300 km chở vượt trên 100% số người được phép chở thì người lái bị trừ bao nhiêu điểm giấy phép lái xe?",
+  "legal_query": "Người điều khiển xe chở hành khách chạy tuyến có cự ly lớn hơn 300 km chở vượt trên 100% số người quy định được phép chở của phương tiện bị trừ bao nhiêu điểm giấy phép lái xe?",
+  "date": "",
+  "subject": "xe chở hành khách"
+ },
+ "MO-070#1": {
+  "standalone": "Đăng kiểm viên đưa ra yêu cầu trái quy định về trình tự, thủ tục đăng kiểm với chủ xe thì bị phạt bao nhiêu?",
+  "legal_query": "Đăng kiểm viên đưa ra yêu cầu trái quy định về trình tự, thủ tục kiểm định đối với chủ xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "đăng kiểm viên"
+ },
+ "MO-071#1": {
+  "standalone": "Cơ sở đào tạo lái xe dùng xe tập lái không gắn biển \"Tập lái\" bị xử phạt những gì?",
+  "legal_query": "Cơ sở đào tạo lái xe sử dụng xe tập lái không gắn biển xe tập lái bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "cơ sở đào tạo lái xe"
+ },
+ "MO-072#1": {
+  "standalone": "Trưởng đồn Công an được phạt tiền tối đa bao nhiêu và được tịch thu tang vật, phương tiện có giá trị đến mức nào?",
+  "legal_query": "Thẩm quyền xử phạt của Trưởng đồn Công an: phạt tiền tối đa bao nhiêu và tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá bao nhiêu?",
+  "date": "",
+  "subject": "Trưởng đồn Công an"
+ },
+ "MO-073#1": {
+  "standalone": "Chủ tịch Ủy ban nhân dân cấp tỉnh được phạt tiền đến bao nhiêu đối với vi phạm giao thông đường bộ?",
+  "legal_query": "Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân cấp tỉnh: phạt tiền đến bao nhiêu đối với vi phạm hành chính về trật tự, an toàn giao thông đường bộ?",
+  "date": "",
+  "subject": "Chủ tịch Ủy ban nhân dân cấp tỉnh"
+ },
+ "MO-074#1": {
+  "standalone": "Giám đốc Khu Quản lý đường bộ thuộc Cục Đường bộ Việt Nam được phạt tiền đến bao nhiêu?",
+  "legal_query": "Thẩm quyền xử phạt của Giám đốc Khu Quản lý đường bộ thuộc Cục Đường bộ Việt Nam: phạt tiền đến bao nhiêu?",
+  "date": "",
+  "subject": "Giám đốc Khu Quản lý đường bộ"
+ },
+ "MO-074#2": {
+  "standalone": "Mức phạt tiền tối đa của Giám đốc Khu Quản lý đường bộ thuộc Cục Đường bộ Việt Nam áp dụng khi phạt cá nhân hay tổ chức? Nếu phạt một tổ chức thì mức tối đa là bao nhiêu?",
+  "legal_query": "Mức phạt tiền tối đa trong thẩm quyền xử phạt của Giám đốc Khu Quản lý đường bộ áp dụng đối với cá nhân hay tổ chức? Đối với tổ chức thì mức phạt tiền tối đa là bao nhiêu?",
+  "date": "",
+  "subject": "Giám đốc Khu Quản lý đường bộ"
+ },
+ "MO-075#1": {
+  "standalone": "Bị camera bắn tốc độ mà CSGT không chặn xe lại được, vậy người ta báo cho chủ xe bằng cách nào?",
+  "legal_query": "Trường hợp vi phạm được phát hiện qua phương tiện, thiết bị kỹ thuật nghiệp vụ mà không dừng ngay được phương tiện thì thông báo cho chủ phương tiện như thế nào?",
+  "date": "",
+  "subject": "chủ phương tiện"
+ },
+ "MO-076#1": {
+  "standalone": "Bị CSGT kiểm tra mà để quên bằng lái với cà vẹt xe ở nhà, mấy hôm sau đem lên trình đúng hẹn thì có bị phạt lỗi không có giấy tờ không?",
+  "legal_query": "Người điều khiển phương tiện không xuất trình được giấy phép lái xe, chứng nhận đăng ký xe khi bị kiểm soát nhưng trong thời hạn hẹn đã xuất trình được giấy tờ thì có bị xử phạt lỗi không có giấy tờ không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-077#1": {
+  "standalone": "Người lái xe kinh doanh vận tải không xuất trình được giấy tờ khi bị kiểm tra, nhưng trong thời hạn hẹn đã xuất trình đủ thì bị xử lý thế nào?",
+  "legal_query": "Người điều khiển xe kinh doanh vận tải không xuất trình được giấy tờ khi bị kiểm soát nhưng trong thời hạn hẹn đã xuất trình đủ giấy tờ thì bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "người điều khiển xe kinh doanh vận tải"
+ },
+ "MO-078#1": {
+  "standalone": "Chủ xe tự mình lái chiếc ô tô gắn biển số không đúng với chứng nhận đăng ký xe thì bị xử phạt theo quy định dành cho người lái hay cho chủ xe?",
+  "legal_query": "Chủ xe trực tiếp điều khiển xe ô tô gắn biển số không đúng với chứng nhận đăng ký xe thì bị xử phạt theo quy định đối với người điều khiển xe hay đối với chủ xe?",
+  "date": "",
+  "subject": "chủ xe"
+ },
+ "MO-079#1": {
+  "standalone": "Những ai có thẩm quyền lập biên bản vi phạm hành chính về giao thông đường bộ?",
+  "legal_query": "Người có thẩm quyền lập biên bản vi phạm hành chính về trật tự, an toàn giao thông đường bộ gồm những ai?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-080#1": {
+  "standalone": "Giấy phép lái xe bị trừ điểm có được phục hồi không, sau bao lâu?",
+  "legal_query": "Giấy phép lái xe bị trừ điểm có được phục hồi điểm không, sau thời hạn bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-080#2": {
+  "standalone": "Giấy phép lái xe đã bị trừ hết 12 điểm thì làm thế nào để được phục hồi điểm?",
+  "legal_query": "Giấy phép lái xe bị trừ hết 12 điểm thì người có giấy phép lái xe phải làm gì để được phục hồi điểm giấy phép lái xe?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-081#1": {
+  "standalone": "Một lần bị CSGT bắt mà dính 2 lỗi đều bị trừ điểm bằng, vậy trừ điểm cả hai lỗi luôn hả?",
+  "legal_query": "Người điều khiển phương tiện thực hiện nhiều hành vi vi phạm hành chính trong cùng một lần bị phát hiện mà các hành vi đều bị trừ điểm giấy phép lái xe thì trừ điểm như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-082#1": {
+  "standalone": "Giấy phép lái xe chỉ còn 3 điểm mà vi phạm lỗi bị trừ 6 điểm thì trừ thế nào?",
+  "legal_query": "Trường hợp số điểm còn lại của giấy phép lái xe ít hơn số điểm bị trừ thì trừ điểm như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-083#1": {
+  "standalone": "Giấy phép lái xe tích hợp cả hạng không thời hạn (mô tô) và hạng có thời hạn (ô tô); khi lái mô tô vi phạm thì trừ điểm vào giấy phép nào?",
+  "legal_query": "Giấy phép lái xe tích hợp giấy phép lái xe không thời hạn và giấy phép lái xe có thời hạn, khi điều khiển xe mô tô vi phạm thì trừ điểm giấy phép lái xe nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-084#1": {
+  "standalone": "Điểm giấy phép lái xe bị trừ vào thời điểm nào?",
+  "legal_query": "Thời điểm trừ điểm giấy phép lái xe là khi nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-085#1": {
+  "standalone": "Dữ liệu về điểm, trừ điểm, phục hồi điểm giấy phép lái xe được quản lý ở đâu?",
+  "legal_query": "Dữ liệu về điểm, trừ điểm, phục hồi điểm giấy phép lái xe được quản lý, cập nhật ở đâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-086#1": {
+  "standalone": "Người bị trừ điểm giấy phép lái xe được thông báo bằng những hình thức nào?",
+  "legal_query": "Người có giấy phép lái xe bị trừ điểm được thông báo bằng những hình thức nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-087#1": {
+  "standalone": "Từ ngày 01/6/2027, chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe ra hoạt động thì đã bị phạt chưa?",
+  "legal_query": "Cá nhân là chủ xe vận tải nội bộ đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe tham gia giao thông có bị xử phạt không?",
+  "date": "2027-06-01",
+  "subject": "chủ xe vận tải nội bộ"
+ },
+ "MO-088#1": {
+  "standalone": "Từ tháng 3/2028, chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe ra hoạt động bị phạt bao nhiêu?",
+  "legal_query": "Cá nhân là chủ xe vận tải nội bộ đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe tham gia giao thông bị phạt tiền bao nhiêu?",
+  "date": "2028-03-01",
+  "subject": "chủ xe vận tải nội bộ"
+ },
+ "MO-089#1": {
+  "standalone": "Tháng 6/2028, người lái xe khách 29 chỗ kinh doanh vận tải mà xe không lắp thiết bị ghi nhận hình ảnh khoang chở khách thì đã bị phạt chưa?",
+  "legal_query": "Người điều khiển xe ô tô chở hành khách 29 chỗ kinh doanh vận tải không lắp thiết bị ghi nhận hình ảnh khoang chở khách có bị xử phạt không?",
+  "date": "2028-06-01",
+  "subject": "xe ô tô chở hành khách kinh doanh vận tải"
+ },
+ "MO-090#1": {
+  "standalone": "Từ tháng 3/2029, người lái xe khách 29 chỗ kinh doanh vận tải mà xe không lắp thiết bị ghi nhận hình ảnh khoang chở khách thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô chở hành khách 29 chỗ kinh doanh vận tải không lắp thiết bị ghi nhận hình ảnh khoang chở khách bị phạt tiền bao nhiêu?",
+  "date": "2029-03-01",
+  "subject": "xe ô tô chở hành khách kinh doanh vận tải"
+ },
+ "MO-091#1": {
+  "standalone": "Tháng 10/2025 tôi chở con 6 tuổi ngồi ghế trước cạnh tôi trên ô tô; lúc đó hành vi này đã bị phạt theo Nghị định 168 chưa?",
+  "legal_query": "Người điều khiển xe ô tô chở trẻ em dưới 10 tuổi ngồi cùng hàng ghế với người lái xe có bị xử phạt theo Nghị định 168 không?",
+  "date": "2025-10-01",
+  "subject": "xe ô tô"
+ },
+ "MO-092#1": {
+  "standalone": "Hành vi vi phạm giao thông đường bộ xảy ra và kết thúc trước ngày 01/01/2025, sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+  "legal_query": "Hành vi vi phạm hành chính về trật tự, an toàn giao thông đường bộ xảy ra và kết thúc trước ngày Nghị định có hiệu lực thi hành, sau đó mới bị phát hiện thì áp dụng nghị định nào để xử phạt?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-093#1": {
+  "standalone": "Quy định phạt chủ xe máy không có giấy chứng nhận kiểm định khí thải có hiệu lực từ khi nào?",
+  "legal_query": "Quy định xử phạt chủ xe mô tô, xe gắn máy không có giấy chứng nhận kiểm định khí thải có hiệu lực thi hành từ khi nào?",
+  "date": "",
+  "subject": "chủ xe mô tô, xe gắn máy"
+ },
+ "MO-094#1": {
+  "standalone": "Điều 52 Nghị định 168 sửa mức phạt nào của Nghị định 100/2019 trong lĩnh vực đường sắt?",
+  "legal_query": "Điều 52 Nghị định 168 sửa đổi, bổ sung những quy định nào của Nghị định 100/2019 trong lĩnh vực đường sắt?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-095#1": {
+  "standalone": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ là bao lâu?",
+  "legal_query": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ là bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-096#1": {
+  "standalone": "Hộ kinh doanh vi phạm hành chính về giao thông đường bộ thì bị xử phạt như cá nhân hay như tổ chức?",
+  "legal_query": "Hộ kinh doanh vi phạm hành chính về trật tự, an toàn giao thông đường bộ bị xử phạt như đối với cá nhân hay tổ chức?",
+  "date": "",
+  "subject": "hộ kinh doanh"
+ },
+ "MO-097#1": {
+  "standalone": "Đang bị tước bằng mà vẫn lén chạy xe thì bị xử sao?",
+  "legal_query": "Người điều khiển xe trong thời gian bị tước quyền sử dụng giấy phép lái xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-098#1": {
+  "standalone": "Hình thức xử phạt chính đối với vi phạm về trật tự, an toàn giao thông đường bộ gồm những gì?",
+  "legal_query": "Hình thức xử phạt chính đối với vi phạm hành chính về trật tự, an toàn giao thông đường bộ gồm những gì?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-099#1": {
+  "standalone": "Giấy phép lái xe quốc tế do Việt Nam cấp có thuộc loại bị tước quyền sử dụng có thời hạn theo Nghị định 168 không?",
+  "legal_query": "Giấy phép lái xe quốc tế do Việt Nam cấp có thuộc trường hợp bị tước quyền sử dụng giấy phép lái xe có thời hạn không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-100#1": {
+  "standalone": "Bây giờ chở bé 5 tuổi trên ô tô gia đình mà không dùng ghế an toàn cho trẻ em thì vẫn bị phạt 800.000 đến 1.000.000 đồng đúng không?",
+  "legal_query": "Người điều khiển xe ô tô chở trẻ em dưới 10 tuổi mà không sử dụng thiết bị an toàn cho trẻ em bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-101#1": {
+  "standalone": "Đi xe máy mà nồng độ cồn chưa vượt quá 0,25 miligam/1 lít khí thở thì không bị phạt, đúng không?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy mà trong hơi thở có nồng độ cồn chưa vượt quá 0,25 miligam/1 lít khí thở có bị xử phạt không?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-102#1": {
+  "standalone": "Ô tô vượt đèn đỏ thì bị phạt đúng bao nhiêu tiền? Cho tôi đúng một con số thôi.",
+  "legal_query": "Người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-103#1": {
+  "standalone": "Xe máy chạy quá tốc độ quy định từ 5 km/h đến dưới 10 km/h bị trừ 6 điểm bằng lái đúng không?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h có bị trừ điểm giấy phép lái xe không?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-104#1": {
+  "standalone": "Không đội mũ bảo hiểm khi đi xe máy bị phạt 2.000.000 đồng phải không?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy không đội mũ bảo hiểm cho người đi mô tô, xe máy bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-105#1": {
+  "standalone": "Ngày 10/8/2026 tôi chở con 7 tuổi, cao 1,2 mét ngồi ghế trước cạnh tôi trên ô tô 5 chỗ, đến nay mới bị phát hiện. Áp dụng quy định nào, bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét ngồi cùng hàng ghế với người lái xe bị xử phạt như thế nào?",
+  "date": "2026-08-10",
+  "subject": "xe ô tô"
+ },
+ "MO-106#1": {
+  "standalone": "Hôm nay chở trẻ 7 tuổi, cao 1,2 mét ngồi cùng hàng ghế với người lái trên ô tô 5 chỗ thì bị phạt bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét ngồi cùng hàng ghế với người lái xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-107#1": {
+  "standalone": "Tháng 5/2026, người lái ô tô dán đề can lên chữ, số của biển số xe thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô dán, sơn lên chữ, số của biển số xe bị xử phạt như thế nào?",
+  "date": "2026-05-01",
+  "subject": "xe ô tô"
+ },
+ "MO-108#1": {
+  "standalone": "Hiện nay người lái ô tô dán đề can lên chữ, số của biển số xe thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô dán, sơn lên chữ, số của biển số xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-109#1": {
+  "standalone": "Tháng 6/2026, người 17 tuổi điều khiển xe mô tô 110 cm3 thì bị phạt bao nhiêu?",
+  "legal_query": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô có dung tích xi-lanh từ 50 cm3 trở lên bị phạt tiền bao nhiêu?",
+  "date": "2026-06-01",
+  "subject": "xe mô tô"
+ },
+ "MO-110#1": {
+  "standalone": "Bây giờ người 17 tuổi điều khiển xe mô tô 110 cm3 thì bị phạt bao nhiêu?",
+  "legal_query": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô có dung tích xi-lanh từ 50 cm3 trở lên bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô"
+ },
+ "MO-111#1": {
+  "standalone": "Tháng 7/2026, chiến sĩ Công an nhân dân đang thi hành công vụ được phạt tiền đến bao nhiêu?",
+  "legal_query": "Thẩm quyền xử phạt của chiến sĩ Công an nhân dân đang thi hành công vụ: phạt tiền đến bao nhiêu?",
+  "date": "2026-07-01",
+  "subject": "chiến sĩ Công an nhân dân"
+ },
+ "MO-112#1": {
+  "standalone": "Hiện nay chiến sĩ Công an nhân dân đang thi hành công vụ được phạt tiền đến bao nhiêu?",
+  "legal_query": "Thẩm quyền xử phạt của chiến sĩ Công an nhân dân đang thi hành công vụ: phạt tiền đến bao nhiêu?",
+  "date": "",
+  "subject": "chiến sĩ Công an nhân dân"
+ },
+ "MO-113#1": {
+  "standalone": "Tháng 3/2026, Chủ tịch Ủy ban nhân dân cấp xã được phạt tiền vi phạm giao thông đường bộ đến bao nhiêu?",
+  "legal_query": "Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân cấp xã: phạt tiền đến bao nhiêu đối với vi phạm hành chính về trật tự, an toàn giao thông đường bộ?",
+  "date": "2026-03-01",
+  "subject": "Chủ tịch Ủy ban nhân dân cấp xã"
+ },
+ "MO-114#1": {
+  "standalone": "Hiện nay Chủ tịch Ủy ban nhân dân cấp xã được phạt tiền vi phạm giao thông đường bộ đến bao nhiêu?",
+  "legal_query": "Thẩm quyền xử phạt của Chủ tịch Ủy ban nhân dân cấp xã: phạt tiền đến bao nhiêu đối với vi phạm hành chính về trật tự, an toàn giao thông đường bộ?",
+  "date": "",
+  "subject": "Chủ tịch Ủy ban nhân dân cấp xã"
+ },
+ "MO-115#1": {
+  "standalone": "Tháng 7/2026, giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng thì có bị trừ điểm không?",
+  "legal_query": "Giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng thì có bị trừ điểm không?",
+  "date": "2026-07-01",
+  "subject": ""
+ },
+ "MO-116#1": {
+  "standalone": "Hiện nay giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng thì có bị trừ điểm không?",
+  "legal_query": "Giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng thì có bị trừ điểm không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-117#1": {
+  "standalone": "Tháng 5/2026, khi Chủ tịch Ủy ban nhân dân cấp tỉnh ra quyết định xử phạt có trừ điểm giấy phép lái xe thì ai có trách nhiệm cập nhật dữ liệu trừ điểm?",
+  "legal_query": "Khi Chủ tịch Ủy ban nhân dân cấp tỉnh ra quyết định xử phạt có áp dụng trừ điểm giấy phép lái xe thì ai có trách nhiệm cập nhật dữ liệu trừ điểm giấy phép lái xe?",
+  "date": "2026-05-01",
+  "subject": "Chủ tịch Ủy ban nhân dân cấp tỉnh"
+ },
+ "MO-118#1": {
+  "standalone": "Hiện nay, khi Chủ tịch Ủy ban nhân dân cấp tỉnh ra quyết định xử phạt có trừ điểm giấy phép lái xe thì ai có trách nhiệm cập nhật dữ liệu trừ điểm?",
+  "legal_query": "Khi Chủ tịch Ủy ban nhân dân cấp tỉnh ra quyết định xử phạt có áp dụng trừ điểm giấy phép lái xe thì ai có trách nhiệm cập nhật dữ liệu trừ điểm giấy phép lái xe?",
+  "date": "",
+  "subject": "Chủ tịch Ủy ban nhân dân cấp tỉnh"
+ },
+ "MO-119#1": {
+  "standalone": "Tháng 6/2026, người lái ô tô để người đu bám ở cửa xe khi xe đang chạy thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô để người đu, bám vào cửa xe, bên ngoài xe khi xe đang chạy bị xử phạt như thế nào?",
+  "date": "2026-06-01",
+  "subject": "xe ô tô"
+ },
+ "MO-120#1": {
+  "standalone": "Hiện nay người lái ô tô để người đu bám bên ngoài xe khi xe đang chạy thì bị xử phạt thế nào?",
+  "legal_query": "Người điều khiển xe ô tô để người đu, bám bên ngoài xe khi xe đang chạy bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-121#1": {
+  "standalone": "Trung tâm sát hạch lái xe không có hệ thống âm thanh thông báo công khai lỗi vi phạm của thí sinh khi sát hạch lái xe trong hình thì bị xử phạt thế nào?",
+  "legal_query": "Trung tâm sát hạch lái xe không có hệ thống âm thanh thông báo công khai lỗi vi phạm của thí sinh khi sát hạch lái xe trong hình bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "trung tâm sát hạch lái xe"
+ },
+ "MO-122#1": {
+  "standalone": "Người điều khiển xe máy chuyên dùng gắn biển số không đúng với chứng nhận đăng ký xe thì bị xử phạt những gì?",
+  "legal_query": "Người điều khiển xe máy chuyên dùng gắn biển số không đúng với chứng nhận đăng ký xe bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "xe máy chuyên dùng"
+ },
+ "MO-123#1": {
+  "standalone": "Trung tâm sát hạch lái xe tự ý thay đổi phần mềm sát hạch khi chưa được chấp thuận thì bị xử phạt những gì?",
+  "legal_query": "Trung tâm sát hạch lái xe tự ý thay đổi phần mềm sát hạch khi chưa được chấp thuận bị xử phạt như thế nào?",
+  "date": "",
+  "subject": "trung tâm sát hạch lái xe"
+ },
+ "MO-124#1": {
+  "standalone": "Cơ sở thử nghiệm, chứng nhận xe cơ giới trong sản xuất, lắp ráp lưu trữ hồ sơ, dữ liệu chứng nhận không đúng quy định thì bị phạt bao nhiêu, theo điểm nào?",
+  "legal_query": "Cơ sở thử nghiệm, cơ sở chứng nhận xe cơ giới trong sản xuất, lắp ráp lưu trữ hồ sơ, dữ liệu chứng nhận không đúng quy định bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "cơ sở thử nghiệm, chứng nhận"
+ },
+ "MO-125#1": {
+  "standalone": "Đậu sát hạch lái xe xong thì bao lâu có bằng lái điện tử vậy?",
+  "legal_query": "Sau khi đạt kết quả sát hạch lái xe thì thời hạn cấp giấy phép lái xe điện tử là bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-125#2": {
+  "standalone": "Sau khi đạt kết quả sát hạch lái xe, nếu muốn lấy giấy phép lái xe bằng vật liệu PET thì thời hạn cấp là bao lâu?",
+  "legal_query": "Sau khi đạt kết quả sát hạch lái xe, trường hợp đề nghị cấp giấy phép lái xe bằng vật liệu PET thì thời hạn cấp là bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-126#1": {
+  "standalone": "Bằng lái ô tô hết hạn 6 tháng rồi thì phải thi lại hay chỉ đổi thôi?",
+  "legal_query": "Người có giấy phép lái xe ô tô quá thời hạn sử dụng 06 tháng thì phải sát hạch lại hay chỉ làm thủ tục đổi?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-126#2": {
+  "standalone": "Bằng lái ô tô đã quá hạn hơn 1 năm thì phải thi lại hay chỉ đổi?",
+  "legal_query": "Người có giấy phép lái xe ô tô quá thời hạn sử dụng trên 01 năm thì phải sát hạch lại như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-127#1": {
+  "standalone": "Còn nợ tiền phạt vi phạm giao thông chưa đóng thì có đổi bằng lái được không?",
+  "legal_query": "Người chưa chấp hành xong quyết định xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ thì có được đổi giấy phép lái xe không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-128#1": {
+  "standalone": "Giấy phép lái xe còn thời hạn mà bị mất thì làm thủ tục gì?",
+  "legal_query": "Giấy phép lái xe còn thời hạn sử dụng bị mất thì làm thủ tục cấp lại như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-129#1": {
+  "standalone": "Ngày sinh ghi trên giấy phép lái xe sai so với căn cước thì xử lý thế nào?",
+  "legal_query": "Thông tin ngày sinh ghi trên giấy phép lái xe có sai lệch so với thông tin trong căn cước thì xử lý như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-130#1": {
+  "standalone": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+  "legal_query": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-130#2": {
+  "standalone": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì? (đối tượng: người có giấy phép lái xe (chung))",
+  "legal_query": "Hồ sơ đổi giấy phép lái xe gồm những giấy tờ gì?",
+  "date": "",
+  "subject": "người có giấy phép lái xe (chung)"
+ },
+ "MO-131#1": {
+  "standalone": "Nộp đủ hồ sơ hợp lệ đổi giấy phép lái xe thì bao lâu được cấp?",
+  "legal_query": "Thời hạn cấp giấy phép lái xe khi đổi giấy phép lái xe sau khi nhận đủ hồ sơ hợp lệ là bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-131#2": {
+  "standalone": "Nộp đủ hồ sơ hợp lệ đổi giấy phép lái xe thì bao lâu được cấp? (đối tượng: người có giấy phép lái xe (chung))",
+  "legal_query": "Thời hạn cấp giấy phép lái xe khi đổi giấy phép lái xe sau khi nhận đủ hồ sơ hợp lệ là bao lâu?",
+  "date": "",
+  "subject": "người có giấy phép lái xe (chung)"
+ },
+ "MO-132#1": {
+  "standalone": "Người chưa có định danh điện tử mức độ 2 thì nộp hồ sơ đổi giấy phép lái xe ở đâu?",
+  "legal_query": "Người chưa có tài khoản định danh điện tử mức độ 2 nộp hồ sơ đổi giấy phép lái xe ở đâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-133#1": {
+  "standalone": "Giấy phép lái xe quân sự hạng CX được đổi sang giấy phép lái xe hạng nào?",
+  "legal_query": "Giấy phép lái xe quân sự hạng CX được đổi sang giấy phép lái xe hạng nào?",
+  "date": "",
+  "subject": "giấy phép lái xe quân sự"
+ },
+ "MO-134#1": {
+  "standalone": "Xuất ngũ rồi, muốn đổi bằng lái quân sự sang bằng dân sự thì cần những giấy tờ gì?",
+  "legal_query": "Hồ sơ đổi giấy phép lái xe do Bộ Quốc phòng cấp cho người đã thôi phục vụ trong quân đội gồm những giấy tờ gì?",
+  "date": "",
+  "subject": "giấy phép lái xe quân sự"
+ },
+ "MO-135#1": {
+  "standalone": "Giấy phép lái xe trong Công an nhân dân bị tẩy xóa thông tin thì có được đổi không?",
+  "legal_query": "Giấy phép lái xe do Bộ Công an cấp bị tẩy xóa, sửa chữa thông tin thì có được đổi không?",
+  "date": "",
+  "subject": "giấy phép lái xe trong Công an nhân dân"
+ },
+ "MO-136#1": {
+  "standalone": "Người Việt Nam sống ở nước ngoài bao lâu thì được đổi giấy phép lái xe nước ngoài sang giấy phép lái xe Việt Nam?",
+  "legal_query": "Người Việt Nam định cư ở nước ngoài cư trú ở nước ngoài thời gian bao lâu thì được đổi giấy phép lái xe nước ngoài sang giấy phép lái xe Việt Nam?",
+  "date": "",
+  "subject": "người Việt Nam định cư ở nước ngoài"
+ },
+ "MO-137#1": {
+  "standalone": "Có đổi giấy phép lái xe quốc tế sang giấy phép lái xe Việt Nam được không?",
+  "legal_query": "Giấy phép lái xe quốc tế có được đổi sang giấy phép lái xe Việt Nam không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-138#1": {
+  "standalone": "Người nước ngoài có thẻ tạm trú chỉ còn hạn 60 ngày thì có được đổi giấy phép lái xe nước ngoài sang của Việt Nam không?",
+  "legal_query": "Người nước ngoài có thẻ tạm trú còn thời hạn 60 ngày có được đổi giấy phép lái xe nước ngoài sang giấy phép lái xe Việt Nam không?",
+  "date": "",
+  "subject": "người nước ngoài"
+ },
+ "MO-139#1": {
+  "standalone": "Mình thi đậu bằng B loại xe tự động, giờ chạy chiếc xe côn tay 4 chỗ của ba được không?",
+  "legal_query": "Người có giấy phép lái xe hạng B cho xe số tự động có được điều khiển xe ô tô số sàn chở người đến 08 chỗ không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-140#1": {
+  "standalone": "Mỗi người được cấp mấy số giấy phép lái xe?",
+  "legal_query": "Mỗi người được cấp bao nhiêu số giấy phép lái xe?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-141#1": {
+  "standalone": "Muốn gộp bằng xe máy với bằng ô tô làm một thì làm thủ tục gì?",
+  "legal_query": "Thủ tục tích hợp giấy phép lái xe mô tô và giấy phép lái xe ô tô vào một giấy phép lái xe như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-142#1": {
+  "standalone": "Người bị thu hồi giấy phép lái xe theo điểm c khoản 5 Điều 62 Luật Trật tự, an toàn giao thông đường bộ thì bao lâu sau mới được cấp lại?",
+  "legal_query": "Người bị thu hồi giấy phép lái xe theo điểm c khoản 5 Điều 62 Luật Trật tự, an toàn giao thông đường bộ thì sau thời hạn bao lâu được cấp lại giấy phép lái xe?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-143#1": {
+  "standalone": "Muốn đổi giấy phép lái xe xuống hạng thấp hơn thì phải làm gì?",
+  "legal_query": "Đổi giấy phép lái xe sang hạng thấp hơn thì thực hiện như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-144#1": {
+  "standalone": "Bằng lái quốc tế do Việt Nam cấp có xài để chạy xe trong nước được không?",
+  "legal_query": "Giấy phép lái xe quốc tế do Việt Nam cấp có được sử dụng để điều khiển xe ở trong nước không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-145#1": {
+  "standalone": "Số của giấy phép lái xe quốc tế do Việt Nam cấp gồm những gì?",
+  "legal_query": "Số giấy phép lái xe quốc tế do Việt Nam cấp gồm những gì?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-146#1": {
+  "standalone": "Giấy phép lái xe quốc tế có kích thước và màu bìa thế nào?",
+  "legal_query": "Kích thước và màu bìa của giấy phép lái xe quốc tế như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-147#1": {
+  "standalone": "Trường hợp nào không được cấp giấy phép lái xe quốc tế?",
+  "legal_query": "Các trường hợp không cấp giấy phép lái xe quốc tế?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-148#1": {
+  "standalone": "Người nước ngoài có thẻ tạm trú, có giấy phép lái xe do một nước thành viên điều ước cấp, xin cấp giấy phép lái xe quốc tế thì bao lâu được cấp?",
+  "legal_query": "Người nước ngoài có thẻ tạm trú, có giấy phép lái xe do quốc gia là thành viên điều ước quốc tế cấp đề nghị cấp giấy phép lái xe quốc tế thì thời hạn cấp là bao lâu?",
+  "date": "",
+  "subject": "người nước ngoài"
+ },
+ "MO-149#1": {
+  "standalone": "Làm bằng lái quốc tế thì nộp hồ sơ ở đâu, làm online được không?",
+  "legal_query": "Nơi nộp hồ sơ đề nghị cấp giấy phép lái xe quốc tế, có nộp hồ sơ trực tuyến trên cổng dịch vụ công được không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-149#2": {
+  "standalone": "Khi nộp hồ sơ đề nghị cấp giấy phép lái xe quốc tế, nếu hồ sơ thiếu thì bao lâu cơ quan báo cho người nộp biết?",
+  "legal_query": "Hồ sơ đề nghị cấp giấy phép lái xe quốc tế chưa đầy đủ thì trong thời hạn bao lâu cơ quan tiếp nhận thông báo cho người đề nghị?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-150#1": {
+  "standalone": "Hạng xe được phép điều khiển của giấy phép lái xe quốc tế được xác định thế nào?",
+  "legal_query": "Hạng xe được phép điều khiển của giấy phép lái xe quốc tế được xác định như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-151#1": {
+  "standalone": "Có bằng B rồi, giờ thi thêm bằng xe máy A1 thì có phải thi lý thuyết nữa không?",
+  "legal_query": "Người có giấy phép lái xe hạng B dự sát hạch cấp giấy phép lái xe hạng A1 có phải sát hạch lý thuyết không?",
+  "date": "",
+  "subject": "hạng A1"
+ },
+ "MO-152#1": {
+  "standalone": "Từ tháng 4/2027, sát hạch thực hành lái xe trong hình hạng B1 gồm bài gì?",
+  "legal_query": "Nội dung sát hạch thực hành lái xe trong hình hạng B1 gồm những bài sát hạch gì?",
+  "date": "2027-04-01",
+  "subject": "hạng B1"
+ },
+ "MO-153#1": {
+  "standalone": "Từ tháng 4/2027, khi sát hạch lái xe trên đường hạng B có sát hạch viên ngồi trên xe không?",
+  "legal_query": "Khi sát hạch lái xe trên đường hạng B có sát hạch viên ngồi trên xe sát hạch không?",
+  "date": "2027-04-01",
+  "subject": "hạng B"
+ },
+ "MO-154#1": {
+  "standalone": "Tháng 1/2027, nội dung sát hạch hạng A1 đã thực hiện theo Phụ lục I Thông tư 108 chưa?",
+  "legal_query": "Nội dung sát hạch lái xe hạng A1 đã thực hiện theo Phụ lục I Thông tư 108 chưa?",
+  "date": "2027-01-01",
+  "subject": "hạng A1"
+ },
+ "MO-155#1": {
+  "standalone": "Hội đồng sát hạch lái xe làm việc cần tối thiểu bao nhiêu thành viên tham dự?",
+  "legal_query": "Hội đồng sát hạch lái xe làm việc khi có tối thiểu bao nhiêu thành viên tham dự?",
+  "date": "",
+  "subject": "Hội đồng sát hạch"
+ },
+ "MO-156#1": {
+  "standalone": "Hội đồng sát hạch lái xe do ai quyết định thành lập và gồm những ai?",
+  "legal_query": "Hội đồng sát hạch lái xe do ai quyết định thành lập và thành phần gồm những ai?",
+  "date": "",
+  "subject": "Hội đồng sát hạch"
+ },
+ "MO-157#1": {
+  "standalone": "Sát hạch viên hạng B phải có giấy phép lái xe từ bao lâu trở lên?",
+  "legal_query": "Sát hạch viên sát hạch hạng B phải có giấy phép lái xe với thời gian bao lâu trở lên?",
+  "date": "",
+  "subject": "sát hạch viên"
+ },
+ "MO-158#1": {
+  "standalone": "Thi đậu lý thuyết xe máy mà rớt bài sa hình thì điểm lý thuyết được giữ bao lâu?",
+  "legal_query": "Thí sinh đạt nội dung sát hạch lý thuyết hạng A1 nhưng không đạt nội dung sát hạch thực hành lái xe trong hình thì kết quả sát hạch lý thuyết được bảo lưu trong thời hạn bao lâu?",
+  "date": "",
+  "subject": "hạng A1"
+ },
+ "MO-159#1": {
+  "standalone": "Thí sinh mang điện thoại di động vào phòng sát hạch lý thuyết thì kết quả sát hạch bị xử lý thế nào?",
+  "legal_query": "Thí sinh mang điện thoại di động vào phòng sát hạch lý thuyết thì kết quả sát hạch bị xử lý như thế nào?",
+  "date": "",
+  "subject": "thí sinh"
+ },
+ "MO-159#2": {
+  "standalone": "Thí sinh mang điện thoại di động vào phòng sát hạch lý thuyết, ngoài việc bị hủy kết quả sát hạch thì có bị phạt tiền không?",
+  "legal_query": "Thí sinh mang điện thoại di động vào phòng sát hạch lý thuyết có bị phạt tiền không, mức phạt bao nhiêu?",
+  "date": "",
+  "subject": "thí sinh"
+ },
+ "MO-160#1": {
+  "standalone": "Từ tháng 4/2027, người dân tộc thiểu số không biết đọc, viết tiếng Việt thi lý thuyết hạng A1 bằng hình thức nào?",
+  "legal_query": "Người dân tộc thiểu số không biết đọc, viết tiếng Việt dự sát hạch lý thuyết hạng A1 bằng hình thức nào?",
+  "date": "2027-04-01",
+  "subject": "hạng A1"
+ },
+ "MO-161#1": {
+  "standalone": "Từ tháng 4/2027, người khuyết tật bàn tay trái thi bằng B số tự động thì sát hạch có gì khác?",
+  "legal_query": "Người khuyết tật bàn tay trái dự sát hạch lái xe hạng B số tự động thì nội dung sát hạch có gì khác?",
+  "date": "2027-04-01",
+  "subject": "hạng B"
+ },
+ "MO-162#1": {
+  "standalone": "Thi lý thuyết bằng xe máy A1 bây giờ là bao nhiêu câu, làm trong mấy phút?",
+  "legal_query": "Sát hạch lý thuyết hạng A1 gồm bao nhiêu câu hỏi, thời gian làm bài bao nhiêu phút?",
+  "date": "",
+  "subject": "hạng A1"
+ },
+ "MO-163#1": {
+  "standalone": "Từ tháng 2/2028, thi lý thuyết hạng A1 trên máy tính có bao nhiêu câu, bao nhiêu phút và cần bao nhiêu điểm để đạt?",
+  "legal_query": "Sát hạch lý thuyết hạng A1 trên máy vi tính gồm bao nhiêu câu hỏi, thời gian làm bài bao nhiêu phút và điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2028-02-01",
+  "subject": "hạng A1"
+ },
+ "MO-163#2": {
+  "standalone": "Từ tháng 2/2028, bài sát hạch số 1 hạng A1 cần bao nhiêu điểm để đạt?",
+  "legal_query": "Bài sát hạch số 1 hạng A1 điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2028-02-01",
+  "subject": "hạng A1"
+ },
+ "MO-164#1": {
+  "standalone": "Tháng 6/2027 đi thi sa hình xe máy mà chống chân xuống đất thì bị trừ mấy điểm?",
+  "legal_query": "Khi sát hạch thực hành lái xe trong hình hạng A1, thí sinh chống chân xuống đất thì bị trừ bao nhiêu điểm?",
+  "date": "2027-06-01",
+  "subject": "hạng A1"
+ },
+ "MO-165#1": {
+  "standalone": "Từ tháng 3/2028, bài sát hạch số 1 hạng A phải hoàn thành trong bao lâu, quá giờ thì bị trừ điểm thế nào?",
+  "legal_query": "Thời gian thực hiện bài sát hạch số 1 hạng A là bao lâu, quá thời gian thì bị trừ điểm như thế nào?",
+  "date": "2028-03-01",
+  "subject": "hạng A"
+ },
+ "MO-166#1": {
+  "standalone": "Tháng 9/2027 thi bằng A1 thì đã phải làm bài sát hạch số 2 gồm 11 tình huống theo Phụ lục I chưa?",
+  "legal_query": "Khi sát hạch hạng A1 thí sinh đã phải thực hiện bài sát hạch số 2 gồm 11 tình huống theo Phụ lục I Thông tư 108 chưa?",
+  "date": "2027-09-01",
+  "subject": "hạng A1"
+ },
+ "MO-167#1": {
+  "standalone": "Từ năm 2028, bài sát hạch số 2 hạng A1 gồm bao nhiêu tình huống và cần bao nhiêu điểm để đạt?",
+  "legal_query": "Bài sát hạch số 2 hạng A1 gồm bao nhiêu tình huống và điểm đạt là bao nhiêu?",
+  "date": "2028-01-01",
+  "subject": "hạng A1"
+ },
+ "MO-168#1": {
+  "standalone": "Từ tháng 4/2028, người dân tộc thiểu số không biết đọc, viết tiếng Việt thi lý thuyết hạng A1 làm bài bao lâu, bao nhiêu câu, đạt mấy điểm?",
+  "legal_query": "Người dân tộc thiểu số không biết đọc, viết tiếng Việt dự sát hạch lý thuyết hạng A1: thời gian làm bài, số câu hỏi và điểm đạt là bao nhiêu?",
+  "date": "2028-04-01",
+  "subject": "hạng A1"
+ },
+ "MO-169#1": {
+  "standalone": "Hiện nay thi lý thuyết hạng B1 theo Phụ lục II Thông tư 108 là bao nhiêu câu, làm trong mấy phút?",
+  "legal_query": "Sát hạch lý thuyết hạng B1 theo Phụ lục II Thông tư 108 gồm bao nhiêu câu hỏi, thời gian làm bài bao nhiêu phút?",
+  "date": "",
+  "subject": "hạng B1"
+ },
+ "MO-170#1": {
+  "standalone": "Từ tháng 4/2027 thi lý thuyết hạng B1 cần đạt bao nhiêu điểm?",
+  "legal_query": "Sát hạch lý thuyết hạng B1 điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-04-01",
+  "subject": "hạng B1"
+ },
+ "MO-171#1": {
+  "standalone": "Từ tháng 5/2027, sát hạch lái xe trên đường hạng B cần bao nhiêu điểm để đạt?",
+  "legal_query": "Sát hạch lái xe trên đường hạng B điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-05-01",
+  "subject": "hạng B"
+ },
+ "MO-172#1": {
+  "standalone": "Tháng 2/2027 thi lý thuyết hạng BE thì đã áp dụng đề 90 câu, 60 phút của Phụ lục IV Thông tư 108 chưa?",
+  "legal_query": "Sát hạch lý thuyết hạng BE đã áp dụng 90 câu hỏi, thời gian 60 phút theo Phụ lục IV Thông tư 108 chưa?",
+  "date": "2027-02-01",
+  "subject": "hạng BE"
+ },
+ "MO-173#1": {
+  "standalone": "Từ tháng 6/2027 thi lý thuyết hạng DE cần tối thiểu bao nhiêu điểm?",
+  "legal_query": "Sát hạch lý thuyết hạng DE điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-06-01",
+  "subject": "hạng DE"
+ },
+ "MO-174#1": {
+  "standalone": "Từ tháng 8/2027, thi lý thuyết hạng CE có bao nhiêu câu hỏi, làm trong bao lâu?",
+  "legal_query": "Sát hạch lý thuyết hạng CE gồm bao nhiêu câu hỏi, thời gian làm bài bao lâu?",
+  "date": "2027-08-01",
+  "subject": "hạng CE"
+ },
+ "MO-174#2": {
+  "standalone": "Từ tháng 8/2027, thi lý thuyết hạng CE phải đạt bao nhiêu điểm?",
+  "legal_query": "Sát hạch lý thuyết hạng CE điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-08-01",
+  "subject": "hạng CE"
+ },
+ "MO-175#1": {
+  "standalone": "Hiện nay thí sinh thi bằng lái đã phải xác thực qua phần mềm ứng dụng định danh và xác thực điện tử theo phụ lục của Thông tư 108 chưa?",
+  "legal_query": "Thí sinh dự sát hạch lái xe đã phải xác thực thông tin qua phần mềm ứng dụng định danh và xác thực điện tử theo phụ lục của Thông tư 108 chưa?",
+  "date": "",
+  "subject": "thí sinh"
+ },
+ "MO-176#1": {
+  "standalone": "Từ tháng 2/2027, khi thi lý thuyết hạng A1 thí sinh xác thực thông tin cá nhân bằng cách nào?",
+  "legal_query": "Khi sát hạch lý thuyết hạng A1 thí sinh xác thực thông tin cá nhân bằng cách nào?",
+  "date": "2027-02-01",
+  "subject": "hạng A1"
+ },
+ "MO-177#1": {
+  "standalone": "Từ tháng 4/2027, sát hạch thực hành hạng B1 cần bao nhiêu điểm để đạt?",
+  "legal_query": "Sát hạch thực hành lái xe hạng B1 điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-04-01",
+  "subject": "hạng B1"
+ },
+ "MO-178#1": {
+  "standalone": "Giấy phép lái xe hạng A2 cấp trước ngày 01/01/2025 khi cấp giấy phép lái xe quốc tế thì tương ứng hạng nào?",
+  "legal_query": "Giấy phép lái xe hạng A2 cấp trước ngày 01/01/2025 khi cấp giấy phép lái xe quốc tế thì tương ứng với hạng nào?",
+  "date": "",
+  "subject": "hạng A2"
+ },
+ "MO-179#1": {
+  "standalone": "Bằng B2 cũ cấp trước năm 2025 thì làm bằng lái quốc tế được hạng gì?",
+  "legal_query": "Giấy phép lái xe hạng B2 cấp trước ngày 01/01/2025 khi cấp giấy phép lái xe quốc tế thì tương ứng với hạng nào?",
+  "date": "",
+  "subject": "hạng B2"
+ },
+ "MO-180#1": {
+  "standalone": "Từ tháng 4/2027, thi lý thuyết hạng C có bao nhiêu câu hỏi và làm trong bao nhiêu phút?",
+  "legal_query": "Sát hạch lý thuyết hạng C gồm bao nhiêu câu hỏi, thời gian làm bài bao nhiêu phút?",
+  "date": "2027-04-01",
+  "subject": "hạng C"
+ },
+ "MO-180#2": {
+  "standalone": "Từ tháng 4/2027, thi lý thuyết hạng D có bao nhiêu câu hỏi và làm trong bao nhiêu phút?",
+  "legal_query": "Sát hạch lý thuyết hạng D gồm bao nhiêu câu hỏi, thời gian làm bài bao nhiêu phút?",
+  "date": "2027-04-01",
+  "subject": "hạng D"
+ },
+ "MO-181#1": {
+  "standalone": "Từ tháng 5/2027, thi lý thuyết hạng D phải đạt tối thiểu bao nhiêu điểm?",
+  "legal_query": "Sát hạch lý thuyết hạng D điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-05-01",
+  "subject": "hạng D"
+ },
+ "MO-182#1": {
+  "standalone": "Từ tháng 6/2027, sát hạch thực hành lái xe trong hình hạng C1 cần tối thiểu bao nhiêu điểm?",
+  "legal_query": "Sát hạch thực hành lái xe trong hình hạng C1 điểm đạt tối thiểu là bao nhiêu?",
+  "date": "2027-06-01",
+  "subject": "hạng C1"
+ },
+ "MO-183#1": {
+  "standalone": "Thông tư 108/2026/TT-BCA có hiệu lực thi hành từ ngày nào?",
+  "legal_query": "Thông tư 108/2026/TT-BCA có hiệu lực thi hành từ ngày nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-184#1": {
+  "standalone": "Thẻ sát hạch viên điện tử được cấp từ ngày nào?",
+  "legal_query": "Thẻ sát hạch viên điện tử được cấp từ ngày nào?",
+  "date": "",
+  "subject": "sát hạch viên"
+ },
+ "MO-185#1": {
+  "standalone": "Thi bằng ô tô hạng B vào tháng 1/2027 thì nội dung sát hạch đã theo Phụ lục III Thông tư 108 chưa?",
+  "legal_query": "Nội dung sát hạch lái xe hạng B đã thực hiện theo Phụ lục III Thông tư 108 chưa?",
+  "date": "2027-01-01",
+  "subject": "hạng B"
+ },
+ "MO-186#1": {
+  "standalone": "Thi bằng ô tô hạng B vào tháng 4/2027 thì nội dung sát hạch thực hiện theo phụ lục nào?",
+  "legal_query": "Nội dung sát hạch lái xe hạng B thực hiện theo phụ lục nào?",
+  "date": "2027-04-01",
+  "subject": "hạng B"
+ },
+ "MO-187#1": {
+  "standalone": "Bài thi số 2 của bằng xe máy theo Thông tư 108 áp dụng từ bao giờ?",
+  "legal_query": "Nội dung bài sát hạch số 2 của Phụ lục I Thông tư 108 áp dụng từ ngày nào?",
+  "date": "",
+  "subject": "hạng A1, A"
+ },
+ "MO-188#1": {
+  "standalone": "Thí sinh đã đạt đủ phần lý thuyết, lái xe trong hình và lái xe trên đường của sát hạch ô tô trước ngày Thông tư 108 có hiệu lực thì sao?",
+  "legal_query": "Thí sinh đã đạt nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình và sát hạch lái xe trên đường trước ngày Thông tư 108 có hiệu lực thi hành thì được xử lý như thế nào?",
+  "date": "",
+  "subject": "thí sinh"
+ },
+ "MO-189#1": {
+  "standalone": "Tôi thi theo Thông tư 12/2025 nhưng trượt phần lái xe trên đường. Nếu tháng 1/2027 tôi thi lại thì thi theo quy định nào?",
+  "legal_query": "Thí sinh sát hạch theo Thông tư 12/2025 không đạt nội dung sát hạch lái xe trên đường, sát hạch lại thì thực hiện theo quy định nào?",
+  "date": "2027-01-01",
+  "subject": "thí sinh"
+ },
+ "MO-189#2": {
+  "standalone": "Tôi thi theo Thông tư 12/2025 nhưng trượt phần lái xe trên đường; nếu tháng 4/2027 tôi mới thi lại thì thi theo quy định nào?",
+  "legal_query": "Thí sinh sát hạch theo Thông tư 12/2025 không đạt nội dung sát hạch lái xe trên đường, sát hạch lại thì thực hiện theo quy định nào?",
+  "date": "2027-04-01",
+  "subject": "thí sinh"
+ },
+ "MO-190#1": {
+  "standalone": "Bằng lái thẻ PET mẫu mới trông thế nào, màu gì, kích thước bao nhiêu?",
+  "legal_query": "Mẫu giấy phép lái xe bằng vật liệu PET: hình thức, màu sắc, kích thước như thế nào?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-191#1": {
+  "standalone": "Dữ liệu về sát hạch, cấp, đổi giấy phép lái xe được lưu trữ tại Cục Cảnh sát giao thông tối thiểu bao lâu?",
+  "legal_query": "Dữ liệu về sát hạch, cấp, đổi giấy phép lái xe được lưu trữ tại Cục Cảnh sát giao thông trong thời hạn tối thiểu bao lâu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-191#2": {
+  "standalone": "Dữ liệu sát hạch lưu tại trung tâm sát hạch lái xe thì được lưu trữ tối thiểu bao lâu?",
+  "legal_query": "Dữ liệu sát hạch lưu trữ tại trung tâm sát hạch lái xe trong thời hạn tối thiểu bao lâu?",
+  "date": "",
+  "subject": "trung tâm sát hạch lái xe"
+ },
+ "MO-192#1": {
+  "standalone": "Đổi bằng lái thì nộp hồ sơ ở công an xã được không?",
+  "legal_query": "Có được nộp hồ sơ đổi giấy phép lái xe tại Công an cấp xã không?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-193#1": {
+  "standalone": "Trung tâm sát hạch có bắt buộc công khai tiền phí thi không?",
+  "legal_query": "Trung tâm sát hạch lái xe có phải niêm yết công khai mức thu phí sát hạch không?",
+  "date": "",
+  "subject": "trung tâm sát hạch lái xe"
+ },
+ "MO-194#1": {
+  "standalone": "Mấy tuổi thì được thi bằng lái ô tô vậy?",
+  "legal_query": "Độ tuổi được dự sát hạch cấp giấy phép lái xe ô tô là bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-195#1": {
+  "standalone": "Lệ phí đổi bằng lái hết bao nhiêu tiền?",
+  "legal_query": "Lệ phí đổi giấy phép lái xe là bao nhiêu?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-196#1": {
+  "standalone": "Bằng C1 thì được chạy xe tải mấy tấn?",
+  "legal_query": "Giấy phép lái xe hạng C1 được điều khiển xe ô tô tải có khối lượng toàn bộ theo thiết kế bao nhiêu?",
+  "date": "",
+  "subject": "hạng C1"
+ },
+ "MO-197#1": {
+  "standalone": "Mua xe máy mới thì đi đăng ký biển số cần những giấy tờ gì?",
+  "legal_query": "Hồ sơ đăng ký xe mô tô, xe gắn máy mới gồm những giấy tờ gì?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-198#1": {
+  "standalone": "Bằng lái bây giờ có mấy loại, giấy hay điện tử?",
+  "legal_query": "Giấy phép lái xe hiện nay có những loại nào, bằng vật liệu PET hay điện tử?",
+  "date": "",
+  "subject": ""
+ },
+ "MO-198#2": {
+  "standalone": "Học lái xe ô tô hạng B phải học bao nhiêu giờ thực hành?",
+  "legal_query": "Thời gian đào tạo thực hành lái xe hạng B là bao nhiêu giờ?",
+  "date": "",
+  "subject": "hạng B"
+ },
+ "MO-199#1": {
+  "standalone": "Tôi chở 2 người lớn trên xe máy, CSGT phạt tôi 1 triệu, vậy phạt vậy là đúng hay sai?",
+  "legal_query": "Người điều khiển xe mô tô, xe gắn máy chở theo 02 người trên xe bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe mô tô, xe gắn máy"
+ },
+ "MO-200#1": {
+  "standalone": "Tôi bị camera ghi lỗi chạy ô tô quá tốc độ 15 km/h từ 3 tháng trước, giờ mới có thông báo. Họ còn phạt tôi được không?",
+  "legal_query": "Thời hiệu xử phạt vi phạm hành chính đối với hành vi người điều khiển xe ô tô chạy quá tốc độ quy định được phát hiện qua phương tiện, thiết bị kỹ thuật nghiệp vụ là bao lâu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-200#2": {
+  "standalone": "Bị camera ghi lỗi chạy ô tô quá tốc độ 15 km/h; nếu bị phạt thì mức phạt là bao nhiêu?",
+  "legal_query": "Người điều khiển xe ô tô chạy quá tốc độ quy định 15 km/h bị phạt tiền bao nhiêu?",
+  "date": "",
+  "subject": "xe ô tô"
+ },
+ "MO-201#1": {
+  "standalone": "Tôi bị tước bằng 3 tháng mà bằng chỉ còn hạn 1 tháng, vậy họ có tước được không?",
+  "legal_query": "Giấy phép lái xe còn thời hạn sử dụng ít hơn thời hạn bị tước quyền sử dụng giấy phép lái xe thì có bị tước quyền sử dụng không?",
+  "date": "",
+  "subject": ""
+ }
+}

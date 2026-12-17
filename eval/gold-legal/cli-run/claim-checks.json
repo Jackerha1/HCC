@@ -1,0 +1,314 @@
+{
+ "MO-029#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trừ"
+   ]
+  }
+ ],
+ "MO-030#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trừ"
+   ]
+  }
+ ],
+ "MO-032#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe sử dụng còi không đúng quy chuẩn kỹ thuật cho từng loại xe bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "ungrounded:khiển"
+   ]
+  },
+  {
+   "claim": 2,
+   "text": "Hành vi này còn buộc thay thế thiết bị đủ tiêu chuẩn an toàn kỹ thuật hoặc khôi phục tính năng kỹ thuật của thiết bị theo quy định.",
+   "status": "checked",
+   "reasons": []
+  }
+ ],
+ "MO-044#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trừ"
+   ]
+  }
+ ],
+ "MO-046#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe chuyển hướng không có tín hiệu báo hướng rẽ hoặc không quan sát, không giảm tốc độ, không bảo đảm khoảng cách an toàn với xe phía sau bị phạt tiền, trừ trường hợp điều khiển xe đi theo hướng cong của đoạn đường.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:cấm",
+    "lost_word:phải"
+   ]
+  }
+ ],
+ "MO-054#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:không",
+    "lost_word:cấm",
+    "lost_word:trên"
+   ]
+  },
+  {
+   "claim": 2,
+   "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+   "status": "checked",
+   "reasons": []
+  }
+ ],
+ "MO-067#1": [
+  {
+   "claim": 1,
+   "text": "Cá nhân sử dụng các giấy tờ, tài liệu không đúng sự thật để được sát hạch cấp mới giấy phép lái xe mà chưa đến mức bị truy cứu trách nhiệm hình sự bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:chỉ"
+   ]
+  },
+  {
+   "claim": 2,
+   "text": "Cá nhân thực hiện hành vi này còn bị áp dụng biện pháp khắc phục hậu quả thu hồi giấy tờ, tài liệu giả mạo.",
+   "status": "checked",
+   "reasons": []
+  }
+ ],
+ "MO-072#1": [
+  {
+   "claim": 1,
+   "text": "Trưởng đồn Công an có quyền phạt tiền đến mức quy định.",
+   "status": "quote_only",
+   "reasons": [
+    "ungrounded:quyền"
+   ]
+  },
+  {
+   "claim": 2,
+   "text": "Trưởng đồn Công an có quyền tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức quy định.",
+   "status": "checked",
+   "reasons": []
+  }
+ ],
+ "MO-075#1": [
+  {
+   "claim": 1,
+   "text": "Cơ quan chức năng gửi thông báo yêu cầu chủ phương tiện và cá nhân, tổ chức có liên quan đến trụ sở cơ quan của người có thẩm quyền xử phạt để giải quyết vụ việc vi phạm.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:được",
+    "lost_word:trên"
+   ]
+  },
+  {
+   "claim": 2,
+   "text": "Việc thông báo được thực hiện bằng văn bản hoặc bằng phương thức điện tử.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trên"
+   ]
+  }
+ ],
+ "MO-086#1": [
+  {
+   "claim": 1,
+   "text": "Việc thông báo trừ điểm giấy phép lái xe thực hiện bằng văn bản theo mẫu quy định của Bộ trưởng Bộ Công an và được giao trực tiếp hoặc gửi qua dịch vụ bưu chính hoặc thực hiện thông báo bằng phương thức điện tử thông qua tài khoản của công dân đăng ký trên Cổng dịch vụ công, Ứng dụng giao thông trên thiết bị di động.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:dưới"
+   ]
+  }
+ ],
+ "MO-087#1": [
+  {
+   "claim": 1,
+   "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền.",
+   "status": "checked",
+   "reasons": []
+  },
+  {
+   "claim": 2,
+   "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với xe ô tô kinh doanh vận tải hành khách dưới số chỗ quy định, xe ô tô kinh doanh vận tải hàng hóa (trừ xe ô tô đầu kéo), xe vận tải nội bộ có hiệu lực thi hành từ ngày quy định.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:không"
+   ]
+  }
+ ],
+ "MO-090#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe ô tô kinh doanh vận tải hành khách từ số chỗ quy định trở lên không lắp thiết bị ghi nhận hình ảnh khoang chở khách hoặc có lắp nhưng không có tác dụng trong quá trình xe tham gia giao thông theo quy định hoặc làm sai lệch dữ liệu của thiết bị ghi nhận hình ảnh khoang chở khách lắp trên xe ô tô bị phạt tiền.",
+   "status": "checked",
+   "reasons": []
+  },
+  {
+   "claim": 2,
+   "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực thi hành từ ngày quy định và theo quy định của pháp luật có liên quan.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trên"
+   ]
+  }
+ ],
+ "MO-097#1": [
+  {
+   "claim": 1,
+   "text": "Trong thời gian bị tước quyền sử dụng giấy phép, nếu cá nhân vẫn tiến hành các hoạt động ghi trong giấy phép thì bị xử phạt như hành vi không có giấy phép.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:chỉ"
+   ]
+  }
+ ],
+ "MO-103#1": [
+  {
+   "claim": 1,
+   "text": "Người điều khiển xe chạy quá tốc độ quy định ở mức này bị phạt tiền.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:dưới"
+   ]
+  }
+ ],
+ "MO-127#1": [
+  {
+   "claim": 1,
+   "text": "Không đổi giấy phép lái xe đối với người vi phạm pháp luật về trật tự, an toàn giao thông đường bộ chưa thực hiện xong yêu cầu của cơ quan nhà nước có thẩm quyền về giải quyết, xử lý vụ việc vi phạm hành chính; cũng không đổi đối với người đề nghị đổi không còn giấy phép lái xe đã được cấp mà thông tin giấy phép lái xe không có trong hệ thống thông tin giấy phép lái xe.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:sau"
+   ]
+  }
+ ],
+ "MO-138#1": [
+  {
+   "claim": 1,
+   "text": "Người nước ngoài cư trú, làm việc, học tập tại Việt Nam có giấy phép lái xe quốc gia còn thời hạn sử dụng và có thẻ tạm trú còn thời hạn từ mức quy định trở lên, nếu có nhu cầu lái xe ở Việt Nam được xét đổi sang hạng giấy phép lái xe tương ứng của Việt Nam.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:sau"
+   ]
+  }
+ ],
+ "MO-142#1": [
+  {
+   "claim": 1,
+   "text": "Người có hành vi vi phạm không được cấp giấy phép lái xe trong thời hạn quy định kể từ ngày phát hiện hành vi vi phạm; sau thời hạn này, nếu có nhu cầu cấp lại giấy phép lái xe phải học và sát hạch lại như trường hợp cấp giấy phép lái xe lần đầu.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:trên"
+   ]
+  }
+ ],
+ "MO-149#2": [
+  {
+   "claim": 1,
+   "text": "Trường hợp hồ sơ không hợp lệ thì cơ quan tiếp nhận hồ sơ thông báo trực tiếp hoặc bằng văn bản những nội dung cần bổ sung hoặc sửa đổi cho cá nhân trong thời hạn 02 ngày làm việc, kể từ ngày tiếp nhận đề nghị.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:sau"
+   ]
+  }
+ ],
+ "MO-158#1": [
+  {
+   "claim": 1,
+   "text": "Thí sinh được bảo lưu kết quả nội dung sát hạch lý thuyết đã đạt trong thời gian 01 năm kể từ ngày đạt kết quả sát hạch.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:không",
+    "lost_word:phải",
+    "lost_word:trước"
+   ]
+  }
+ ],
+ "MO-159#1": [
+  {
+   "claim": 1,
+   "text": "Thí sinh mang điện thoại di động vào phòng sát hạch lý thuyết sẽ bị đình chỉ, hủy bỏ kết quả kỳ sát hạch.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:không",
+    "lost_word:được",
+    "lost_word:trên"
+   ]
+  }
+ ],
+ "MO-160#1": [
+  {
+   "claim": 1,
+   "text": "Người dân tộc thiểu số không biết đọc, viết tiếng Việt sát hạch lý thuyết bằng hình thức hỏi - đáp; sử dụng phương pháp trắc nghiệm trên giấy.",
+   "status": "quote_only",
+   "reasons": [
+    "added_negation:không"
+   ]
+  }
+ ],
+ "MO-161#1": [
+  {
+   "claim": 1,
+   "text": "Sát hạch để cấp giấy phép lái xe hạng B số tự động cho người khuyết tật bàn tay trái: thí sinh thực hiện đủ nội dung và trình tự sát hạch; sát hạch tại trung tâm sát hạch lái xe, có hai sát hạch viên ngồi trên xe chấm điểm trực tiếp nội dung sát hạch lái xe trong hình và trên đường.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:phải"
+   ]
+  }
+ ],
+ "MO-170#1": [
+  {
+   "claim": 1,
+   "text": "Điểm đạt yêu cầu của sát hạch lý thuyết: từ 45/50 điểm trở lên.",
+   "status": "quote_only",
+   "reasons": [
+    "ungrounded:sát hạch"
+   ]
+  }
+ ],
+ "MO-180#1": [
+  {
+   "claim": 1,
+   "text": "Hạng C: số câu hỏi trắc nghiệm là 70; thời gian làm bài là 47 phút.",
+   "status": "quote_only",
+   "reasons": [
+    "number_not_in_source"
+   ]
+  }
+ ],
+ "MO-180#2": [
+  {
+   "claim": 1,
+   "text": "Hạng D: số câu hỏi trắc nghiệm là 80; thời gian làm bài là 53 phút.",
+   "status": "quote_only",
+   "reasons": [
+    "number_not_in_source"
+   ]
+  }
+ ],
+ "MO-201#1": [
+  {
+   "claim": 1,
+   "text": "Trường hợp thời hạn sử dụng còn lại của giấy phép ít hơn thời hạn bị tước thì người có thẩm quyền vẫn ra quyết định xử phạt có áp dụng hình thức tước quyền sử dụng giấy phép theo quy định đối với hành vi vi phạm; trong thời gian bị tước quyền sử dụng giấy phép, cá nhân không được làm thủ tục cấp mới, đổi, cấp lại giấy phép, trừ trường hợp quy định tại khoản 6 Điều này.",
+   "status": "quote_only",
+   "reasons": [
+    "lost_word:chỉ"
+   ]
+  }
+ ]
+}
