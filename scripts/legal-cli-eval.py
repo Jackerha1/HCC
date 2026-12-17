@@ -7,13 +7,20 @@ session writes after reading what the previous stage printed:
 
     <run>/understand.json  {"MO-001#1": {"standalone": "…", "legal_query": "…", "date": "", "subject": ""}}
     <run>/picks.json       {"MO-001#1": ["168#D6.K9.b", …]}   best first; [] when no candidate answers the question
-    <run>/claims.json      {"MO-001#1": {"claims": [{"text": "…", "refs": ["N1"]}]}}
+    <run>/claims.json      {"MO-001#1": {"claims": [{"text": "…", "refs": ["168#D6.K9.b"]}]}}
 
-Retrieval: the semantic leg needs the embedding model, so only the full-text leg (BM25 in the local Weaviate) gives the
-candidates. A pick outside the candidates of a query is not returned for it: a reranker only ranks what it is given.
+A claim names the nodes it rests on by key; the run turns each key into the evidence number the compose model sees
+("N1"), so a claim keeps its node when the evidence list of a turn changes. A key the evidence does not hold is passed
+as written, and the verifier refuses it (unknown_reference); an evidence number ("N2") is passed as written too.
+
+Retrieval: the full-text leg (BM25 in the local Weaviate) always gives candidates. The semantic leg needs each query's
+vector: with CLI_VECTORS naming a file of them ({query: vector}, written by legal-embed-queries.py with the knowledge
+base's embedding model run on this machine), it searches the local Weaviate too and the candidates are both legs, as the
+app's hybrid search; without it, only the full-text leg. A query with no vector in the file stops the run. A pick
+outside the candidates of a query is not returned for it: a reranker only ranks what it is given.
 
     cd HCC && bash pilot-stack/pilot-stack.sh manage shell -c "exec(open('../HCC/scripts/legal-cli-eval.py').read())"
-    env: CLI_STAGE=pool|run  CLI_RUN=<run folder>  CLI_GOLD=<gold file>  [CLI_ONLY=MO-001,MO-002]
+    env: CLI_STAGE=pool|run  CLI_RUN=<run folder>  CLI_GOLD=<gold file>  [CLI_VECTORS=<vectors>]  [CLI_ONLY=MO-001,MO-002]
 
 pool: every turn's search queries and candidates (pools.json, and pools.txt to read); run: the whole chatflow, the
 evidence each found turn gives the compose model (evidence.txt) and the grader of run-legal-eval.py over it (results-*.json
@@ -34,6 +41,7 @@ from apps.datasets.models import ChildChunk
 from apps.legal import answer, retrieval, trace, verification
 from apps.retrieval import search as retrieval_search
 from apps.retrieval.search import Hit
+from apps.vdb import weaviate
 
 HCC = Path(os.environ.get("CLI_HCC") or Path.cwd().parent / "HCC")  # the manage shell runs in HCC-BE, next to HCC
 STATE = json.loads((HCC / "chatflow-legal" / "state.json").read_text(encoding="utf-8"))
@@ -41,6 +49,7 @@ RUN = Path(os.environ.get("CLI_RUN") or HCC / "eval" / "gold-legal" / "cli-run")
 GOLD = Path(os.environ.get("CLI_GOLD") or HCC / "eval" / "gold-legal" / "gold-open-approved.json")
 STAGE = os.environ.get("CLI_STAGE", "pool")
 ONLY = {x.strip() for x in os.environ.get("CLI_ONLY", "").split(",") if x.strip()}
+VECTORS = json.loads(Path(os.environ["CLI_VECTORS"]).read_text(encoding="utf-8")) if os.environ.get("CLI_VECTORS") else None
 MODEL, PROVIDER = "claude-opus-5-5 (phiên CLI thay mô hình)", "cli"
 SHORT = {"168#": "168/2024/NĐ-CP#", "108#": "108/2026/TT-BCA#", "238#": "238/2026/NĐ-CP#"}
 TEXT_WIDTH = 110
@@ -74,15 +83,26 @@ def gold_rows() -> list[dict]:
 
 
 class Pools:
-    """The full-text candidates of each query, as node keys (the hits of one chunk map to its node)."""
+    """The candidates of each query (full-text, and semantic when the query's vector is given), as node keys (the hits of
+    one chunk map to its node)."""
 
     def __init__(self, view):
         self.view = view
-        self.calls: list[tuple[str, list[tuple[str, float]]]] = []
+        self.calls: list[tuple[str, list[str]]] = []
 
-    def full_text(self, dataset, query: str, top_k: int, document_ids) -> list[tuple[str, float]]:
-        hits = retrieval_search._full_text(dataset, query, top_k, document_ids)
-        keys = retrieval._nodes_of_hits(self.view, hits)
+    def candidates(self, dataset, query: str, top_k: int, document_ids) -> list[str]:
+        legs = [retrieval._nodes_of_hits(self.view, retrieval_search._full_text(dataset, query, top_k, document_ids))]
+        if VECTORS is not None:
+            if query not in VECTORS:
+                raise SystemExit(f"câu truy vấn chưa có vector (chạy lại legal-embed-queries.py): {query}")
+            rows = weaviate.search_vector(weaviate.class_name(dataset), VECTORS[query], top_k, document_ids)
+            hits = [
+                Hit(r["properties"].get("doc_id") or r["id"], r["properties"].get("text", ""), 1 - float(r["distance"]),
+                    r["properties"].get("document_id", ""))
+                for r in rows
+            ]
+            legs.append(retrieval._nodes_of_hits(self.view, retrieval_search._indexed_order(dataset, hits)))
+        keys = _merge([k for k, _ in leg] for leg in legs)
         self.calls.append((query, keys))
         return keys
 
@@ -135,8 +155,8 @@ class CliClient:
         in_pool: set[str] = set()
 
         def rerank(dataset, q, top_k, document_ids):
-            pool = pools.full_text(dataset, q, top_k, document_ids)
-            keys = {k for k, _ in pool}
+            pool = pools.candidates(dataset, q, top_k, document_ids)
+            keys = set(pool)
             in_pool.update(k for k in picked if k in keys)
             return hits_for(self.view, [k for k in picked if k in keys]) if STAGE == "run" else []
 
@@ -152,7 +172,7 @@ class CliClient:
             retrieval._retrieve = original
         earlier.append(query)
         self.pools[key] = {"question": query, "ask_date": inputs.get("ask_date") or "", "queries": [q for q, _ in pools.calls],
-                           "pool": _merge([k for k, _ in keys] for _, keys in pools.calls)}
+                           "pool": _merge(keys for _, keys in pools.calls)}
         self.dropped[key] = [short_key(k) for k in picked if k not in in_pool]
         answer_text = result.direct_answer
         if result.status == "ask_subject":
@@ -165,7 +185,10 @@ class CliClient:
                                              "origin": short_key(item.get("origin") or ""), "required": bool(item.get("required")),
                                              "effect": item.get("effect")}
                                             for i, item in enumerate(items, 1)]}
-            draft = json.dumps(self.claims.get(key) or {"claims": []}, ensure_ascii=False)
+            numbers = {item["key"]: item["n"] for item in self.evidence[key]["items"]}
+            claims = (self.claims.get(key) or {}).get("claims") or []
+            draft = json.dumps({"claims": [{**c, "refs": [numbers.get(r, r) for r in c.get("refs") or []]} for c in claims]},
+                               ensure_ascii=False)
             verified = verification.verify(result.trace_id, draft, tenant_id=STATE["tenant_id"])
             self.checks[key] = [{"claim": c.index, "text": c.text, "status": c.status, "reasons": c.reasons} for c in verified.claims]
             answer_text = answer.finalize(result.trace_id, "", tenant_id=STATE["tenant_id"], model=MODEL, provider=PROVIDER).final
