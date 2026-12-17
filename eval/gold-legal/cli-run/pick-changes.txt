@@ -6,3 +6,8 @@ MO-165#1: the question asks how long the test may take; PL1.B.III.2.4 (rank 15) 
 MO-178#1, MO-179#1: the questions say the licence was issued before 01/01/2025; PL12.P1 (rank 1 and 2 in the pool) is the line that limits the table to those licences and was left out -> added after the table row.
 MO-130#1 (again): D23.K2 itself is not in the full-text pool, but its point b (a document of the police licence exchange file, rank 13) is, and it answers "giấy tờ gì" for that licence -> added as the third pick.
 MO-156#1 (again): seven picks put D6.K2 seventh, below the best-match margin (harness scores fall 0.01 a pick), so it never reached the evidence; the picks are now the two clause openings D6.K1 and D6.K2 (their points come with them as the whole list).
+
+With the semantic leg (bge-m3 run on this machine, its vectors equal to the ones the knowledge base holds):
+MO-084#1: 168#D50.K3.a -> 168#D50.K1.a. The question asks when the points are taken; point a of clause 1 of article 50 says it is done right after the penalty decision takes effect. Only the semantic leg finds it (rank 3 in the pool).
+MO-167#1: [] -> 108#PL1.B.IV.1. It says the test has 11 situations, the first half of the question; the semantic leg finds it (rank 30 in the pool). The pass mark (5.2) is in neither leg's candidates.
+MO-190#1: added 108#PL9.1 (the form of the licence) for "what does it look like"; the semantic leg finds it (rank 26 in the pool).

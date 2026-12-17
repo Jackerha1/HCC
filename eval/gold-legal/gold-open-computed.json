@@ -1,9 +1,9 @@
 {
  "format": 1,
  "gold": "gold-open-approved.json",
- "gold_sha256": "78c5d04ca4c214d3e4e3e1968da30bfda5e9c141ba5bd02caeba933a75ecdf61",
+ "gold_sha256": "d66999d35418a1f3a8ebe38d448d44fff9f4c91ad3e0f9b8d224dc2668d9f11d",
  "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
- "kb_revision": 15,
+ "kb_revision": 19,
  "revision_status": "candidate",
  "turns": {
   "MO-001#1": {
@@ -4650,6 +4650,9 @@
     "108/2026/TT-BCA#D42.K2",
     "108/2026/TT-BCA#PL9",
     "108/2026/TT-BCA#PL9.1",
+    "108/2026/TT-BCA#PL9.1.P1",
+    "108/2026/TT-BCA#PL9.1.P2",
+    "108/2026/TT-BCA#PL9.1.P3",
     "108/2026/TT-BCA#PL9.2",
     "108/2026/TT-BCA#PL9.2.a",
     "108/2026/TT-BCA#PL9.2.b",
