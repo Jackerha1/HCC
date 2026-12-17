@@ -135,6 +135,13 @@ def test_fact_values_and_units():
     check("4 the right value and unit", "fact_missing" not in codes(row_problems([row(turns=[q])])))
     q = turn(required_facts=["bốn triệu"])
     check("4 an unreadable fact", "fact_unreadable" in codes(row_problems([row(turns=[q])])))
+    open_ended = f"{D168}#D7.K2.g"  # "trẻ em dưới 12 tuổi": a fact with no lower end
+    q = turn(required_nodes=[open_ended, f"{D168}#D7.K2"], allowed_nodes=[], quotes=[], required_facts=["từ 400.000 đồng đến 600.000 đồng"])
+    try:
+        found = codes(row_problems([row(turns=[q])]))
+    except Exception as exc:  # noqa: BLE001
+        found = [f"crash {type(exc).__name__}"]
+    check("4 a node with an open-ended fact (dưới 12 tuổi) is read", found == [], str(found))
 
 
 def test_allocation_duplicates_and_quotas():
@@ -216,6 +223,44 @@ def test_amended_pairs():
         "pair_238_original_after" in codes(row_problems(stale)),
         str(row_problems(stale)),
     )
+
+
+def test_deferred_milestones():
+    """Each deferred milestone needs a question before and after it about a node deferred to it, whether the node's own
+    effect changes on that day (01/01/2028) or only an effect rule names the day and leaves the node depending on another
+    law (01/01/2029)."""
+
+    def effect_turn(key, day, expected):
+        return turn(
+            question=f"Quy định {key} áp dụng ngày {day}?",
+            ask_date=day,
+            as_of=day,
+            expected=expected,
+            required_nodes=[key],
+            allowed_nodes=[],
+            quotes=[],
+            required_facts=[],
+        )
+
+    group = common.GROUP_EFFECT_168
+    early, late = f"{D238}#D11.K1.Q1.K9a.b", f"{D238}#D7.K1.d.Q1.n"
+    rows = [
+        row("O-201", group, [effect_turn(early, "2027-06-01", "answer_conditional")], tags=["other_date"]),
+        row("O-202", group, [effect_turn(early, "2028-03-01", "answer")], tags=["other_date"]),
+        row("O-203", group, [effect_turn(late, "2028-06-01", "answer_conditional")], tags=["other_date"]),
+        row("O-204", group, [effect_turn(late, "2029-03-01", "answer_conditional")], tags=["other_date"]),
+    ]
+    found = precheck.milestone_problems(rows, trees)
+    check("7 a question before and after each deferred milestone passes", found == [], str(found))
+    found = precheck.milestone_problems(rows[:2], trees)
+    check(
+        "7 no question about the milestone an effect rule names (01/01/2029)",
+        [p["detail"] for p in found if p["code"] == "milestone_pair_missing"] == ["2029-01-01"],
+        str(found),
+    )
+    eager = [row("O-203", group, [effect_turn(late, "2028-06-01", "answer")], tags=["other_date"]), rows[3]]
+    found = precheck.milestone_problems(rows[:2] + eager, trees)
+    check("7 'answer' before the milestone an effect rule names", "milestone_before_behaviour" in codes(found), str(found))
 
 
 def filled(xlsx, verdicts, edits=None):
@@ -488,6 +533,7 @@ TESTS = [
     test_allocation_duplicates_and_quotas,
     test_colloquial_overlap,
     test_amended_pairs,
+    test_deferred_milestones,
     test_export_then_import,
     test_csv_columns_and_bom,
     test_addresses_to_nodes,

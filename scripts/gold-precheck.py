@@ -492,6 +492,14 @@ def pair_problems(rows: list[dict], trees: Trees) -> list[dict]:
     return out
 
 
+def deferred_to(trees: Trees, key: str, milestone: str) -> bool:
+    """Whether a node is deferred to a milestone: its effect changes on that day, or an effect rule starting that day
+    names it (a rule that also depends on another law leaves the node's effect unchanged on the day)."""
+    if any(since == milestone for since, _s in trees.nodes[key]["effect"]):
+        return True
+    return any(rule["start"] == milestone and (key in rule["part"] or any(covers(w, key) for w in rule["whole"])) for rule in trees.rules)
+
+
 def milestone_problems(rows: list[dict], trees: Trees) -> list[dict]:
     """The effect group: a question before and one after each deferred milestone, about a node deferred to it."""
     out = []
@@ -500,11 +508,7 @@ def milestone_problems(rows: list[dict], trees: Trees) -> list[dict]:
         before = after = False
         for row in group:
             for n, turn in enumerate(row["turns"], 1):
-                deferred = [
-                    k
-                    for k in turn.get("required_nodes") or []
-                    if k in trees.nodes and any(since == milestone for since, _s in trees.nodes[k]["effect"])
-                ]
+                deferred = [k for k in turn.get("required_nodes") or [] if k in trees.nodes and deferred_to(trees, k, milestone)]
                 if not deferred:
                     continue
                 if (turn.get("as_of") or "") < milestone:

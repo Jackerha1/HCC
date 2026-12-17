@@ -243,10 +243,11 @@ def fact(text: str) -> tuple[tuple, str, str]:
 
 
 def fact_pairs(facts: list[dict]) -> set[tuple[tuple, str, str]]:
-    """The (values, unit, applies to) of the facts the backend extracted (a node's facts or a trace's facts_shown)."""
+    """The (values, unit, applies to) of the facts the backend extracted (a node's facts or a trace's facts_shown). An
+    open end of a range ("dưới 12 tuổi" has no lower end) stays None."""
     out = set()
     for f in facts:
-        values = tuple(_value(Decimal(str(n))) for n in f.get("numbers") or [])
+        values = tuple(None if n is None else _value(Decimal(str(n))) for n in f.get("numbers") or [])
         if values:
             out.add((values, (f.get("unit") or "").lower(), (f.get("applies_to") or "").lower()))
     return out
