@@ -1,11 +1,11 @@
 {
  "format": 1,
  "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
- "kb_revision": 15,
+ "kb_revision": 19,
  "versions": {
   "108/2026/TT-BCA": {
-   "id": "55a992ae-e142-48aa-aad5-5a7943c98d95",
-   "number": 2,
+   "id": "c4a23be4-3162-4c00-870a-af30e8d86ddb",
+   "number": 4,
    "sources": [
     {
      "path": "body.docx",
@@ -97,8 +97,8 @@
    "corrections_sha256": ""
   },
   "168/2024/NĐ-CP": {
-   "id": "a6e638d3-8d3d-4bc0-be97-f8311436cc38",
-   "number": 2,
+   "id": "531acfe3-934c-4399-be60-8c2cc5e6cc0c",
+   "number": 3,
    "sources": [
     {
      "path": "body.docx",
@@ -120,8 +120,8 @@
    "corrections_sha256": "8138049b5a064debdc93eaa4d944138e59af9efb2967210f7182016c50c82fe8"
   },
   "238/2026/NĐ-CP": {
-   "id": "ba5cf981-16bf-408f-87bf-64f071553c89",
-   "number": 3,
+   "id": "c2d0003d-c968-4292-9a27-a97d270e590f",
+   "number": 4,
    "sources": [
     {
      "path": "body.doc",
@@ -1033,6 +1033,18 @@
   },
   "108/2026/TT-BCA#PL9.1": {
    "text": "1. Hình thức giấy phép lái xe",
+   "facts": []
+  },
+  "108/2026/TT-BCA#PL9.1.P1": {
+   "text": "Mặt trước:",
+   "facts": []
+  },
+  "108/2026/TT-BCA#PL9.1.P2": {
+   "text": "s",
+   "facts": []
+  },
+  "108/2026/TT-BCA#PL9.1.P3": {
+   "text": "Mặt sau:",
    "facts": []
   },
   "108/2026/TT-BCA#PL9.2": {
@@ -2956,31 +2968,6 @@
      "unit": "đồng",
      "spans": [
       [
-       16,
-       25
-      ],
-      [
-       35,
-       44
-      ]
-     ],
-     "values": [
-      "3.000.000",
-      "4.000.000"
-     ],
-     "numbers": [
-      3000000,
-      4000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D26.K4"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D26.K4.e",
-     "unit": "đồng",
-     "spans": [
-      [
        70,
        79
       ],
@@ -2999,37 +2986,37 @@
      ],
      "applies_to": "tổ chức",
      "inherited_from": "168/2024/NĐ-CP#D26.K4"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D26.K4.e",
+     "unit": "đồng",
+     "spans": [
+      [
+       16,
+       25
+      ],
+      [
+       35,
+       44
+      ]
+     ],
+     "values": [
+      "3.000.000",
+      "4.000.000"
+     ],
+     "numbers": [
+      3000000,
+      4000000
+     ],
+     "applies_to": "cá nhân",
+     "inherited_from": "168/2024/NĐ-CP#D26.K4"
     }
    ]
   },
   "168/2024/NĐ-CP#D26.K7": {
    "text": "7. Phạt tiền từ 5.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 10.000.000 đồng đến 12.000.000 đồng đối với tổ chức kinh doanh vận tải, dịch vụ hỗ trợ vận tải thực hiện một trong các hành vi vi phạm sau đây:",
    "facts": [
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D26.K7",
-     "unit": "đồng",
-     "spans": [
-      [
-       70,
-       80
-      ],
-      [
-       90,
-       100
-      ]
-     ],
-     "values": [
-      "10.000.000",
-      "12.000.000"
-     ],
-     "numbers": [
-      10000000,
-      12000000
-     ],
-     "applies_to": "tổ chức",
-     "inherited_from": ""
-    },
     {
      "kind": "fine",
      "node": "168/2024/NĐ-CP#D26.K7",
@@ -3053,6 +3040,31 @@
       6000000
      ],
      "applies_to": "cá nhân",
+     "inherited_from": ""
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D26.K7",
+     "unit": "đồng",
+     "spans": [
+      [
+       70,
+       80
+      ],
+      [
+       90,
+       100
+      ]
+     ],
+     "values": [
+      "10.000.000",
+      "12.000.000"
+     ],
+     "numbers": [
+      10000000,
+      12000000
+     ],
+     "applies_to": "tổ chức",
      "inherited_from": ""
     }
    ]
@@ -3653,31 +3665,6 @@
      "unit": "đồng",
      "spans": [
       [
-       17,
-       27
-      ],
-      [
-       37,
-       47
-      ]
-     ],
-     "values": [
-      "16.000.000",
-      "18.000.000"
-     ],
-     "numbers": [
-      16000000,
-      18000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K12"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K12.a",
-     "unit": "đồng",
-     "spans": [
-      [
        73,
        83
       ],
@@ -3695,6 +3682,31 @@
       36000000
      ],
      "applies_to": "tổ chức",
+     "inherited_from": "168/2024/NĐ-CP#D32.K12"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K12.a",
+     "unit": "đồng",
+     "spans": [
+      [
+       17,
+       27
+      ],
+      [
+       37,
+       47
+      ]
+     ],
+     "values": [
+      "16.000.000",
+      "18.000.000"
+     ],
+     "numbers": [
+      16000000,
+      18000000
+     ],
+     "applies_to": "cá nhân",
      "inherited_from": "168/2024/NĐ-CP#D32.K12"
     }
    ]
@@ -3708,31 +3720,6 @@
      "unit": "đồng",
      "spans": [
       [
-       17,
-       27
-      ],
-      [
-       37,
-       47
-      ]
-     ],
-     "values": [
-      "16.000.000",
-      "18.000.000"
-     ],
-     "numbers": [
-      16000000,
-      18000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K12"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K12.b",
-     "unit": "đồng",
-     "spans": [
-      [
        73,
        83
       ],
@@ -3751,15 +3738,10 @@
      ],
      "applies_to": "tổ chức",
      "inherited_from": "168/2024/NĐ-CP#D32.K12"
-    }
-   ]
-  },
-  "168/2024/NĐ-CP#D32.K13": {
-   "text": "13. Phạt tiền từ 20.000.000 đồng đến 26.000.000 đồng đối với cá nhân, từ 40.000.000 đồng đến 52.000.000 đồng đối với tổ chức là chủ xe ô tô, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây:",
-   "facts": [
+    },
     {
      "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K13",
+     "node": "168/2024/NĐ-CP#D32.K12.b",
      "unit": "đồng",
      "spans": [
       [
@@ -3772,16 +3754,21 @@
       ]
      ],
      "values": [
-      "20.000.000",
-      "26.000.000"
+      "16.000.000",
+      "18.000.000"
      ],
      "numbers": [
-      20000000,
-      26000000
+      16000000,
+      18000000
      ],
      "applies_to": "cá nhân",
-     "inherited_from": ""
-    },
+     "inherited_from": "168/2024/NĐ-CP#D32.K12"
+    }
+   ]
+  },
+  "168/2024/NĐ-CP#D32.K13": {
+   "text": "13. Phạt tiền từ 20.000.000 đồng đến 26.000.000 đồng đối với cá nhân, từ 40.000.000 đồng đến 52.000.000 đồng đối với tổ chức là chủ xe ô tô, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây:",
+   "facts": [
     {
      "kind": "fine",
      "node": "168/2024/NĐ-CP#D32.K13",
@@ -3805,6 +3792,31 @@
       52000000
      ],
      "applies_to": "tổ chức",
+     "inherited_from": ""
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K13",
+     "unit": "đồng",
+     "spans": [
+      [
+       17,
+       27
+      ],
+      [
+       37,
+       47
+      ]
+     ],
+     "values": [
+      "20.000.000",
+      "26.000.000"
+     ],
+     "numbers": [
+      20000000,
+      26000000
+     ],
+     "applies_to": "cá nhân",
      "inherited_from": ""
     }
    ]
@@ -3881,12 +3893,12 @@
      "unit": "tháng",
      "spans": [
       [
-       465,
-       467
+       181,
+       183
       ],
       [
-       478,
-       480
+       194,
+       196
       ]
      ],
      "values": [
@@ -3906,12 +3918,12 @@
      "unit": "tháng",
      "spans": [
       [
-       181,
-       183
+       465,
+       467
       ],
       [
-       194,
-       196
+       478,
+       480
       ]
      ],
      "values": [
@@ -4083,31 +4095,6 @@
      "unit": "đồng",
      "spans": [
       [
-       16,
-       23
-      ],
-      [
-       33,
-       42
-      ]
-     ],
-     "values": [
-      "800.000",
-      "1.000.000"
-     ],
-     "numbers": [
-      800000,
-      1000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K3"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K3.b",
-     "unit": "đồng",
-     "spans": [
-      [
        68,
        77
       ],
@@ -4125,6 +4112,31 @@
       2000000
      ],
      "applies_to": "tổ chức",
+     "inherited_from": "168/2024/NĐ-CP#D32.K3"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K3.b",
+     "unit": "đồng",
+     "spans": [
+      [
+       16,
+       23
+      ],
+      [
+       33,
+       42
+      ]
+     ],
+     "values": [
+      "800.000",
+      "1.000.000"
+     ],
+     "numbers": [
+      800000,
+      1000000
+     ],
+     "applies_to": "cá nhân",
      "inherited_from": "168/2024/NĐ-CP#D32.K3"
     }
    ]
@@ -4303,31 +4315,6 @@
      "unit": "đồng",
      "spans": [
       [
-       16,
-       25
-      ],
-      [
-       35,
-       44
-      ]
-     ],
-     "values": [
-      "4.000.000",
-      "6.000.000"
-     ],
-     "numbers": [
-      4000000,
-      6000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K7"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K7.h",
-     "unit": "đồng",
-     "spans": [
-      [
        70,
        79
       ],
@@ -4345,6 +4332,31 @@
       12000000
      ],
      "applies_to": "tổ chức",
+     "inherited_from": "168/2024/NĐ-CP#D32.K7"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K7.h",
+     "unit": "đồng",
+     "spans": [
+      [
+       16,
+       25
+      ],
+      [
+       35,
+       44
+      ]
+     ],
+     "values": [
+      "4.000.000",
+      "6.000.000"
+     ],
+     "numbers": [
+      4000000,
+      6000000
+     ],
+     "applies_to": "cá nhân",
      "inherited_from": "168/2024/NĐ-CP#D32.K7"
     }
    ]
@@ -4358,31 +4370,6 @@
      "unit": "đồng",
      "spans": [
       [
-       16,
-       25
-      ],
-      [
-       35,
-       44
-      ]
-     ],
-     "values": [
-      "4.000.000",
-      "6.000.000"
-     ],
-     "numbers": [
-      4000000,
-      6000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K7"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K7.i",
-     "unit": "đồng",
-     "spans": [
-      [
        70,
        79
       ],
@@ -4400,6 +4387,31 @@
       12000000
      ],
      "applies_to": "tổ chức",
+     "inherited_from": "168/2024/NĐ-CP#D32.K7"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K7.i",
+     "unit": "đồng",
+     "spans": [
+      [
+       16,
+       25
+      ],
+      [
+       35,
+       44
+      ]
+     ],
+     "values": [
+      "4.000.000",
+      "6.000.000"
+     ],
+     "numbers": [
+      4000000,
+      6000000
+     ],
+     "applies_to": "cá nhân",
      "inherited_from": "168/2024/NĐ-CP#D32.K7"
     }
    ]
@@ -4413,31 +4425,6 @@
      "unit": "đồng",
      "spans": [
       [
-       16,
-       25
-      ],
-      [
-       35,
-       44
-      ]
-     ],
-     "values": [
-      "4.000.000",
-      "6.000.000"
-     ],
-     "numbers": [
-      4000000,
-      6000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K7"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K7.o",
-     "unit": "đồng",
-     "spans": [
-      [
        70,
        79
       ],
@@ -4456,12 +4443,57 @@
      ],
      "applies_to": "tổ chức",
      "inherited_from": "168/2024/NĐ-CP#D32.K7"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K7.o",
+     "unit": "đồng",
+     "spans": [
+      [
+       16,
+       25
+      ],
+      [
+       35,
+       44
+      ]
+     ],
+     "values": [
+      "4.000.000",
+      "6.000.000"
+     ],
+     "numbers": [
+      4000000,
+      6000000
+     ],
+     "applies_to": "cá nhân",
+     "inherited_from": "168/2024/NĐ-CP#D32.K7"
     }
    ]
   },
   "168/2024/NĐ-CP#D32.K8": {
    "text": "8. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 8.000.000 đến 12.000.000 đồng đối với tổ chức là chủ xe mô tô, xe gắn máy và các loại xe tương tự xe mô tô, các loại xe tương tự xe gắn máy thực hiện một trong các hành vi vi phạm sau đây:",
    "facts": [
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K8",
+     "unit": "đồng",
+     "spans": [
+      [
+       84,
+       94
+      ]
+     ],
+     "values": [
+      "12.000.000"
+     ],
+     "numbers": [
+      null,
+      12000000
+     ],
+     "applies_to": "tổ chức",
+     "inherited_from": ""
+    },
     {
      "kind": "fine",
      "node": "168/2024/NĐ-CP#D32.K8",
@@ -4485,26 +4517,6 @@
       6000000
      ],
      "applies_to": "cá nhân",
-     "inherited_from": ""
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K8",
-     "unit": "đồng",
-     "spans": [
-      [
-       84,
-       94
-      ]
-     ],
-     "values": [
-      "12.000.000"
-     ],
-     "numbers": [
-      null,
-      12000000
-     ],
-     "applies_to": "tổ chức",
      "inherited_from": ""
     }
    ]
@@ -4518,26 +4530,6 @@
      "unit": "đồng",
      "spans": [
       [
-       84,
-       94
-      ]
-     ],
-     "values": [
-      "12.000.000"
-     ],
-     "numbers": [
-      null,
-      12000000
-     ],
-     "applies_to": "tổ chức",
-     "inherited_from": "168/2024/NĐ-CP#D32.K8"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K8.d",
-     "unit": "đồng",
-     "spans": [
-      [
        16,
        25
       ],
@@ -4555,6 +4547,26 @@
       6000000
      ],
      "applies_to": "cá nhân",
+     "inherited_from": "168/2024/NĐ-CP#D32.K8"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K8.d",
+     "unit": "đồng",
+     "spans": [
+      [
+       84,
+       94
+      ]
+     ],
+     "values": [
+      "12.000.000"
+     ],
+     "numbers": [
+      null,
+      12000000
+     ],
+     "applies_to": "tổ chức",
      "inherited_from": "168/2024/NĐ-CP#D32.K8"
     }
    ]
@@ -4618,6 +4630,26 @@
      "unit": "đồng",
      "spans": [
       [
+       84,
+       94
+      ]
+     ],
+     "values": [
+      "12.000.000"
+     ],
+     "numbers": [
+      null,
+      12000000
+     ],
+     "applies_to": "tổ chức",
+     "inherited_from": "168/2024/NĐ-CP#D32.K8"
+    },
+    {
+     "kind": "fine",
+     "node": "168/2024/NĐ-CP#D32.K8.h",
+     "unit": "đồng",
+     "spans": [
+      [
        16,
        25
       ],
@@ -4635,26 +4667,6 @@
       6000000
      ],
      "applies_to": "cá nhân",
-     "inherited_from": "168/2024/NĐ-CP#D32.K8"
-    },
-    {
-     "kind": "fine",
-     "node": "168/2024/NĐ-CP#D32.K8.h",
-     "unit": "đồng",
-     "spans": [
-      [
-       84,
-       94
-      ]
-     ],
-     "values": [
-      "12.000.000"
-     ],
-     "numbers": [
-      null,
-      12000000
-     ],
-     "applies_to": "tổ chức",
      "inherited_from": "168/2024/NĐ-CP#D32.K8"
     }
    ]
@@ -10537,31 +10549,6 @@
      "unit": "đồng",
      "spans": [
       [
-       71,
-       81
-      ],
-      [
-       91,
-       101
-      ]
-     ],
-     "values": [
-      "10.000.000",
-      "12.000.000"
-     ],
-     "numbers": [
-      10000000,
-      12000000
-     ],
-     "applies_to": "tổ chức",
-     "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
-    },
-    {
-     "kind": "fine",
-     "node": "238/2026/NĐ-CP#D11.K1.Q1.K9a.b",
-     "unit": "đồng",
-     "spans": [
-      [
        17,
        26
       ],
@@ -10579,6 +10566,31 @@
       6000000
      ],
      "applies_to": "cá nhân",
+     "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
+    },
+    {
+     "kind": "fine",
+     "node": "238/2026/NĐ-CP#D11.K1.Q1.K9a.b",
+     "unit": "đồng",
+     "spans": [
+      [
+       71,
+       81
+      ],
+      [
+       91,
+       101
+      ]
+     ],
+     "values": [
+      "10.000.000",
+      "12.000.000"
+     ],
+     "numbers": [
+      10000000,
+      12000000
+     ],
+     "applies_to": "tổ chức",
      "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
     }
    ]

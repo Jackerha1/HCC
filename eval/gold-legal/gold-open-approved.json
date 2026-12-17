@@ -5,10 +5,10 @@
  "cross_reviewer": "",
  "approved_on": "2026-12-17",
  "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
- "kb_revision": 15,
+ "kb_revision": 19,
  "sources": {
   "108/2026/TT-BCA": {
-   "version_id": "55a992ae-e142-48aa-aad5-5a7943c98d95",
+   "version_id": "c4a23be4-3162-4c00-870a-af30e8d86ddb",
    "sources": [
     {
      "path": "body.docx",
@@ -82,7 +82,7 @@
    "corrections_sha256": ""
   },
   "168/2024/NĐ-CP": {
-   "version_id": "a6e638d3-8d3d-4bc0-be97-f8311436cc38",
+   "version_id": "531acfe3-934c-4399-be60-8c2cc5e6cc0c",
    "sources": [
     {
      "path": "body.docx",
@@ -100,7 +100,7 @@
    "corrections_sha256": "8138049b5a064debdc93eaa4d944138e59af9efb2967210f7182016c50c82fe8"
   },
   "238/2026/NĐ-CP": {
-   "version_id": "ba5cf981-16bf-408f-87bf-64f071553c89",
+   "version_id": "c2d0003d-c968-4292-9a27-a97d270e590f",
    "sources": [
     {
      "path": "body.doc",
@@ -11446,7 +11446,10 @@
       "108/2026/TT-BCA#PL9.2.c",
       "108/2026/TT-BCA#PL9.2.d",
       "108/2026/TT-BCA#PL9.2.đ",
-      "108/2026/TT-BCA#PL9.2.e"
+      "108/2026/TT-BCA#PL9.2.e",
+      "108/2026/TT-BCA#PL9.1.P1",
+      "108/2026/TT-BCA#PL9.1.P2",
+      "108/2026/TT-BCA#PL9.1.P3"
      ],
      "quotes": [
       {
@@ -11470,20 +11473,20 @@
    ],
    "review": {
     "verdicts": [
-     "Đúng"
+     "Sửa"
     ],
     "notes": [
-     ""
+     "Claude (AI), 17/12/2026: Mục 1 Phụ lục IX (bắt buộc) có ba dòng con: 'Mặt trước:', dòng đi kèm hình mẫu, 'Mặt sau:'. Câu trả lời dẫn mục 1 thì hiện các dòng này cùng mục, nên cho phép dẫn chúng; nội dung hai mặt nằm trong hình không được nạp."
     ],
     "cross": [
-     "Đúng"
+     ""
     ],
     "cross_notes": [
-     "Claude (AI), 17/12/2026: Câu hỏi 'trông thế nào' nhưng đáp án chỉ nêu điểm a mục 2. Các điểm b đến e mục 2 Phụ lục IX tả mặt trước, mặt sau (dòng chữ đỏ, ảnh in trực tiếp, thông tin hiển thị, mã QR). Đã bổ sung vào đáp án và cho phép dẫn các điểm này."
+     ""
     ],
     "reviewer": "Claude (AI)",
     "reviewed_on": "2026-12-17",
-    "cross_reviewer": "Claude (AI)"
+    "cross_reviewer": ""
    }
   },
   {
