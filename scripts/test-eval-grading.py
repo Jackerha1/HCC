@@ -170,6 +170,9 @@ def test_value_unit_pairs():
     check("2 14.000.000 đồng ≠ 4.000.000 đồng", pairs("14.000.000 đồng") != pairs("4.000.000 đồng"))
     check("2 06 tháng ≠ 6 năm", pairs("06 tháng") != pairs("6 năm"))
     check("2 a range is one pair", pairs("từ 4.000.000 đồng đến 6.000.000 đồng") == {((4000000, 6000000), "đồng")})
+    row = "> «Thời gian làm bài (phút) \\| 33 \\| 40 \\| 47 \\| 53»"
+    check("2 a table row's head unit is the unit of its cells", {((47,), "phút"), ((53,), "phút")} <= pairs(row))
+    check("2 no unit at the head of a row: its cells are bare numbers", pairs("> «Số câu hỏi \\| 50 \\| 60»") == set())
 
 
 def test_behaviour_grading():

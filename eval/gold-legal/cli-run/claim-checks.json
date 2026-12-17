@@ -281,26 +281,6 @@
    ]
   }
  ],
- "MO-180#1": [
-  {
-   "claim": 1,
-   "text": "Hạng C: số câu hỏi trắc nghiệm là 70; thời gian làm bài là 47 phút.",
-   "status": "quote_only",
-   "reasons": [
-    "number_not_in_source"
-   ]
-  }
- ],
- "MO-180#2": [
-  {
-   "claim": 1,
-   "text": "Hạng D: số câu hỏi trắc nghiệm là 80; thời gian làm bài là 53 phút.",
-   "status": "quote_only",
-   "reasons": [
-    "number_not_in_source"
-   ]
-  }
- ],
  "MO-201#1": [
   {
    "claim": 1,

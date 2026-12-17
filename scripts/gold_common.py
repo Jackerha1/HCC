@@ -208,6 +208,11 @@ RANGE = re.compile(
     rf"(?<![\w.,])(?:từ\s+)?({NUMBER}){SCALE}(?:\s*{UNIT})?\s+(?:đến|tới|-|–)\s+(?:dưới\s+)?({NUMBER}){SCALE}\s*{UNIT}", re.IGNORECASE
 )
 SINGLE = re.compile(rf"(?<![\w.,])({NUMBER}){SCALE}\s*{UNIT}", re.IGNORECASE)
+# a table row that names its unit once, in its first cell: "Thời gian làm bài (phút) | 33 | 40 | 47 | 53" (an answer
+# quotes it with the bars escaped for markdown, "\|")
+CELL_BAR = re.compile(r"\s*\\?\|\s*")
+ROW_UNIT = re.compile(rf"\(\s*{UNIT}\s*\)\s*$", re.IGNORECASE)
+BARE_CELL = re.compile(rf"[«»\s]*({NUMBER})[«»\s]*")
 
 
 def number(text: str, scale: str | None = None) -> Decimal:
@@ -220,7 +225,8 @@ def _value(value: Decimal) -> int | float:
 
 
 def pairs(text: str) -> set[tuple[tuple, str]]:
-    """Every (values, unit) a text states: a range is one pair of its two ends, a single value a pair of one."""
+    """Every (values, unit) a text states: a range is one pair of its two ends, a single value a pair of one; the bare
+    number of a table cell has the unit its row names at its head."""
     text = norm(text)
     found: set[tuple[tuple, str]] = set()
     taken: list[tuple[int, int]] = []
@@ -234,6 +240,12 @@ def pairs(text: str) -> set[tuple[tuple, str]]:
             continue
         value, scale, unit = m.groups()
         found.add(((_value(number(value, scale)),), unit.lower()))
+    head, *cells = CELL_BAR.split(text)
+    row_unit = ROW_UNIT.search(head) if cells else None
+    if row_unit:
+        for cell in cells:
+            if bare := BARE_CELL.fullmatch(cell):
+                found.add(((_value(number(bare.group(1))),), row_unit.group(1).lower()))
     return found
 
 
