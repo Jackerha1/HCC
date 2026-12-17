@@ -61,6 +61,7 @@
 - Khoản 3 Điều 53 mới (Điều 18 Nghị định 238) chỉ hoãn phần của xe khách dưới 08 chỗ, xe tải kinh doanh vận tải trừ đầu kéo, và xe vận tải nội bộ.
 - Khoản 4 Điều 53 mới hoãn các quy định về camera khoang chở khách tới 01/01/2029, "và theo quy định của pháp luật về thiết bị ghi nhận hình ảnh khoang chở khách".
 - **Hệ quả cho kho:** ba nút của mốc 2029 đang được ghi là "áp dụng một phần" từ 15/8/2026; phải sửa thành chưa áp dụng tới 01/01/2029 (cần người duyệt có tên).
+- **Bổ sung 17/12/2026 (Claude, AI):** trước 01/01/2028, ba nút "một phần nút" của mốc 2028 vẫn đang áp dụng cho phạm vi của lời văn gốc. Vì vậy câu hỏi về chúng trong khoảng này được "trả lời kèm điều kiện" (nêu phần đã áp dụng và mốc của phần bị hoãn), không phải "báo chưa đến ngày áp dụng". Riêng ba nút của mốc 2029 là "cả nút": trước 01/01/2029 vẫn "báo chưa đến ngày áp dụng". Hệ quả cho kho đã làm xong: anh giao AI duyệt hồ sơ, và kiểu áp dụng của sáu nút được nhập ở kho thử phiên bản 13 trở đi.
 
 **Câu 11.**
 - Điều 21 Nghị định 238: hành vi "xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt".

@@ -3,12 +3,12 @@
  "doc": "238/2026/NĐ-CP",
  "doc_type": "Nghị định",
  "dataset_id": "23bf6f43-8d8b-4d3d-945b-022efb4fe7cf",
- "kb_revision": 7,
+ "kb_revision": 15,
  "revision_status": "candidate",
- "provisional": true,
+ "provisional": false,
  "version": {
-  "id": "dd571fec-948e-45fd-81b1-c567ea343100",
-  "number": 1,
+  "id": "ba5cf981-16bf-408f-87bf-64f071553c89",
+  "number": 3,
   "sources": [
    {
     "path": "body.doc",
@@ -21,8 +21,8 @@
     "sha256": "5fa63286122ca07243bcbbac4a1964876d5c5d493abcabd68421f0006467f7e2"
    }
   ],
-  "sources_hash": "cb8a4e34ac6b5f140795ad610e6d7fc2c57f415fe756866285a20e5a2af087ad",
-  "corrections_sha256": "91338d614fd2ad3c548209f788d7de61ffc41db0c0d911f945a9b559284aa7be"
+  "sources_hash": "bb59e7da6ef2e88a766dae4b30b5a4d03953ab6ff33cd73fe00e59eaac848766",
+  "corrections_sha256": "11b2af53928d6b18a276b43f0bd88d051c6bbe424184fea482a5d6c3c2f02d60"
  },
  "nodes": [
   {
@@ -1135,7 +1135,9 @@
     "replaced": "168/2024/NĐ-CP#D20.K5.l"
    },
    "facts": [],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
@@ -1253,15 +1255,17 @@
     "replaced": ""
    },
    "facts": [],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
      "not_yet"
     ],
     [
-     "2026-08-15",
-     "partial"
+     "2029-01-01",
+     "depends"
     ]
    ]
   },
@@ -1734,7 +1738,9 @@
     "replaced": "168/2024/NĐ-CP#D21.K3.b"
    },
    "facts": [],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
@@ -2255,15 +2261,17 @@
     "replaced": ""
    },
    "facts": [],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
      "not_yet"
     ],
     [
-     "2026-08-15",
-     "partial"
+     "2029-01-01",
+     "depends"
     ]
    ]
   },
@@ -2287,15 +2295,17 @@
     "replaced": ""
    },
    "facts": [],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
      "not_yet"
     ],
     [
-     "2026-08-15",
-     "partial"
+     "2029-01-01",
+     "depends"
     ]
    ]
   },
@@ -3115,31 +3125,6 @@
      "unit": "đồng",
      "spans": [
       [
-       17,
-       26
-      ],
-      [
-       36,
-       45
-      ]
-     ],
-     "values": [
-      "5.000.000",
-      "6.000.000"
-     ],
-     "numbers": [
-      5000000,
-      6000000
-     ],
-     "applies_to": "cá nhân",
-     "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
-    },
-    {
-     "kind": "fine",
-     "node": "238/2026/NĐ-CP#D11.K1.Q1.K9a.b",
-     "unit": "đồng",
-     "spans": [
-      [
        71,
        81
       ],
@@ -3158,9 +3143,36 @@
      ],
      "applies_to": "tổ chức",
      "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
+    },
+    {
+     "kind": "fine",
+     "node": "238/2026/NĐ-CP#D11.K1.Q1.K9a.b",
+     "unit": "đồng",
+     "spans": [
+      [
+       17,
+       26
+      ],
+      [
+       36,
+       45
+      ]
+     ],
+     "values": [
+      "5.000.000",
+      "6.000.000"
+     ],
+     "numbers": [
+      5000000,
+      6000000
+     ],
+     "applies_to": "cá nhân",
+     "inherited_from": "238/2026/NĐ-CP#D11.K1.Q1.K9a"
     }
    ],
-   "notes": [],
+   "notes": [
+    "scope_note"
+   ],
    "effect": [
     [
      null,
@@ -7010,7 +7022,7 @@
    "kind": "clause",
    "number": "6",
    "label": "khoản 6 Điều 19 Nghị định 238/2026/NĐ-CP",
-   "text": "6. Bổ sung cụm từ\", xe vận tải nội bộ\" vào sau cụm từ \"xe ô tô kinh doanh vận tải\" tại điểm d khoản 6 Điều 20, điểm b khoản 5 Điều 21.",
+   "text": "6. Bổ sung cụm từ \", xe vận tải nội bộ\" vào sau cụm từ \"xe ô tô kinh doanh vận tải\" tại điểm d khoản 6 Điều 20, điểm b khoản 5 Điều 21.",
    "subject": "",
    "duplicate_group": "",
    "answer_use": "rule",
@@ -7035,7 +7047,7 @@
    "kind": "clause",
    "number": "7",
    "label": "khoản 7 Điều 19 Nghị định 238/2026/NĐ-CP",
-   "text": "7. Bổ sung cụm từ\", điểm l\" vào sau cụm từ \"điểm h\" tại khoản 11 Điều 26.",
+   "text": "7. Bổ sung cụm từ \", điểm l\" vào sau cụm từ \"điểm h\" tại khoản 11 Điều 26.",
    "subject": "",
    "duplicate_group": "",
    "answer_use": "rule",
@@ -7060,7 +7072,7 @@
    "kind": "clause",
    "number": "8",
    "label": "khoản 8 Điều 19 Nghị định 238/2026/NĐ-CP",
-   "text": "8. Bổ sung cụm từ \"Điều 20 (điểm l khoản 5, điểm đ khoản 6), Điều 21 (điểm b khoản 3, điểm c khoản 5),\" vào trước cụm từ \"Điều 29\", cụm từ\"; khoản 9a\" vào sau cụm từ \"điểm n khoản 7\" tại điểm h khoản 3 Điều 47.",
+   "text": "8. Bổ sung cụm từ \"Điều 20 (điểm l khoản 5, điểm đ khoản 6), Điều 21 (điểm b khoản 3, điểm c khoản 5),\" vào trước cụm từ \"Điều 29\", cụm từ \"; khoản 9a\" vào sau cụm từ \"điểm n khoản 7\" tại điểm h khoản 3 Điều 47.",
    "subject": "",
    "duplicate_group": "",
    "answer_use": "rule",
@@ -7460,32 +7472,7 @@
    "kind": "paragraph",
    "number": "1",
    "label": "đoạn 1 Điều 21 Nghị định 238/2026/NĐ-CP",
-   "text": "Trường hợp hành vi vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ",
-   "subject": "",
-   "duplicate_group": "",
-   "answer_use": "rule",
-   "quoted": false,
-   "amended": {},
-   "facts": [],
-   "notes": [],
-   "effect": [
-    [
-     null,
-     "not_yet"
-    ],
-    [
-     "2026-08-15",
-     "in_force"
-    ]
-   ]
-  },
-  {
-   "key": "238/2026/NĐ-CP#D21.P2",
-   "parent": "238/2026/NĐ-CP#D21",
-   "kind": "paragraph",
-   "number": "2",
-   "label": "đoạn 2 Điều 21 Nghị định 238/2026/NĐ-CP",
-   "text": "xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt./.",
+   "text": "Trường hợp hành vi vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt./.",
    "subject": "",
    "duplicate_group": "",
    "answer_use": "rule",
@@ -8479,114 +8466,58 @@
  "relations": [
   {
    "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
-   "target": "168/2024/NĐ-CP#D21.K8.đ",
-   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D21.K8.đ",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D21.K8.đ"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K4.b.Q1.e",
-   "target": "168/2024/NĐ-CP#D21.K8.e",
-   "evidence": "238/2026/NĐ-CP#D8.K4.b.Q1.e",
+   "source": "238/2026/NĐ-CP#D7.K3.Q1.K8a",
+   "target": "168/2024/NĐ-CP#D20.K8a",
+   "evidence": "238/2026/NĐ-CP#D7.K3.Q1.K8a",
    "value": {
     "op": "insert",
     "doc": "168/2024/NĐ-CP",
     "usable": true,
-    "address": "D21.K8.e",
-    "position": "after D21.K8.đ",
+    "address": "D20.K8a",
+    "position": "after D20.K8",
     "replaced": ""
    }
   },
   {
    "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K1.a.Q1.e",
-   "target": "168/2024/NĐ-CP#D26.K7.e",
-   "evidence": "238/2026/NĐ-CP#D9.K1.a.Q1.e",
+   "source": "238/2026/NĐ-CP#D17.K1.Q1.đ",
+   "target": "168/2024/NĐ-CP#D50.K1.đ",
+   "evidence": "238/2026/NĐ-CP#D17.K1.Q1.đ",
    "value": {
     "op": "replace",
     "doc": "168/2024/NĐ-CP",
     "usable": true,
-    "address": "D26.K7.e",
+    "address": "D50.K1.đ",
     "position": "",
-    "replaced": "168/2024/NĐ-CP#D26.K7.e"
+    "replaced": "168/2024/NĐ-CP#D50.K1.đ"
    }
   },
   {
    "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K1.b.Q1.k",
-   "target": "168/2024/NĐ-CP#D26.K7.k",
-   "evidence": "238/2026/NĐ-CP#D9.K1.b.Q1.k",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D26.K7.k",
-    "position": "after D26.K7.i",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K1.b.Q1.l",
-   "target": "168/2024/NĐ-CP#D26.K7.l",
-   "evidence": "238/2026/NĐ-CP#D9.K1.b.Q1.l",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D26.K7.l",
-    "position": "after D26.K7.i",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K2.Q1.d",
-   "target": "168/2024/NĐ-CP#D26.K8.d",
-   "evidence": "238/2026/NĐ-CP#D9.K2.Q1.d",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D26.K8.d",
-    "position": "after D26.K8.c",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K3.Q1.c",
-   "target": "168/2024/NĐ-CP#D26.K13.c",
-   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.c",
+   "source": "238/2026/NĐ-CP#D1.K1.Q1.i",
+   "target": "168/2024/NĐ-CP#D3.K3.i",
+   "evidence": "238/2026/NĐ-CP#D1.K1.Q1.i",
    "value": {
     "op": "replace",
     "doc": "168/2024/NĐ-CP",
     "usable": true,
-    "address": "D26.K13.c",
+    "address": "D3.K3.i",
     "position": "",
-    "replaced": "168/2024/NĐ-CP#D26.K13.c"
+    "replaced": "168/2024/NĐ-CP#D3.K3.i"
    }
   },
   {
    "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D9.K3.Q1.d",
-   "target": "168/2024/NĐ-CP#D26.K13.d",
-   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.d",
+   "source": "238/2026/NĐ-CP#D1.K2.Q1.l",
+   "target": "168/2024/NĐ-CP#D3.K3.l",
+   "evidence": "238/2026/NĐ-CP#D1.K2.Q1.l",
    "value": {
     "op": "replace",
     "doc": "168/2024/NĐ-CP",
     "usable": true,
-    "address": "D26.K13.d",
+    "address": "D3.K3.l",
     "position": "",
-    "replaced": "168/2024/NĐ-CP#D26.K13.d"
+    "replaced": "168/2024/NĐ-CP#D3.K3.l"
    }
   },
   {
@@ -8698,286 +8629,6 @@
     "usable": true,
     "address": "D32.K11.e",
     "position": "after D32.K11.đ",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K4.Q1.c",
-   "target": "168/2024/NĐ-CP#D20.K10.c",
-   "evidence": "238/2026/NĐ-CP#D7.K4.Q1.c",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K10.c",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K10.c"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K1.Q1.b",
-   "target": "168/2024/NĐ-CP#D21.K2.b",
-   "evidence": "238/2026/NĐ-CP#D8.K1.Q1.b",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D21.K2.b",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D21.K2.b"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K2.Q1.b",
-   "target": "168/2024/NĐ-CP#D21.K3.b",
-   "evidence": "238/2026/NĐ-CP#D8.K2.Q1.b",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D21.K3.b",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D21.K3.b"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K3.Q1.c",
-   "target": "168/2024/NĐ-CP#D21.K5.c",
-   "evidence": "238/2026/NĐ-CP#D8.K3.Q1.c",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D21.K5.c",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D21.K5.c"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
-   "target": "168/2024/NĐ-CP#D21.K8.d",
-   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D21.K8.d",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D21.K8.d"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D1.K1.Q1.i",
-   "target": "168/2024/NĐ-CP#D3.K3.i",
-   "evidence": "238/2026/NĐ-CP#D1.K1.Q1.i",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D3.K3.i",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D3.K3.i"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D1.K2.Q1.l",
-   "target": "168/2024/NĐ-CP#D3.K3.l",
-   "evidence": "238/2026/NĐ-CP#D1.K2.Q1.l",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D3.K3.l",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D3.K3.l"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D2.K1.Q1.K1a",
-   "target": "168/2024/NĐ-CP#D6.K1a",
-   "evidence": "238/2026/NĐ-CP#D2.K1.Q1.K1a",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D6.K1a",
-    "position": "before D6.K1",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D2.K2.Q1.m",
-   "target": "168/2024/NĐ-CP#D6.K3.m",
-   "evidence": "238/2026/NĐ-CP#D2.K2.Q1.m",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D6.K3.m",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D6.K3.m"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D3.Q1.b",
-   "target": "168/2024/NĐ-CP#D13.K8.b",
-   "evidence": "238/2026/NĐ-CP#D3.Q1.b",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D13.K8.b",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D13.K8.b"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D4.Q1.b",
-   "target": "168/2024/NĐ-CP#D14.K3.b",
-   "evidence": "238/2026/NĐ-CP#D4.Q1.b",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D14.K3.b",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D14.K3.b"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D5.Q1.a",
-   "target": "168/2024/NĐ-CP#D17.K2.a",
-   "evidence": "238/2026/NĐ-CP#D5.Q1.a",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D17.K2.a",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D17.K2.a"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D6.Q1.a",
-   "target": "168/2024/NĐ-CP#D18.K4.a",
-   "evidence": "238/2026/NĐ-CP#D6.Q1.a",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D18.K4.a",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D18.K4.a"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K1.a.Q1.đ",
-   "target": "168/2024/NĐ-CP#D20.K5.đ",
-   "evidence": "238/2026/NĐ-CP#D7.K1.a.Q1.đ",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K5.đ",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K5.đ"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
-   "target": "168/2024/NĐ-CP#D20.K5.g",
-   "evidence": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K5.g",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K5.g"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
-   "target": "168/2024/NĐ-CP#D20.K5.l",
-   "evidence": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K5.l",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K5.l"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K1.c.Q1.m",
-   "target": "168/2024/NĐ-CP#D20.K5.m",
-   "evidence": "238/2026/NĐ-CP#D7.K1.c.Q1.m",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K5.m",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K5.m"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K1.d.Q1.n",
-   "target": "168/2024/NĐ-CP#D20.K5.n",
-   "evidence": "238/2026/NĐ-CP#D7.K1.d.Q1.n",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K5.n",
-    "position": "after D20.K5.m",
-    "replaced": ""
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K2.Q1.đ",
-   "target": "168/2024/NĐ-CP#D20.K6.đ",
-   "evidence": "238/2026/NĐ-CP#D7.K2.Q1.đ",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K6.đ",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D20.K6.đ"
-   }
-  },
-  {
-   "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D7.K3.Q1.K8a",
-   "target": "168/2024/NĐ-CP#D20.K8a",
-   "evidence": "238/2026/NĐ-CP#D7.K3.Q1.K8a",
-   "value": {
-    "op": "insert",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D20.K8a",
-    "position": "after D20.K8",
     "replaced": ""
    }
   },
@@ -10075,20 +9726,6 @@
   },
   {
    "kind": "amendment",
-   "source": "238/2026/NĐ-CP#D17.K1.Q1.đ",
-   "target": "168/2024/NĐ-CP#D50.K1.đ",
-   "evidence": "238/2026/NĐ-CP#D17.K1.Q1.đ",
-   "value": {
-    "op": "replace",
-    "doc": "168/2024/NĐ-CP",
-    "usable": true,
-    "address": "D50.K1.đ",
-    "position": "",
-    "replaced": "168/2024/NĐ-CP#D50.K1.đ"
-   }
-  },
-  {
-   "kind": "amendment",
    "source": "238/2026/NĐ-CP#D17.K2.Q1.P1",
    "target": "168/2024/NĐ-CP#D50.K3.a.P1",
    "evidence": "238/2026/NĐ-CP#D17.K2.Q1.P1",
@@ -10130,74 +9767,422 @@
    }
   },
   {
-   "kind": "reference",
-   "source": "238/2026/NĐ-CP#C1",
-   "target": "238/2026/NĐ-CP#C1",
-   "evidence": "238/2026/NĐ-CP#C1",
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D2.K1.Q1.K1a",
+   "target": "168/2024/NĐ-CP#D6.K1a",
+   "evidence": "238/2026/NĐ-CP#D2.K1.Q1.K1a",
    "value": {
-    "ref": "Chương I",
-    "keys": [
-     "238/2026/NĐ-CP#C1"
-    ]
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D6.K1a",
+    "position": "before D6.K1",
+    "replaced": ""
    }
   },
   {
-   "kind": "reference",
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D2.K2.Q1.m",
+   "target": "168/2024/NĐ-CP#D6.K3.m",
+   "evidence": "238/2026/NĐ-CP#D2.K2.Q1.m",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D6.K3.m",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D6.K3.m"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D3.Q1.b",
+   "target": "168/2024/NĐ-CP#D13.K8.b",
+   "evidence": "238/2026/NĐ-CP#D3.Q1.b",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D13.K8.b",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D13.K8.b"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D4.Q1.b",
+   "target": "168/2024/NĐ-CP#D14.K3.b",
+   "evidence": "238/2026/NĐ-CP#D4.Q1.b",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D14.K3.b",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D14.K3.b"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D5.Q1.a",
+   "target": "168/2024/NĐ-CP#D17.K2.a",
+   "evidence": "238/2026/NĐ-CP#D5.Q1.a",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D17.K2.a",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D17.K2.a"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D6.Q1.a",
+   "target": "168/2024/NĐ-CP#D18.K4.a",
+   "evidence": "238/2026/NĐ-CP#D6.Q1.a",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D18.K4.a",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D18.K4.a"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K1.a.Q1.đ",
+   "target": "168/2024/NĐ-CP#D20.K5.đ",
+   "evidence": "238/2026/NĐ-CP#D7.K1.a.Q1.đ",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K5.đ",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K5.đ"
+   }
+  },
+  {
+   "kind": "amendment",
    "source": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
-   "target": "168/2024/NĐ-CP#D20.K8",
+   "target": "168/2024/NĐ-CP#D20.K5.g",
    "evidence": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
    "value": {
-    "ref": "khoản 8 Điều này",
-    "keys": [
-     "168/2024/NĐ-CP#D20.K8"
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K5.g",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K5.g"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
+   "target": "168/2024/NĐ-CP#D20.K5.l",
+   "evidence": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K5.l",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K5.l"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K1.c.Q1.m",
+   "target": "168/2024/NĐ-CP#D20.K5.m",
+   "evidence": "238/2026/NĐ-CP#D7.K1.c.Q1.m",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K5.m",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K5.m"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K1.d.Q1.n",
+   "target": "168/2024/NĐ-CP#D20.K5.n",
+   "evidence": "238/2026/NĐ-CP#D7.K1.d.Q1.n",
+   "value": {
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K5.n",
+    "position": "after D20.K5.m",
+    "replaced": ""
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K2.Q1.đ",
+   "target": "168/2024/NĐ-CP#D20.K6.đ",
+   "evidence": "238/2026/NĐ-CP#D7.K2.Q1.đ",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K6.đ",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K6.đ"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D7.K4.Q1.c",
+   "target": "168/2024/NĐ-CP#D20.K10.c",
+   "evidence": "238/2026/NĐ-CP#D7.K4.Q1.c",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D20.K10.c",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D20.K10.c"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K1.Q1.b",
+   "target": "168/2024/NĐ-CP#D21.K2.b",
+   "evidence": "238/2026/NĐ-CP#D8.K1.Q1.b",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K2.b",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D21.K2.b"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K2.Q1.b",
+   "target": "168/2024/NĐ-CP#D21.K3.b",
+   "evidence": "238/2026/NĐ-CP#D8.K2.Q1.b",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K3.b",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D21.K3.b"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K3.Q1.c",
+   "target": "168/2024/NĐ-CP#D21.K5.c",
+   "evidence": "238/2026/NĐ-CP#D8.K3.Q1.c",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K5.c",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D21.K5.c"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
+   "target": "168/2024/NĐ-CP#D21.K8.d",
+   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K8.d",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D21.K8.d"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
+   "target": "168/2024/NĐ-CP#D21.K8.đ",
+   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K8.đ",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D21.K8.đ"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D8.K4.b.Q1.e",
+   "target": "168/2024/NĐ-CP#D21.K8.e",
+   "evidence": "238/2026/NĐ-CP#D8.K4.b.Q1.e",
+   "value": {
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D21.K8.e",
+    "position": "after D21.K8.đ",
+    "replaced": ""
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K1.a.Q1.e",
+   "target": "168/2024/NĐ-CP#D26.K7.e",
+   "evidence": "238/2026/NĐ-CP#D9.K1.a.Q1.e",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K7.e",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D26.K7.e"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K1.b.Q1.k",
+   "target": "168/2024/NĐ-CP#D26.K7.k",
+   "evidence": "238/2026/NĐ-CP#D9.K1.b.Q1.k",
+   "value": {
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K7.k",
+    "position": "after D26.K7.i",
+    "replaced": ""
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K1.b.Q1.l",
+   "target": "168/2024/NĐ-CP#D26.K7.l",
+   "evidence": "238/2026/NĐ-CP#D9.K1.b.Q1.l",
+   "value": {
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K7.l",
+    "position": "after D26.K7.i",
+    "replaced": ""
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K2.Q1.d",
+   "target": "168/2024/NĐ-CP#D26.K8.d",
+   "evidence": "238/2026/NĐ-CP#D9.K2.Q1.d",
+   "value": {
+    "op": "insert",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K8.d",
+    "position": "after D26.K8.c",
+    "replaced": ""
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K3.Q1.c",
+   "target": "168/2024/NĐ-CP#D26.K13.c",
+   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.c",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K13.c",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D26.K13.c"
+   }
+  },
+  {
+   "kind": "amendment",
+   "source": "238/2026/NĐ-CP#D9.K3.Q1.d",
+   "target": "168/2024/NĐ-CP#D26.K13.d",
+   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.d",
+   "value": {
+    "op": "replace",
+    "doc": "168/2024/NĐ-CP",
+    "usable": true,
+    "address": "D26.K13.d",
+    "position": "",
+    "replaced": "168/2024/NĐ-CP#D26.K13.d"
+   }
+  },
+  {
+   "kind": "companion",
+   "source": "238/2026/NĐ-CP#D10.K2.Q1.K4",
+   "target": "168/2024/NĐ-CP#D29.K3",
+   "evidence": "238/2026/NĐ-CP#D10.K2.Q1.K4",
+   "value": {
+    "kind": "points",
+    "behaviours": [
+     "168/2024/NĐ-CP#D29.K3",
+     "238/2026/NĐ-CP#D10.K1.Q1.K3a"
     ]
    }
   },
   {
-   "kind": "reference",
+   "kind": "companion",
+   "source": "238/2026/NĐ-CP#D11.K4.Q1.l",
+   "target": "168/2024/NĐ-CP#D32.K7.o",
+   "evidence": "238/2026/NĐ-CP#D11.K4.Q1.l",
+   "value": {
+    "kind": "remedy",
+    "behaviours": [
+     "168/2024/NĐ-CP#D32.K7.o",
+     "238/2026/NĐ-CP#D11.K1.Q1.K9a"
+    ]
+   }
+  },
+  {
+   "kind": "companion",
+   "source": "238/2026/NĐ-CP#D11.K5.Q1.c",
+   "target": "168/2024/NĐ-CP#D32.K13.a",
+   "evidence": "238/2026/NĐ-CP#D11.K5.Q1.c",
+   "value": {
+    "kind": "points",
+    "behaviours": [
+     "168/2024/NĐ-CP#D32.K13.a",
+     "168/2024/NĐ-CP#D32.K13.b",
+     "168/2024/NĐ-CP#D32.K13.đ",
+     "238/2026/NĐ-CP#D11.K3.Q1.e",
+     "168/2024/NĐ-CP#D32.K14.a",
+     "168/2024/NĐ-CP#D32.K14.b",
+     "168/2024/NĐ-CP#D32.K14.c",
+     "168/2024/NĐ-CP#D32.K14.d",
+     "168/2024/NĐ-CP#D32.K16.a"
+    ]
+   }
+  },
+  {
+   "kind": "companion",
    "source": "238/2026/NĐ-CP#D7.K4.Q1.c",
    "target": "168/2024/NĐ-CP#D20.K8",
    "evidence": "238/2026/NĐ-CP#D7.K4.Q1.c",
    "value": {
-    "ref": "khoản 8, khoản 8a Điều này",
-    "keys": [
+    "kind": "points",
+    "behaviours": [
      "168/2024/NĐ-CP#D20.K8",
      "238/2026/NĐ-CP#D7.K3.Q1.K8a"
     ]
    }
   },
   {
-   "kind": "reference",
-   "source": "238/2026/NĐ-CP#D8.K1.Q1.b",
-   "target": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
-   "evidence": "238/2026/NĐ-CP#D8.K1.Q1.b",
-   "value": {
-    "ref": "điểm d khoản 8 Điều 21 Nghị định này",
-    "keys": [
-     "238/2026/NĐ-CP#D8.K4.a.Q1.d"
-    ]
-   }
-  },
-  {
-   "kind": "reference",
-   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
-   "target": "168/2024/NĐ-CP#D21.K10",
-   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
-   "value": {
-    "ref": "khoản 10 Điều này",
-    "keys": [
-     "168/2024/NĐ-CP#D21.K10"
-    ]
-   }
-  },
-  {
-   "kind": "reference",
+   "kind": "companion",
    "source": "238/2026/NĐ-CP#D9.K3.Q1.c",
    "target": "168/2024/NĐ-CP#D26.K4.đ",
    "evidence": "238/2026/NĐ-CP#D9.K3.Q1.c",
    "value": {
-    "ref": "điểm đ, điểm e khoản 4; điểm c, điểm g, điểm k khoản 7 Điều này",
-    "keys": [
+    "kind": "remedy",
+    "behaviours": [
      "168/2024/NĐ-CP#D26.K4.đ",
      "168/2024/NĐ-CP#D26.K4.e",
      "168/2024/NĐ-CP#D26.K7.c",
@@ -10207,13 +10192,13 @@
    }
   },
   {
-   "kind": "reference",
+   "kind": "companion",
    "source": "238/2026/NĐ-CP#D9.K3.Q1.d",
    "target": "168/2024/NĐ-CP#D26.K7.a",
    "evidence": "238/2026/NĐ-CP#D9.K3.Q1.d",
    "value": {
-    "ref": "điểm a, điểm h, điểm l khoản 7; khoản 11 Điều này",
-    "keys": [
+    "kind": "remedy",
+    "behaviours": [
      "168/2024/NĐ-CP#D26.K7.a",
      "168/2024/NĐ-CP#D26.K7.h",
      "238/2026/NĐ-CP#D9.K1.b.Q1.l",
@@ -10243,6 +10228,42 @@
     "ref": "khoản 8a Điều 20 của Nghị định này",
     "keys": [
      "238/2026/NĐ-CP#D7.K3.Q1.K8a"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#C2",
+   "target": "238/2026/NĐ-CP#C2",
+   "evidence": "238/2026/NĐ-CP#C2",
+   "value": {
+    "ref": "Chương II",
+    "keys": [
+     "238/2026/NĐ-CP#C2"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "target": "",
+   "evidence": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "value": {
+    "doc": "",
+    "ref": "khoản 1 Điều 54 Luật Trật tự, an toàn giao thông đường bộ",
+    "name": "Luật Trật tự, an toàn giao thông đường bộ",
+    "external": true
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#C1",
+   "target": "238/2026/NĐ-CP#C1",
+   "evidence": "238/2026/NĐ-CP#C1",
+   "value": {
+    "ref": "Chương I",
+    "keys": [
+     "238/2026/NĐ-CP#C1"
     ]
    }
   },
@@ -10407,20 +10428,6 @@
   },
   {
    "kind": "reference",
-   "source": "238/2026/NĐ-CP#D18.Q1.K3",
-   "target": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
-   "evidence": "238/2026/NĐ-CP#D18.Q1.K3",
-   "value": {
-    "ref": "điểm l khoản 5 Điều 20, điểm b khoản 3 Điều 21, điểm b khoản 9a Điều 32 của Nghị định này",
-    "keys": [
-     "238/2026/NĐ-CP#D7.K1.c.Q1.l",
-     "238/2026/NĐ-CP#D8.K2.Q1.b",
-     "238/2026/NĐ-CP#D11.K1.Q1.K9a.b"
-    ]
-   }
-  },
-  {
-   "kind": "reference",
    "source": "238/2026/NĐ-CP#D12.K3.Q1.K5.b",
    "target": "168/2024/NĐ-CP#D39.K1",
    "evidence": "238/2026/NĐ-CP#D12.K3.Q1.K5.b",
@@ -10479,24 +10486,24 @@
   {
    "kind": "reference",
    "source": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
-   "target": "168/2024/NĐ-CP#D3.K3",
-   "evidence": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
-   "value": {
-    "ref": "khoản 3 Điều 3",
-    "keys": [
-     "168/2024/NĐ-CP#D3.K3"
-    ]
-   }
-  },
-  {
-   "kind": "reference",
-   "source": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
    "target": "168/2024/NĐ-CP#D3.K3.c",
    "evidence": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
    "value": {
     "ref": "điểm c khoản 3 Điều 3) của Nghị định này",
     "keys": [
      "168/2024/NĐ-CP#D3.K3.c"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
+   "target": "168/2024/NĐ-CP#D3.K3",
+   "evidence": "238/2026/NĐ-CP#D14.Q1.D43.K2.d",
+   "value": {
+    "ref": "khoản 3 Điều 3",
+    "keys": [
+     "168/2024/NĐ-CP#D3.K3"
     ]
    }
   },
@@ -10610,6 +10617,20 @@
   },
   {
    "kind": "reference",
+   "source": "238/2026/NĐ-CP#D18.Q1.K3",
+   "target": "238/2026/NĐ-CP#D7.K1.c.Q1.l",
+   "evidence": "238/2026/NĐ-CP#D18.Q1.K3",
+   "value": {
+    "ref": "điểm l khoản 5 Điều 20, điểm b khoản 3 Điều 21, điểm b khoản 9a Điều 32 của Nghị định này",
+    "keys": [
+     "238/2026/NĐ-CP#D7.K1.c.Q1.l",
+     "238/2026/NĐ-CP#D8.K2.Q1.b",
+     "238/2026/NĐ-CP#D11.K1.Q1.K9a.b"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
    "source": "238/2026/NĐ-CP#D18.Q1.K4",
    "target": "238/2026/NĐ-CP#D7.K1.d.Q1.n",
    "evidence": "238/2026/NĐ-CP#D18.Q1.K4",
@@ -10624,26 +10645,82 @@
   },
   {
    "kind": "reference",
-   "source": "238/2026/NĐ-CP#C2",
-   "target": "238/2026/NĐ-CP#C2",
-   "evidence": "238/2026/NĐ-CP#C2",
+   "source": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
+   "target": "168/2024/NĐ-CP#D20.K8",
+   "evidence": "238/2026/NĐ-CP#D7.K1.b.Q1.g",
    "value": {
-    "ref": "Chương II",
+    "ref": "khoản 8 Điều này",
     "keys": [
-     "238/2026/NĐ-CP#C2"
+     "168/2024/NĐ-CP#D20.K8"
     ]
    }
   },
   {
    "kind": "reference",
-   "source": "238/2026/NĐ-CP#MD",
-   "target": "",
-   "evidence": "238/2026/NĐ-CP#MD",
+   "source": "238/2026/NĐ-CP#D7.K4.Q1.c",
+   "target": "168/2024/NĐ-CP#D20.K8",
+   "evidence": "238/2026/NĐ-CP#D7.K4.Q1.c",
    "value": {
-    "doc": "63/2025/QH15",
-    "ref": "Luật Tổ chức Chính phủ số 63/2025/QH15",
-    "name": "Luật Tổ chức Chính phủ",
-    "external": true
+    "ref": "khoản 8, khoản 8a Điều này",
+    "keys": [
+     "168/2024/NĐ-CP#D20.K8",
+     "238/2026/NĐ-CP#D7.K3.Q1.K8a"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D8.K1.Q1.b",
+   "target": "238/2026/NĐ-CP#D8.K4.a.Q1.d",
+   "evidence": "238/2026/NĐ-CP#D8.K1.Q1.b",
+   "value": {
+    "ref": "điểm d khoản 8 Điều 21 Nghị định này",
+    "keys": [
+     "238/2026/NĐ-CP#D8.K4.a.Q1.d"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
+   "target": "168/2024/NĐ-CP#D21.K10",
+   "evidence": "238/2026/NĐ-CP#D8.K4.a.Q1.đ",
+   "value": {
+    "ref": "khoản 10 Điều này",
+    "keys": [
+     "168/2024/NĐ-CP#D21.K10"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D9.K3.Q1.c",
+   "target": "168/2024/NĐ-CP#D26.K4.đ",
+   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.c",
+   "value": {
+    "ref": "điểm đ, điểm e khoản 4; điểm c, điểm g, điểm k khoản 7 Điều này",
+    "keys": [
+     "168/2024/NĐ-CP#D26.K4.đ",
+     "168/2024/NĐ-CP#D26.K4.e",
+     "168/2024/NĐ-CP#D26.K7.c",
+     "168/2024/NĐ-CP#D26.K7.g",
+     "238/2026/NĐ-CP#D9.K1.b.Q1.k"
+    ]
+   }
+  },
+  {
+   "kind": "reference",
+   "source": "238/2026/NĐ-CP#D9.K3.Q1.d",
+   "target": "168/2024/NĐ-CP#D26.K7.a",
+   "evidence": "238/2026/NĐ-CP#D9.K3.Q1.d",
+   "value": {
+    "ref": "điểm a, điểm h, điểm l khoản 7; khoản 11 Điều này",
+    "keys": [
+     "168/2024/NĐ-CP#D26.K7.a",
+     "168/2024/NĐ-CP#D26.K7.h",
+     "238/2026/NĐ-CP#D9.K1.b.Q1.l",
+     "168/2024/NĐ-CP#D26.K11"
+    ]
    }
   },
   {
@@ -10852,13 +10929,13 @@
   },
   {
    "kind": "reference",
-   "source": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "source": "238/2026/NĐ-CP#MD",
    "target": "",
-   "evidence": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "evidence": "238/2026/NĐ-CP#MD",
    "value": {
-    "doc": "",
-    "ref": "khoản 1 Điều 54 Luật Trật tự, an toàn giao thông đường bộ",
-    "name": "Luật Trật tự, an toàn giao thông đường bộ",
+    "doc": "63/2025/QH15",
+    "ref": "Luật Tổ chức Chính phủ số 63/2025/QH15",
+    "name": "Luật Tổ chức Chính phủ",
     "external": true
    }
   },
@@ -10873,43 +10950,15 @@
   },
   {
    "kind": "outside_kb",
-   "source": "238/2026/NĐ-CP#MD",
+   "source": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
    "target": "",
-   "evidence": "238/2026/NĐ-CP#MD",
+   "evidence": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
    "value": {
-    "doc": "63/2025/QH15",
-    "name": "",
-    "count": 2,
+    "doc": "",
+    "name": "Luật Trật tự, an toàn giao thông đường bộ",
+    "count": 1,
     "nodes": [
-     "238/2026/NĐ-CP#MD"
-    ]
-   }
-  },
-  {
-   "kind": "outside_kb",
-   "source": "238/2026/NĐ-CP#MD",
-   "target": "",
-   "evidence": "238/2026/NĐ-CP#MD",
-   "value": {
-    "doc": "72/2025/QH15",
-    "name": "",
-    "count": 2,
-    "nodes": [
-     "238/2026/NĐ-CP#MD"
-    ]
-   }
-  },
-  {
-   "kind": "outside_kb",
-   "source": "238/2026/NĐ-CP#MD",
-   "target": "",
-   "evidence": "238/2026/NĐ-CP#MD",
-   "value": {
-    "doc": "15/2012/QH13",
-    "name": "",
-    "count": 2,
-    "nodes": [
-     "238/2026/NĐ-CP#MD"
+     "238/2026/NĐ-CP#D10.K1.Q1.K3a.b"
     ]
    }
   },
@@ -10989,20 +11038,6 @@
    "target": "",
    "evidence": "238/2026/NĐ-CP#MD",
    "value": {
-    "doc": "56/2025/QH15",
-    "name": "",
-    "count": 1,
-    "nodes": [
-     "238/2026/NĐ-CP#MD"
-    ]
-   }
-  },
-  {
-   "kind": "outside_kb",
-   "source": "238/2026/NĐ-CP#MD",
-   "target": "",
-   "evidence": "238/2026/NĐ-CP#MD",
-   "value": {
     "doc": "88/2025/QH15",
     "name": "",
     "count": 1,
@@ -11069,16 +11104,88 @@
   },
   {
    "kind": "outside_kb",
-   "source": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "source": "238/2026/NĐ-CP#MD",
    "target": "",
-   "evidence": "238/2026/NĐ-CP#D10.K1.Q1.K3a.b",
+   "evidence": "238/2026/NĐ-CP#MD",
    "value": {
-    "doc": "",
-    "name": "Luật Trật tự, an toàn giao thông đường bộ",
+    "doc": "56/2025/QH15",
+    "name": "",
     "count": 1,
     "nodes": [
-     "238/2026/NĐ-CP#D10.K1.Q1.K3a.b"
+     "238/2026/NĐ-CP#MD"
     ]
+   }
+  },
+  {
+   "kind": "outside_kb",
+   "source": "238/2026/NĐ-CP#MD",
+   "target": "",
+   "evidence": "238/2026/NĐ-CP#MD",
+   "value": {
+    "doc": "63/2025/QH15",
+    "name": "",
+    "count": 2,
+    "nodes": [
+     "238/2026/NĐ-CP#MD"
+    ]
+   }
+  },
+  {
+   "kind": "outside_kb",
+   "source": "238/2026/NĐ-CP#MD",
+   "target": "",
+   "evidence": "238/2026/NĐ-CP#MD",
+   "value": {
+    "doc": "72/2025/QH15",
+    "name": "",
+    "count": 2,
+    "nodes": [
+     "238/2026/NĐ-CP#MD"
+    ]
+   }
+  },
+  {
+   "kind": "outside_kb",
+   "source": "238/2026/NĐ-CP#MD",
+   "target": "",
+   "evidence": "238/2026/NĐ-CP#MD",
+   "value": {
+    "doc": "15/2012/QH13",
+    "name": "",
+    "count": 2,
+    "nodes": [
+     "238/2026/NĐ-CP#MD"
+    ]
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K1.b",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "",
+    "reason": "ambiguous",
+    "target": "168/2024/NĐ-CP#D32.K1.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K13",
+   "target": "168/2024/NĐ-CP#D47.K5.c",
+   "evidence": "238/2026/NĐ-CP#D19.K13",
+   "value": {
+    "op": "delete",
+    "new": "",
+    "old": "tại nơi phát hiện vi phạm",
+    "item": 13,
+    "match": "168/2024/NĐ-CP#D47.K5.c",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D47.K5.c"
    }
   },
   {
@@ -11098,246 +11205,6 @@
   },
   {
    "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K2",
-   "target": "168/2024/NĐ-CP#D6.K2.a",
-   "evidence": "238/2026/NĐ-CP#D19.K2",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
-    "old": "chỉ được phép chuyển sang một làn đường liền kề",
-    "item": 2,
-    "match": "168/2024/NĐ-CP#D6.K2.a",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D6.K2.a"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K2",
-   "target": "168/2024/NĐ-CP#D6.K5.g",
-   "evidence": "238/2026/NĐ-CP#D19.K2",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
-    "old": "chỉ được phép chuyển sang một làn đường liền kề",
-    "item": 2,
-    "match": "168/2024/NĐ-CP#D6.K5.g",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D6.K5.g"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K2",
-   "target": "168/2024/NĐ-CP#D7.K1.e",
-   "evidence": "238/2026/NĐ-CP#D19.K2",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
-    "old": "chỉ được phép chuyển sang một làn đường liền kề",
-    "item": 2,
-    "match": "168/2024/NĐ-CP#D7.K1.e",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D7.K1.e"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K2",
-   "target": "168/2024/NĐ-CP#D8.K6.h",
-   "evidence": "238/2026/NĐ-CP#D19.K2",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
-    "old": "chỉ được phép chuyển sang một làn đường liền kề",
-    "item": 2,
-    "match": "168/2024/NĐ-CP#D8.K6.h",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D8.K6.h"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K3",
-   "target": "168/2024/NĐ-CP#D6.K5.i",
-   "evidence": "238/2026/NĐ-CP#D19.K3",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
-    "old": "đối với loại phương tiện đang điều khiển",
-    "item": 3,
-    "match": "168/2024/NĐ-CP#D6.K5.i",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D6.K5.i"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K3",
-   "target": "168/2024/NĐ-CP#D7.K6.b",
-   "evidence": "238/2026/NĐ-CP#D19.K3",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
-    "old": "đối với loại phương tiện đang điều khiển",
-    "item": 3,
-    "match": "168/2024/NĐ-CP#D7.K6.b",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D7.K6.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K3",
-   "target": "168/2024/NĐ-CP#D8.K6.d",
-   "evidence": "238/2026/NĐ-CP#D19.K3",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
-    "old": "đối với loại phương tiện đang điều khiển",
-    "item": 3,
-    "match": "168/2024/NĐ-CP#D8.K6.d",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D8.K6.d"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K4",
-   "target": "168/2024/NĐ-CP#D6.K7.c",
-   "evidence": "238/2026/NĐ-CP#D19.K4",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc dải dừng xe khẩn cấp",
-    "old": "làn dừng xe khẩn cấp",
-    "item": 4,
-    "match": "168/2024/NĐ-CP#D6.K7.c",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D6.K7.c"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K4",
-   "target": "168/2024/NĐ-CP#D8.K6.b",
-   "evidence": "238/2026/NĐ-CP#D19.K4",
-   "value": {
-    "op": "insert_after",
-    "new": "hoặc dải dừng xe khẩn cấp",
-    "old": "làn dừng xe khẩn cấp",
-    "item": 4,
-    "match": "168/2024/NĐ-CP#D8.K6.b",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D8.K6.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K5",
-   "target": "168/2024/NĐ-CP#D14.K6.a",
-   "evidence": "238/2026/NĐ-CP#D19.K5",
-   "value": {
-    "op": "insert_before",
-    "new": "khoản 1; điểm d,",
-    "old": "điểm đ",
-    "item": 5,
-    "match": "168/2024/NĐ-CP#D14.K6.a",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D14.K6.a"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K6",
-   "target": "168/2024/NĐ-CP#D20.K6.d",
-   "evidence": "238/2026/NĐ-CP#D19.K6",
-   "value": {
-    "op": "insert_after",
-    "new": ", xe vận tải nội bộ",
-    "old": "xe ô tô kinh doanh vận tải",
-    "item": 6,
-    "match": "168/2024/NĐ-CP#D20.K6.d",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D20.K6.d"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K6",
-   "target": "168/2024/NĐ-CP#D21.K5.b",
-   "evidence": "238/2026/NĐ-CP#D19.K6",
-   "value": {
-    "op": "insert_after",
-    "new": ", xe vận tải nội bộ",
-    "old": "xe ô tô kinh doanh vận tải",
-    "item": 6,
-    "match": "168/2024/NĐ-CP#D21.K5.b",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D21.K5.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K7",
-   "target": "168/2024/NĐ-CP#D26.K11",
-   "evidence": "238/2026/NĐ-CP#D19.K7",
-   "value": {
-    "op": "insert_after",
-    "new": ", điểm l",
-    "old": "điểm h",
-    "item": 7,
-    "match": "168/2024/NĐ-CP#D26.K11",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D26.K11"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K8",
-   "target": "168/2024/NĐ-CP#D47.K3.h",
-   "evidence": "238/2026/NĐ-CP#D19.K8",
-   "value": {
-    "op": "insert_before",
-    "new": "Điều 20 (điểm l khoản 5, điểm đ khoản 6), Điều 21 (điểm b khoản 3, điểm c khoản 5),",
-    "old": "Điều 29",
-    "item": 8,
-    "match": "168/2024/NĐ-CP#D47.K3.h",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D47.K3.h"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K8",
-   "target": "168/2024/NĐ-CP#D47.K3.h",
-   "evidence": "238/2026/NĐ-CP#D19.K8",
-   "value": {
-    "op": "insert_after",
-    "new": "; khoản 9a",
-    "old": "điểm n khoản 7",
-    "item": 8,
-    "match": "168/2024/NĐ-CP#D47.K3.h",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D47.K3.h"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K9",
-   "target": "168/2024/NĐ-CP#D53.K1",
-   "evidence": "238/2026/NĐ-CP#D19.K9",
-   "value": {
-    "op": "insert_after",
-    "new": ", khoản 3, khoản 4",
-    "old": "khoản 2",
-    "item": 9,
-    "match": "168/2024/NĐ-CP#D53.K1",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D53.K1"
-   }
-  },
-  {
-   "kind": "phrase_edit",
    "source": "238/2026/NĐ-CP#D19.K10",
    "target": "168/2024/NĐ-CP#D6.K5.p",
    "evidence": "238/2026/NĐ-CP#D19.K10",
@@ -11349,6 +11216,231 @@
     "match": "168/2024/NĐ-CP#D6.K5.p",
     "reason": "",
     "target": "168/2024/NĐ-CP#D6.K5.p"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D21.K8.b",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D21.K8.b",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D21.K8.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D21.K7.b",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D21.K7.b",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D21.K7.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D21.K8.a",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D21.K8.a",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D21.K8.a"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D26.K1.a",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D26.K1.a",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D26.K1.a"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D48.K3",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D48.K3",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D48.K3"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D40.K4.a",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D40.K4.a",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D40.K4.a"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K20",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K20",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K20"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K19.g",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K19.g",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K19.g"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K19.đ",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K19.đ",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K19.đ"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K18.d",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K18.d",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K18.d"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K18.c",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K18.c",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K18.c"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K14.h",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K14.h",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K14.h"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D32.K11.d",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D32.K11.d",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K11.d"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D26.K5",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D26.K5",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D26.K5"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K11",
+   "target": "168/2024/NĐ-CP#D26.K3",
+   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "value": {
+    "op": "replace",
+    "new": "chứng nhận kiểm định",
+    "old": "giấy chứng nhận kiểm định",
+    "item": 11,
+    "match": "168/2024/NĐ-CP#D26.K3",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D26.K3"
    }
   },
   {
@@ -11473,21 +11565,6 @@
   },
   {
    "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K17",
-   "target": "168/2024/NĐ-CP#D32.K17.g",
-   "evidence": "238/2026/NĐ-CP#D19.K17",
-   "value": {
-    "op": "repeal",
-    "new": "",
-    "old": "",
-    "item": 17,
-    "match": "",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K17.g"
-   }
-  },
-  {
-   "kind": "phrase_edit",
    "source": "238/2026/NĐ-CP#D19.K11",
    "target": "168/2024/NĐ-CP#D21.K5.d",
    "evidence": "238/2026/NĐ-CP#D19.K11",
@@ -11548,242 +11625,17 @@
   },
   {
    "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D21.K7.b",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
+   "source": "238/2026/NĐ-CP#D19.K12",
+   "target": "168/2024/NĐ-CP#D32.K7.d",
+   "evidence": "238/2026/NĐ-CP#D19.K12",
    "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D21.K7.b",
+    "op": "delete",
+    "new": "",
+    "old": "giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường",
+    "item": 12,
+    "match": "168/2024/NĐ-CP#D32.K7.d",
     "reason": "",
-    "target": "168/2024/NĐ-CP#D21.K7.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D21.K8.a",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D21.K8.a",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D21.K8.a"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D21.K8.b",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D21.K8.b",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D21.K8.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D26.K1.a",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D26.K1.a",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D26.K1.a"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D26.K3",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D26.K3",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D26.K3"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D26.K5",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D26.K5",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D26.K5"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K1.b",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "",
-    "reason": "ambiguous",
-    "target": "168/2024/NĐ-CP#D32.K1.b"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K11.d",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K11.d",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K11.d"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K14.h",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K14.h",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K14.h"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K18.c",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K18.c",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K18.c"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K18.d",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K18.d",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K18.d"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K19.đ",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K19.đ",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K19.đ"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K19.g",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K19.g",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K19.g"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D32.K20",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D32.K20",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K20"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D40.K4.a",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D40.K4.a",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D40.K4.a"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K11",
-   "target": "168/2024/NĐ-CP#D48.K3",
-   "evidence": "238/2026/NĐ-CP#D19.K11",
-   "value": {
-    "op": "replace",
-    "new": "chứng nhận kiểm định",
-    "old": "giấy chứng nhận kiểm định",
-    "item": 11,
-    "match": "168/2024/NĐ-CP#D48.K3",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D48.K3"
+    "target": "168/2024/NĐ-CP#D32.K7.d"
    }
   },
   {
@@ -11804,21 +11656,6 @@
   {
    "kind": "phrase_edit",
    "source": "238/2026/NĐ-CP#D19.K12",
-   "target": "168/2024/NĐ-CP#D32.K7.d",
-   "evidence": "238/2026/NĐ-CP#D19.K12",
-   "value": {
-    "op": "delete",
-    "new": "",
-    "old": "giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường",
-    "item": 12,
-    "match": "168/2024/NĐ-CP#D32.K7.d",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K7.d"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K12",
    "target": "168/2024/NĐ-CP#D32.K18.đ",
    "evidence": "238/2026/NĐ-CP#D19.K12",
    "value": {
@@ -11829,21 +11666,6 @@
     "match": "168/2024/NĐ-CP#D32.K18.đ",
     "reason": "",
     "target": "168/2024/NĐ-CP#D32.K18.đ"
-   }
-  },
-  {
-   "kind": "phrase_edit",
-   "source": "238/2026/NĐ-CP#D19.K13",
-   "target": "168/2024/NĐ-CP#D47.K5.c",
-   "evidence": "238/2026/NĐ-CP#D19.K13",
-   "value": {
-    "op": "delete",
-    "new": "",
-    "old": "tại nơi phát hiện vi phạm",
-    "item": 13,
-    "match": "168/2024/NĐ-CP#D47.K5.c",
-    "reason": "",
-    "target": "168/2024/NĐ-CP#D47.K5.c"
    }
   },
   {
@@ -11887,14 +11709,14 @@
     "old": "trực thuộc trung ương",
     "item": 16,
     "match": "168/2024/NĐ-CP#D55.P1",
-    "reason": "case_mismatch",
+    "reason": "",
     "target": "168/2024/NĐ-CP#D55"
    }
   },
   {
    "kind": "phrase_edit",
    "source": "238/2026/NĐ-CP#D19.K17",
-   "target": "168/2024/NĐ-CP#D32.K17.d",
+   "target": "168/2024/NĐ-CP#D32.K17.e",
    "evidence": "238/2026/NĐ-CP#D19.K17",
    "value": {
     "op": "repeal",
@@ -11903,7 +11725,7 @@
     "item": 17,
     "match": "",
     "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K17.d"
+    "target": "168/2024/NĐ-CP#D32.K17.e"
    }
   },
   {
@@ -11924,7 +11746,7 @@
   {
    "kind": "phrase_edit",
    "source": "238/2026/NĐ-CP#D19.K17",
-   "target": "168/2024/NĐ-CP#D32.K17.e",
+   "target": "168/2024/NĐ-CP#D32.K17.d",
    "evidence": "238/2026/NĐ-CP#D19.K17",
    "value": {
     "op": "repeal",
@@ -11933,24 +11755,286 @@
     "item": 17,
     "match": "",
     "reason": "",
-    "target": "168/2024/NĐ-CP#D32.K17.e"
+    "target": "168/2024/NĐ-CP#D32.K17.d"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K17",
+   "target": "168/2024/NĐ-CP#D32.K17.g",
+   "evidence": "238/2026/NĐ-CP#D19.K17",
+   "value": {
+    "op": "repeal",
+    "new": "",
+    "old": "",
+    "item": 17,
+    "match": "",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D32.K17.g"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K2",
+   "target": "168/2024/NĐ-CP#D8.K6.h",
+   "evidence": "238/2026/NĐ-CP#D19.K2",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
+    "old": "chỉ được phép chuyển sang một làn đường liền kề",
+    "item": 2,
+    "match": "168/2024/NĐ-CP#D8.K6.h",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D8.K6.h"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K2",
+   "target": "168/2024/NĐ-CP#D6.K2.a",
+   "evidence": "238/2026/NĐ-CP#D19.K2",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
+    "old": "chỉ được phép chuyển sang một làn đường liền kề",
+    "item": 2,
+    "match": "168/2024/NĐ-CP#D6.K2.a",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D6.K2.a"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K2",
+   "target": "168/2024/NĐ-CP#D6.K5.g",
+   "evidence": "238/2026/NĐ-CP#D19.K2",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
+    "old": "chỉ được phép chuyển sang một làn đường liền kề",
+    "item": 2,
+    "match": "168/2024/NĐ-CP#D6.K5.g",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D6.K5.g"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K2",
+   "target": "168/2024/NĐ-CP#D7.K1.e",
+   "evidence": "238/2026/NĐ-CP#D19.K2",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc chuyển làn đường không bảo đảm khoảng cách an toàn với xe phía trước, xe phía sau, xe hai bên",
+    "old": "chỉ được phép chuyển sang một làn đường liền kề",
+    "item": 2,
+    "match": "168/2024/NĐ-CP#D7.K1.e",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D7.K1.e"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K3",
+   "target": "168/2024/NĐ-CP#D6.K5.i",
+   "evidence": "238/2026/NĐ-CP#D19.K3",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
+    "old": "đối với loại phương tiện đang điều khiển",
+    "item": 3,
+    "match": "168/2024/NĐ-CP#D6.K5.i",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D6.K5.i"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K3",
+   "target": "168/2024/NĐ-CP#D8.K6.d",
+   "evidence": "238/2026/NĐ-CP#D19.K3",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
+    "old": "đối với loại phương tiện đang điều khiển",
+    "item": 3,
+    "match": "168/2024/NĐ-CP#D8.K6.d",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D8.K6.d"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K3",
+   "target": "168/2024/NĐ-CP#D7.K6.b",
+   "evidence": "238/2026/NĐ-CP#D19.K3",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc có quy định cấm của cấp có thẩm quyền đối với loại phương tiện đang điều khiển",
+    "old": "đối với loại phương tiện đang điều khiển",
+    "item": 3,
+    "match": "168/2024/NĐ-CP#D7.K6.b",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D7.K6.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K4",
+   "target": "168/2024/NĐ-CP#D6.K7.c",
+   "evidence": "238/2026/NĐ-CP#D19.K4",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc dải dừng xe khẩn cấp",
+    "old": "làn dừng xe khẩn cấp",
+    "item": 4,
+    "match": "168/2024/NĐ-CP#D6.K7.c",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D6.K7.c"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K4",
+   "target": "168/2024/NĐ-CP#D8.K6.b",
+   "evidence": "238/2026/NĐ-CP#D19.K4",
+   "value": {
+    "op": "insert_after",
+    "new": "hoặc dải dừng xe khẩn cấp",
+    "old": "làn dừng xe khẩn cấp",
+    "item": 4,
+    "match": "168/2024/NĐ-CP#D8.K6.b",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D8.K6.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K5",
+   "target": "168/2024/NĐ-CP#D14.K6.a",
+   "evidence": "238/2026/NĐ-CP#D19.K5",
+   "value": {
+    "op": "insert_before",
+    "new": "khoản 1; điểm d,",
+    "old": "điểm đ",
+    "item": 5,
+    "match": "168/2024/NĐ-CP#D14.K6.a",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D14.K6.a"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K6",
+   "target": "168/2024/NĐ-CP#D20.K6.d",
+   "evidence": "238/2026/NĐ-CP#D19.K6",
+   "value": {
+    "op": "insert_after",
+    "new": ", xe vận tải nội bộ",
+    "old": "xe ô tô kinh doanh vận tải",
+    "item": 6,
+    "match": "168/2024/NĐ-CP#D20.K6.d",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D20.K6.d"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K6",
+   "target": "168/2024/NĐ-CP#D21.K5.b",
+   "evidence": "238/2026/NĐ-CP#D19.K6",
+   "value": {
+    "op": "insert_after",
+    "new": ", xe vận tải nội bộ",
+    "old": "xe ô tô kinh doanh vận tải",
+    "item": 6,
+    "match": "168/2024/NĐ-CP#D21.K5.b",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D21.K5.b"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K7",
+   "target": "168/2024/NĐ-CP#D26.K11",
+   "evidence": "238/2026/NĐ-CP#D19.K7",
+   "value": {
+    "op": "insert_after",
+    "new": ", điểm l",
+    "old": "điểm h",
+    "item": 7,
+    "match": "168/2024/NĐ-CP#D26.K11",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D26.K11"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K8",
+   "target": "168/2024/NĐ-CP#D47.K3.h",
+   "evidence": "238/2026/NĐ-CP#D19.K8",
+   "value": {
+    "op": "insert_after",
+    "new": "; khoản 9a",
+    "old": "điểm n khoản 7",
+    "item": 8,
+    "match": "168/2024/NĐ-CP#D47.K3.h",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D47.K3.h"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K8",
+   "target": "168/2024/NĐ-CP#D47.K3.h",
+   "evidence": "238/2026/NĐ-CP#D19.K8",
+   "value": {
+    "op": "insert_before",
+    "new": "Điều 20 (điểm l khoản 5, điểm đ khoản 6), Điều 21 (điểm b khoản 3, điểm c khoản 5),",
+    "old": "Điều 29",
+    "item": 8,
+    "match": "168/2024/NĐ-CP#D47.K3.h",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D47.K3.h"
+   }
+  },
+  {
+   "kind": "phrase_edit",
+   "source": "238/2026/NĐ-CP#D19.K9",
+   "target": "168/2024/NĐ-CP#D53.K1",
+   "evidence": "238/2026/NĐ-CP#D19.K9",
+   "value": {
+    "op": "insert_after",
+    "new": ", khoản 3, khoản 4",
+    "old": "khoản 2",
+    "item": 9,
+    "match": "168/2024/NĐ-CP#D53.K1",
+    "reason": "",
+    "target": "168/2024/NĐ-CP#D53.K1"
    }
   }
  ],
  "groups": [],
  "merged": [],
- "scope_notes": [],
- "effect_rules": [
+ "scope_notes": [
   {
-   "key": "238/2026/NĐ-CP#D20.K1",
-   "start": "2026-08-15",
-   "end": null,
-   "depends": "",
-   "default_of": "238/2026/NĐ-CP",
-   "topic": "",
-   "whole": [],
-   "part": []
+   "scope": [
+    "238/2026/NĐ-CP#D7.K1.c.Q1.l",
+    "238/2026/NĐ-CP#D8.K2.Q1.b",
+    "238/2026/NĐ-CP#D11.K1.Q1.K9a.b"
+   ],
+   "text": "Với xe ô tô kinh doanh vận tải hành khách dưới 08 chỗ (không kể chỗ của người lái xe), xe ô tô kinh doanh vận tải hàng hóa (trừ xe ô tô đầu kéo) và xe vận tải nội bộ, quy định về thiết bị ghi nhận hình ảnh người lái xe ở ba điểm này áp dụng từ 01/01/2028; với các loại xe khác mà điểm nêu, áp dụng từ 15/8/2026."
   },
+  {
+   "scope": [
+    "238/2026/NĐ-CP#D7.K1.d.Q1.n",
+    "238/2026/NĐ-CP#D9.K1.b.Q1.k",
+    "238/2026/NĐ-CP#D9.K1.b.Q1.l"
+   ],
+   "text": "Ba điểm này áp dụng từ 01/01/2029 và theo pháp luật về thiết bị ghi nhận hình ảnh khoang chở khách; trước đó, câu trả lời phải kèm câu gốc của mốc hoãn."
+  }
+ ],
+ "effect_rules": [
   {
    "key": "238/2026/NĐ-CP#D18.Q1.K3",
    "start": "2028-01-01",
@@ -11972,12 +12056,12 @@
    "depends": "và theo quy định của pháp luật về thiết bị ghi nhận hình ảnh khoang chở khách trên phương tiện giao thông đường bộ.",
    "default_of": "",
    "topic": "",
-   "whole": [],
-   "part": [
+   "whole": [
     "238/2026/NĐ-CP#D7.K1.d.Q1.n",
     "238/2026/NĐ-CP#D9.K1.b.Q1.k",
     "238/2026/NĐ-CP#D9.K1.b.Q1.l"
-   ]
+   ],
+   "part": []
   },
   {
    "key": "238/2026/NĐ-CP#D19.K17",
@@ -11992,6 +12076,16 @@
     "168/2024/NĐ-CP#D32.K17.e",
     "168/2024/NĐ-CP#D32.K17.g"
    ],
+   "part": []
+  },
+  {
+   "key": "238/2026/NĐ-CP#D20.K1",
+   "start": "2026-08-15",
+   "end": null,
+   "depends": "",
+   "default_of": "238/2026/NĐ-CP",
+   "topic": "",
+   "whole": [],
    "part": []
   }
  ]

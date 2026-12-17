@@ -111,7 +111,7 @@ class Trees:
 
     @classmethod
     def load(cls, folder: Path) -> "Trees":
-        return cls([json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path(folder).glob("tree-*.json"))])
+        return cls([json.loads(p.read_text(encoding="utf-8")) for p in common.tree_files(Path(folder))])
 
     def label(self, key: str) -> str:
         return self.nodes[key]["label"]
@@ -833,7 +833,7 @@ def main(argv: list[str] | None = None) -> int:
     problems, stats = check(rows, trees, shares=shares, set_checks=not args.no_set_checks, overlap_limit=args.overlap)
     if args.gold.suffix == ".json":
         approved = json.loads(args.gold.read_text(encoding="utf-8"))
-        problems += source_problems(approved, rows, trees, args.at_approval or args.gold.with_name("tree-at-approval.json"))
+        problems += source_problems(approved, rows, trees, args.at_approval or args.gold.with_name(common.AT_APPROVAL))
     for p in problems:
         where = p["id"] if p["id"] == "*" else f"{p['id']}#{p['turn']}"
         print(f"{where}: {p['code']}" + (f" ({p['detail']})" if p["detail"] else ""))

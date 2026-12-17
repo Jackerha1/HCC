@@ -1,6 +1,6 @@
 # Hướng dẫn duyệt phần mở của bộ câu chuẩn
 
-> **Bản nháp, chưa duyệt.** 201 câu (223 lượt hỏi) do AI soạn trên **kho thử phiên bản 7, đang đăng tạm**, vì kho chưa được duyệt. Anh cho phép soạn nháp trước như vậy ngày 17/12/2026. Khi kho được duyệt hoặc có phiên bản mới, máy kiểm chạy lại: câu nào có điều khoản đổi chữ sẽ được đưa lại cho người duyệt.
+> **Đã duyệt bởi AI, chưa có người am hiểu pháp luật xác nhận.** 201 câu (225 lượt hỏi). Ngày 17/12/2026 anh giao AI (Claude) duyệt hồ sơ kho thử và bộ câu chuẩn. AI đã duyệt cả hai, ghi tên "Claude (AI)" trong `gold-open-approved.json`, trên kho thử phiên bản 13. Máy kiểm chạy lại không lỗi trên phiên bản 15. Trước khi dùng cho kho thật, người am hiểu pháp luật cần duyệt lại theo hướng dẫn dưới đây. Phiếu AI đã điền nằm ở `gold-open-reviewed.xlsx`.
 
 Mở `gold-open-review.xlsx`. Nếu không dùng Excel thì mở `gold-open-review.csv` (cùng nội dung trang 1). Thời gian duyệt ước khoảng 7 giờ. Các dòng được sắp theo nhóm, rồi theo Điều, để duyệt liền mạch.
 
@@ -12,7 +12,7 @@ Mở `gold-open-review.xlsx`. Nếu không dùng Excel thì mở `gold-open-revi
   - Từ 01/7/2026 đến hết 28/02/2027, sát hạch theo Thông tư 12/2025 (ngoài kho). Câu hỏi về nội dung sát hạch của Thông tư 108 trong khoảng này có hành vi "báo chưa đến ngày áp dụng"; các câu muốn hỏi nội dung thì đặt mốc từ 01/3/2027 (kết luận 1, 2).
   - Phần thi thực hành hạng A1, A từ 01/3/2027 đến hết 2027 chỉ gồm bài số 1; bài số 2 từ 01/01/2028 (kết luận 3).
   - Điểm b khoản 1 Điều 32 Nghị định 168 vẫn "trả lời kèm điều kiện", vì ngày áp dụng nằm ở văn bản ngoài kho (kết luận 4).
-  - Mốc 01/01/2028 chỉ hoãn một phần nút; mốc 01/01/2029 hoãn cả nút. Trước mỗi mốc là "báo chưa đến ngày áp dụng"; từ 2029 là "trả lời kèm điều kiện" (kết luận 10).
+  - Mốc 01/01/2028 chỉ hoãn một phần nút: trước mốc này là "trả lời kèm điều kiện" (phần đã áp dụng cộng mốc của phần bị hoãn). Mốc 01/01/2029 hoãn cả nút: trước mốc này là "báo chưa đến ngày áp dụng"; từ 2029 là "trả lời kèm điều kiện" (kết luận 10, bổ sung 17/12/2026).
   - Câu thiếu đối tượng thì hỏi lại khi mức phạt khác nhau theo loại xe hoặc đối tượng (kết luận 5).
 - Trang 3 là các nguyên tắc chọn mốc ngày; trang 4 là phạm vi kho (ba văn bản và danh sách văn bản ngoài kho). Hai trang này để đối chiếu khi chấm.
 - Phụ lục của Thông tư 108 chưa đối chiếu được với bản ký. Vì vậy mọi câu về phụ lục đều đòi ghi chú "phụ lục chưa đối chiếu được với bản ký".

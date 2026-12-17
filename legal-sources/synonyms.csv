@@ -1,80 +1,83 @@
 ﻿Cụm nói thường ngày,Từ ngữ pháp lý,Nhận cả không dấu,Bật,Đúng/Sai/Sửa,Giá trị sửa,Ghi chú
-bằng lái,giấy phép lái xe,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác
-bằng A1,giấy phép lái xe; hạng A1,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng A1» ở 108/2026/TT-BCA#D4.K1.c và 23 nút khác
-bằng A,giấy phép lái xe; hạng A,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng A» ở 108/2026/TT-BCA#PL9.4.g và 2 nút khác
-bằng B1,giấy phép lái xe; hạng B1,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng B1» ở 108/2026/TT-BCA#D4.K1.a và 14 nút khác
-bằng B,giấy phép lái xe; hạng B,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng B» ở 108/2026/TT-BCA#D4.K2.c và 42 nút khác
-bằng C1,giấy phép lái xe; hạng C1,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C1» ở 108/2026/TT-BCA#D4.K1.a và 17 nút khác
-bằng C,giấy phép lái xe; hạng C,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C» ở 108/2026/TT-BCA#D22.K1.b và 4 nút khác
-bằng D1,giấy phép lái xe; hạng D1,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D1» ở 108/2026/TT-BCA#PL3.A.II.3.1.B1.R1 và 4 nút khác
-bằng D2,giấy phép lái xe; hạng D2,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D2» ở 108/2026/TT-BCA#PL12.B1.R7
-bằng D,giấy phép lái xe; hạng D,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D» ở 108/2026/TT-BCA#D18.K9 và 2 nút khác
-bằng BE,giấy phép lái xe; hạng BE,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng BE» ở 108/2026/TT-BCA#D4.K2.d và 10 nút khác
-bằng C1E,giấy phép lái xe; hạng C1E,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C1E» ở 108/2026/TT-BCA#D4.K2.đ và 7 nút khác
-bằng CE,giấy phép lái xe; hạng CE,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng CE» ở 108/2026/TT-BCA#PL12.B1.R10
-bằng D2E,giấy phép lái xe; hạng D2E,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D2E» ở 108/2026/TT-BCA#PL12.B1.R11
-bằng DE,giấy phép lái xe; hạng DE,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng DE» ở 108/2026/TT-BCA#PL12.B1.R12
-bằng D1E,giấy phép lái xe; D1E,Có,Có,,,"AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «D1E» ở 108/2026/TT-BCA#D4.K2.d và 15 nút khác. các văn bản chỉ viết D1E trong danh sách hạng, không có «hạng D1E»"
-bằng lái quốc tế,giấy phép lái xe quốc tế,Có,Có,,,AI: «giấy phép lái xe quốc tế» ở 108/2026/TT-BCA#MD và 29 nút khác
-bằng quốc tế,giấy phép lái xe quốc tế,Có,Có,,,AI: «giấy phép lái xe quốc tế» ở 108/2026/TT-BCA#MD và 29 nút khác
-xe máy,xe mô tô; xe gắn máy,Có,Có,,,AI: «xe mô tô» ở 108/2026/TT-BCA#D4.K2.a.P1 và 49 nút khác; «xe gắn máy» ở 168/2024/NĐ-CP#D7 và 19 nút khác
-xe máy chuyên dùng,xe máy chuyên dùng,Có,Có,,,AI: «xe máy chuyên dùng» ở 168/2024/NĐ-CP#D2.K2.e và 29 nút khác. chặn dòng «xe máy» (cả khi gõ không dấu): xe máy chuyên dùng là loại xe khác
-xe máy điện,xe gắn máy,Không,Không,,,AI: «xe gắn máy» ở 168/2024/NĐ-CP#D7 và 19 nút khác. AI tắt: kho không có chữ «xe máy điện»; xe này là xe gắn máy hay xe mô tô tùy vận tốc và công suất theo luật ngoài kho
-xe đạp điện,xe đạp máy,Không,Không,,,AI: «xe đạp máy» ở 168/2024/NĐ-CP#D9 và 10 nút khác. AI tắt: kho không có chữ «xe đạp điện»; cần người am hiểu pháp luật xác nhận là xe đạp máy
-xe điện bốn bánh,xe chở người bốn bánh có gắn động cơ,Không,Có,,,AI: «xe chở người bốn bánh có gắn động cơ» ở 168/2024/NĐ-CP#D5.K6 và 24 nút khác. xe điện chở khách du lịch
-xe khách,xe ô tô chở hành khách,Có,Có,,,AI: «xe ô tô chở hành khách» ở 168/2024/NĐ-CP#D20 và 4 nút khác
-xe tải,xe ô tô tải,Có,Có,,,AI: «xe ô tô tải» ở 168/2024/NĐ-CP#D13.K4.b và 3 nút khác
-xe container,xe ô tô đầu kéo; sơ mi rơ moóc,Có,Có,,,AI: «xe ô tô đầu kéo» ở 168/2024/NĐ-CP#D21.K3.b và 4 nút khác; «sơ mi rơ moóc» ở 168/2024/NĐ-CP#D6.K3.h và 48 nút khác
-tài xế,người điều khiển xe; người lái xe,Có,Có,,,AI: «người điều khiển xe» ở 108/2026/TT-BCA#PL9.4.h và 107 nút khác; «người lái xe» ở 108/2026/TT-BCA#D4.K1.a và 65 nút khác
-vượt đèn đỏ,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
-chạy đèn đỏ,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
-vượt đèn vàng,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
-uống rượu bia,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
-uống rượu,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
-uống bia,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
-say rượu,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
-chạy quá tốc độ,chạy quá tốc độ quy định,Có,Có,,,AI: «chạy quá tốc độ quy định» ở 168/2024/NĐ-CP#D6.K3.a và 15 nút khác
-vượt tốc độ,chạy quá tốc độ quy định,Có,Có,,,AI: «chạy quá tốc độ quy định» ở 168/2024/NĐ-CP#D6.K3.a và 15 nút khác
-nghe điện thoại,sử dụng điện thoại,Có,Có,,,AI: «sử dụng điện thoại» ở 168/2024/NĐ-CP#D6.K5.h và 2 nút khác
-dùng điện thoại,sử dụng điện thoại,Có,Có,,,AI: «sử dụng điện thoại» ở 168/2024/NĐ-CP#D6.K5.h và 2 nút khác
-nón bảo hiểm,"mũ bảo hiểm cho người đi mô tô, xe máy",Có,Có,,,"AI: «mũ bảo hiểm cho người đi mô tô, xe máy» ở 168/2024/NĐ-CP#D7.K2.h và 4 nút khác"
-mũ bảo hiểm,"mũ bảo hiểm cho người đi mô tô, xe máy",Có,Có,,,"AI: «mũ bảo hiểm cho người đi mô tô, xe máy» ở 168/2024/NĐ-CP#D7.K2.h và 4 nút khác"
-lấn làn,đi không đúng phần đường; làn đường,Có,Có,,,AI: «đi không đúng phần đường» ở 168/2024/NĐ-CP#D6.K5.b và 4 nút khác; «làn đường» ở 108/2026/TT-BCA#PL3.B.I.2.2.3.P2 và 30 nút khác
-đi sai làn,đi không đúng phần đường; làn đường,Có,Có,,,AI: «đi không đúng phần đường» ở 168/2024/NĐ-CP#D6.K5.b và 4 nút khác; «làn đường» ở 108/2026/TT-BCA#PL3.B.I.2.2.3.P2 và 30 nút khác
-đậu xe,đỗ xe,Có,Có,,,AI: «đỗ xe» ở 168/2024/NĐ-CP#D6.K1.b và 32 nút khác
-chở quá người,chở quá số người,Có,Có,,,AI: «chở quá số người» ở 168/2024/NĐ-CP#D9.K1.o và 3 nút khác
-kẹp ba,chở theo 02 người,Có,Có,,,AI: «chở theo 02 người» ở 168/2024/NĐ-CP#D7.K2.g
-kẹp 3,chở theo 02 người,Có,Có,,,AI: «chở theo 02 người» ở 168/2024/NĐ-CP#D7.K2.g
-bấm còi,sử dụng còi,Có,Có,,,AI: «sử dụng còi» ở 108/2026/TT-BCA#PL3.B.I.4.5.Bai8.B1.R2 và 7 nút khác
-đăng kiểm,kiểm định an toàn kỹ thuật và bảo vệ môi trường,Có,Có,,,AI: «kiểm định an toàn kỹ thuật và bảo vệ môi trường» ở 108/2026/TT-BCA#PL6.I.5.1.1.12 và 51 nút khác
-camera hành trình,thiết bị ghi nhận hình ảnh người lái xe,Có,Có,,,AI: «thiết bị ghi nhận hình ảnh người lái xe» ở 168/2024/NĐ-CP#D3.K3.i và 24 nút khác
-hộp đen,thiết bị giám sát hành trình,Có,Có,,,AI: «thiết bị giám sát hành trình» ở 168/2024/NĐ-CP#D3.K3.i và 26 nút khác
-dây an toàn,dây đai an toàn,Có,Có,,,AI: «dây đai an toàn» ở 168/2024/NĐ-CP#D3.K3.i và 12 nút khác
-đua xe,đua xe trái phép,Không,Có,,,AI: «đua xe trái phép» ở 168/2024/NĐ-CP#D35 và 2 nút khác
-cà vẹt,chứng nhận đăng ký xe,Có,Có,,,AI: «chứng nhận đăng ký xe» ở 168/2024/NĐ-CP#D3.K3.n và 49 nút khác. cách gọi giấy đăng ký xe ở miền Nam
-giấy tờ xe,chứng nhận đăng ký xe,Có,Có,,,AI: «chứng nhận đăng ký xe» ở 168/2024/NĐ-CP#D3.K3.n và 49 nút khác
-bảo hiểm bắt buộc,bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới,Có,Có,,,AI: «bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới» ở 168/2024/NĐ-CP#D18.K2.a và 3 nút khác
-tước bằng,tước quyền sử dụng giấy phép lái xe,Có,Có,,,AI: «tước quyền sử dụng giấy phép lái xe» ở 168/2024/NĐ-CP#D5.K2.P1 và 9 nút khác
-giam bằng,tạm giữ; giấy phép lái xe,Có,Có,,,AI: «tạm giữ» ở 168/2024/NĐ-CP#D3.K4.b và 13 nút khác; «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác
-giam xe,tạm giữ phương tiện,Có,Có,,,AI: «tạm giữ phương tiện» ở 168/2024/NĐ-CP#D48 và 4 nút khác
-thu hồi bằng,thu hồi giấy phép lái xe,Có,Có,,,AI: «thu hồi giấy phép lái xe» ở 108/2026/TT-BCA#D1.K2 và 12 nút khác
-trừ điểm bằng lái,trừ điểm giấy phép lái xe,Có,Có,,,AI: «trừ điểm giấy phép lái xe» ở 168/2024/NĐ-CP#D1.K1.b và 101 nút khác
-không có bằng,không có giấy phép lái xe,Có,Có,,,AI: «không có giấy phép lái xe» ở 168/2024/NĐ-CP#D18.K5.a và 3 nút khác
-bằng hết hạn,giấy phép lái xe; hết hạn sử dụng,Có,Có,,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hết hạn sử dụng» ở 168/2024/NĐ-CP#D13.K4.a và 9 nút khác
-đổi bằng,đổi giấy phép lái xe,Có,Có,,,AI: «đổi giấy phép lái xe» ở 108/2026/TT-BCA#D18.K3 và 45 nút khác
-mất bằng,cấp lại giấy phép lái xe,Có,Có,,,AI: «cấp lại giấy phép lái xe» ở 108/2026/TT-BCA#D3.K3 và 22 nút khác
-làm lại bằng,cấp lại giấy phép lái xe,Có,Có,,,AI: «cấp lại giấy phép lái xe» ở 108/2026/TT-BCA#D3.K3 và 22 nút khác
-thi bằng lái,sát hạch lái xe,Có,Có,,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
-thi bằng,sát hạch lái xe,Có,Có,,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
-thi lái xe,sát hạch lái xe,Có,Có,,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
-thi lý thuyết,sát hạch lý thuyết,Có,Có,,,AI: «sát hạch lý thuyết» ở 108/2026/TT-BCA#D4.K1 và 86 nút khác
-thi thực hành,sát hạch thực hành,Có,Có,,,AI: «sát hạch thực hành» ở 108/2026/TT-BCA#D4.K2 và 48 nút khác
-thi sa hình,sát hạch lái xe trong hình,Có,Có,,,AI: «sát hạch lái xe trong hình» ở 108/2026/TT-BCA#D5.P1 và 23 nút khác
-thi đường trường,sát hạch lái xe trên đường,Có,Có,,,AI: «sát hạch lái xe trên đường» ở 108/2026/TT-BCA#D8.K2.b và 10 nút khác
-thi lại,sát hạch lại,Có,Có,,,AI: «sát hạch lại» ở 108/2026/TT-BCA#D12.K1.d và 8 nút khác
-thi trượt,sát hạch; không đạt,Có,Có,,,AI: «sát hạch» ở 108/2026/TT-BCA#MD và 863 nút khác; «không đạt» ở 108/2026/TT-BCA#D8.K6 và 25 nút khác
-thi rớt,sát hạch; không đạt,Có,Có,,,AI: «sát hạch» ở 108/2026/TT-BCA#MD và 863 nút khác; «không đạt» ở 108/2026/TT-BCA#D8.K6 và 25 nút khác. cách nói ở miền Nam
-người thi,thí sinh,Có,Có,,,AI: «thí sinh» ở 108/2026/TT-BCA#D4.K1.c và 241 nút khác
-học lái xe,đào tạo lái xe,Có,Có,,,AI: «đào tạo lái xe» ở 108/2026/TT-BCA#D6.K5.g và 35 nút khác
-sân thi,sân sát hạch,Có,Có,,,AI: «sân sát hạch» ở 108/2026/TT-BCA#D6.K5.d và 17 nút khác
-trung tâm thi,trung tâm sát hạch,Có,Có,,,AI: «trung tâm sát hạch» ở 108/2026/TT-BCA#D3.K8.a và 65 nút khác
+bằng lái,giấy phép lái xe,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác
+bằng A1,giấy phép lái xe; hạng A1,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng A1» ở 108/2026/TT-BCA#D4.K1.c và 23 nút khác
+bằng A,giấy phép lái xe; hạng A,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng A» ở 108/2026/TT-BCA#PL9.4.g và 2 nút khác
+bằng B1,giấy phép lái xe; hạng B1,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng B1» ở 108/2026/TT-BCA#D4.K1.a và 14 nút khác
+bằng B,giấy phép lái xe; hạng B,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng B» ở 108/2026/TT-BCA#D4.K2.c và 42 nút khác
+bằng C1,giấy phép lái xe; hạng C1,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C1» ở 108/2026/TT-BCA#D4.K1.a và 17 nút khác
+bằng C,giấy phép lái xe; hạng C,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C» ở 108/2026/TT-BCA#D22.K1.b và 4 nút khác
+bằng D1,giấy phép lái xe; hạng D1,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D1» ở 108/2026/TT-BCA#PL3.A.II.3.1.B1.R1 và 4 nút khác
+bằng D2,giấy phép lái xe; hạng D2,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D2» ở 108/2026/TT-BCA#PL12.B1.R7
+bằng D,giấy phép lái xe; hạng D,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D» ở 108/2026/TT-BCA#D18.K9 và 2 nút khác
+bằng BE,giấy phép lái xe; hạng BE,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng BE» ở 108/2026/TT-BCA#D4.K2.d và 10 nút khác
+bằng C1E,giấy phép lái xe; hạng C1E,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng C1E» ở 108/2026/TT-BCA#D4.K2.đ và 7 nút khác
+bằng CE,giấy phép lái xe; hạng CE,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng CE» ở 108/2026/TT-BCA#PL12.B1.R10
+bằng D2E,giấy phép lái xe; hạng D2E,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng D2E» ở 108/2026/TT-BCA#PL12.B1.R11
+bằng DE,giấy phép lái xe; hạng DE,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hạng DE» ở 108/2026/TT-BCA#PL12.B1.R12
+bằng D1E,giấy phép lái xe; D1E,Có,Có,Đúng,,"AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «D1E» ở 108/2026/TT-BCA#D4.K2.d và 15 nút khác. các văn bản chỉ viết D1E trong danh sách hạng, không có «hạng D1E»"
+bằng lái quốc tế,giấy phép lái xe quốc tế,Có,Có,Đúng,,AI: «giấy phép lái xe quốc tế» ở 108/2026/TT-BCA#MD và 29 nút khác
+bằng quốc tế,giấy phép lái xe quốc tế,Có,Có,Đúng,,AI: «giấy phép lái xe quốc tế» ở 108/2026/TT-BCA#MD và 29 nút khác
+xe máy,xe mô tô; xe gắn máy,Có,Có,Đúng,,AI: «xe mô tô» ở 108/2026/TT-BCA#D4.K2.a.P1 và 49 nút khác; «xe gắn máy» ở 168/2024/NĐ-CP#D7 và 19 nút khác
+xe máy chuyên dùng,xe máy chuyên dùng,Có,Có,Đúng,,AI: «xe máy chuyên dùng» ở 168/2024/NĐ-CP#D2.K2.e và 29 nút khác. chặn dòng «xe máy» (cả khi gõ không dấu): xe máy chuyên dùng là loại xe khác
+xe máy điện,xe gắn máy,Không,Không,Đúng,,AI: «xe gắn máy» ở 168/2024/NĐ-CP#D7 và 19 nút khác. AI tắt: kho không có chữ «xe máy điện»; xe này là xe gắn máy hay xe mô tô tùy vận tốc và công suất theo luật ngoài kho
+xe đạp điện,xe đạp máy,Không,Không,Đúng,,AI: «xe đạp máy» ở 168/2024/NĐ-CP#D9 và 10 nút khác. AI tắt: kho không có chữ «xe đạp điện»; cần người am hiểu pháp luật xác nhận là xe đạp máy
+xe điện bốn bánh,xe chở người bốn bánh có gắn động cơ,Không,Có,Đúng,,AI: «xe chở người bốn bánh có gắn động cơ» ở 168/2024/NĐ-CP#D5.K6 và 24 nút khác. xe điện chở khách du lịch
+xe hơi,xe ô tô,Có,Có,Đúng,,AI: «xe ô tô» ở 108/2026/TT-BCA#D4.K1.c và 157 nút khác. Thêm ngày 17/12/2026 sau lượt kiểm tra trước: «xe hơi» có trong câu hỏi thường ngày
+xe khách,xe ô tô chở hành khách,Có,Có,Đúng,,AI: «xe ô tô chở hành khách» ở 168/2024/NĐ-CP#D20 và 4 nút khác
+xe tải,xe ô tô tải,Có,Có,Đúng,,AI: «xe ô tô tải» ở 168/2024/NĐ-CP#D13.K4.b và 3 nút khác
+xe container,xe ô tô đầu kéo; sơ mi rơ moóc,Có,Có,Đúng,,AI: «xe ô tô đầu kéo» ở 168/2024/NĐ-CP#D21.K3.b và 4 nút khác; «sơ mi rơ moóc» ở 168/2024/NĐ-CP#D6.K3.h và 48 nút khác
+tài xế,người điều khiển xe; người lái xe,Có,Có,Đúng,,AI: «người điều khiển xe» ở 108/2026/TT-BCA#PL9.4.h và 107 nút khác; «người lái xe» ở 108/2026/TT-BCA#D4.K1.a và 65 nút khác
+vượt đèn đỏ,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,Đúng,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
+chạy đèn đỏ,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,Đúng,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
+vượt đèn vàng,không chấp hành hiệu lệnh của đèn tín hiệu giao thông,Có,Có,Đúng,,AI: «không chấp hành hiệu lệnh của đèn tín hiệu giao thông» ở 168/2024/NĐ-CP#D6.K9.b và 3 nút khác
+uống rượu bia,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,Đúng,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
+uống rượu,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,Đúng,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
+uống bia,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,Đúng,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
+say rượu,trong máu hoặc hơi thở có nồng độ cồn,Có,Có,Đúng,,AI: «trong máu hoặc hơi thở có nồng độ cồn» ở 168/2024/NĐ-CP#D6.K6.c và 11 nút khác
+chạy quá tốc độ,chạy quá tốc độ quy định,Có,Có,Đúng,,AI: «chạy quá tốc độ quy định» ở 168/2024/NĐ-CP#D6.K3.a và 15 nút khác
+vượt tốc độ,chạy quá tốc độ quy định,Có,Có,Đúng,,AI: «chạy quá tốc độ quy định» ở 168/2024/NĐ-CP#D6.K3.a và 15 nút khác
+nghe điện thoại,sử dụng điện thoại,Có,Có,Đúng,,AI: «sử dụng điện thoại» ở 168/2024/NĐ-CP#D6.K5.h và 2 nút khác
+dùng điện thoại,sử dụng điện thoại,Có,Có,Đúng,,AI: «sử dụng điện thoại» ở 168/2024/NĐ-CP#D6.K5.h và 2 nút khác
+nón bảo hiểm,"mũ bảo hiểm cho người đi mô tô, xe máy",Có,Có,Đúng,,"AI: «mũ bảo hiểm cho người đi mô tô, xe máy» ở 168/2024/NĐ-CP#D7.K2.h và 4 nút khác"
+mũ bảo hiểm,"mũ bảo hiểm cho người đi mô tô, xe máy",Có,Có,Đúng,,"AI: «mũ bảo hiểm cho người đi mô tô, xe máy» ở 168/2024/NĐ-CP#D7.K2.h và 4 nút khác"
+lấn làn,đi không đúng phần đường; làn đường,Có,Có,Đúng,,AI: «đi không đúng phần đường» ở 168/2024/NĐ-CP#D6.K5.b và 4 nút khác; «làn đường» ở 108/2026/TT-BCA#PL3.B.I.2.2.3.P2 và 30 nút khác
+đi sai làn,đi không đúng phần đường; làn đường,Có,Có,Đúng,,AI: «đi không đúng phần đường» ở 168/2024/NĐ-CP#D6.K5.b và 4 nút khác; «làn đường» ở 108/2026/TT-BCA#PL3.B.I.2.2.3.P2 và 30 nút khác
+đậu xe,đỗ xe,Có,Có,Đúng,,AI: «đỗ xe» ở 168/2024/NĐ-CP#D6.K1.b và 32 nút khác
+chở quá người,chở quá số người,Có,Có,Đúng,,AI: «chở quá số người» ở 168/2024/NĐ-CP#D9.K1.o và 3 nút khác
+kẹp ba,chở theo 02 người,Có,Có,Đúng,,AI: «chở theo 02 người» ở 168/2024/NĐ-CP#D7.K2.g
+kẹp 3,chở theo 02 người,Có,Có,Đúng,,AI: «chở theo 02 người» ở 168/2024/NĐ-CP#D7.K2.g
+bấm còi,sử dụng còi,Có,Có,Đúng,,AI: «sử dụng còi» ở 108/2026/TT-BCA#PL3.B.I.4.5.Bai8.B1.R2 và 7 nút khác
+đăng kiểm,kiểm định an toàn kỹ thuật và bảo vệ môi trường,Có,Có,Đúng,,AI: «kiểm định an toàn kỹ thuật và bảo vệ môi trường» ở 108/2026/TT-BCA#PL6.I.5.1.1.12 và 51 nút khác
+camera hành trình,thiết bị ghi nhận hình ảnh người lái xe,Có,Có,Đúng,,AI: «thiết bị ghi nhận hình ảnh người lái xe» ở 168/2024/NĐ-CP#D3.K3.i và 24 nút khác
+hộp đen,thiết bị giám sát hành trình,Có,Có,Đúng,,AI: «thiết bị giám sát hành trình» ở 168/2024/NĐ-CP#D3.K3.i và 26 nút khác
+dây an toàn,dây đai an toàn,Có,Có,Đúng,,AI: «dây đai an toàn» ở 168/2024/NĐ-CP#D3.K3.i và 12 nút khác
+đua xe,đua xe trái phép,Không,Có,Đúng,,AI: «đua xe trái phép» ở 168/2024/NĐ-CP#D35 và 2 nút khác
+cà vẹt,chứng nhận đăng ký xe,Có,Có,Đúng,,AI: «chứng nhận đăng ký xe» ở 168/2024/NĐ-CP#D3.K3.n và 49 nút khác. cách gọi giấy đăng ký xe ở miền Nam
+giấy tờ xe,chứng nhận đăng ký xe,Có,Có,Đúng,,AI: «chứng nhận đăng ký xe» ở 168/2024/NĐ-CP#D3.K3.n và 49 nút khác
+bảo hiểm bắt buộc,bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới,Có,Có,Đúng,,AI: «bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới» ở 168/2024/NĐ-CP#D18.K2.a và 3 nút khác
+tước bằng,tước quyền sử dụng giấy phép lái xe,Có,Có,Đúng,,AI: «tước quyền sử dụng giấy phép lái xe» ở 168/2024/NĐ-CP#D5.K2.P1 và 9 nút khác
+giam bằng,tạm giữ; giấy phép lái xe,Có,Có,Đúng,,AI: «tạm giữ» ở 168/2024/NĐ-CP#D3.K4.b và 13 nút khác; «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác
+giam xe,tạm giữ phương tiện,Có,Có,Đúng,,AI: «tạm giữ phương tiện» ở 168/2024/NĐ-CP#D48 và 4 nút khác
+thu hồi bằng,thu hồi giấy phép lái xe,Có,Có,Đúng,,AI: «thu hồi giấy phép lái xe» ở 108/2026/TT-BCA#D1.K2 và 12 nút khác
+trừ điểm bằng lái,trừ điểm giấy phép lái xe,Có,Có,Đúng,,AI: «trừ điểm giấy phép lái xe» ở 168/2024/NĐ-CP#D1.K1.b và 101 nút khác
+không có bằng,không có giấy phép lái xe,Có,Có,Đúng,,AI: «không có giấy phép lái xe» ở 168/2024/NĐ-CP#D18.K5.a và 3 nút khác
+bằng hết hạn,giấy phép lái xe; hết hạn sử dụng,Có,Có,Đúng,,AI: «giấy phép lái xe» ở 108/2026/TT-BCA#MD và 428 nút khác; «hết hạn sử dụng» ở 168/2024/NĐ-CP#D13.K4.a và 9 nút khác
+đổi bằng,đổi giấy phép lái xe,Có,Có,Đúng,,AI: «đổi giấy phép lái xe» ở 108/2026/TT-BCA#D18.K3 và 45 nút khác
+mất bằng,cấp lại giấy phép lái xe,Có,Có,Đúng,,AI: «cấp lại giấy phép lái xe» ở 108/2026/TT-BCA#D3.K3 và 22 nút khác
+làm lại bằng,cấp lại giấy phép lái xe,Có,Có,Đúng,,AI: «cấp lại giấy phép lái xe» ở 108/2026/TT-BCA#D3.K3 và 22 nút khác
+thi bằng lái,sát hạch lái xe,Có,Có,Đúng,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
+thi bằng,sát hạch lái xe,Có,Có,Đúng,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
+thi lái xe,sát hạch lái xe,Có,Có,Đúng,,AI: «sát hạch lái xe» ở 108/2026/TT-BCA#D3.K8.a và 214 nút khác
+thi lý thuyết,sát hạch lý thuyết,Có,Có,Đúng,,AI: «sát hạch lý thuyết» ở 108/2026/TT-BCA#D4.K1 và 86 nút khác
+thi thực hành,sát hạch thực hành,Có,Có,Đúng,,AI: «sát hạch thực hành» ở 108/2026/TT-BCA#D4.K2 và 48 nút khác
+thi sa hình,sát hạch lái xe trong hình,Có,Có,Đúng,,AI: «sát hạch lái xe trong hình» ở 108/2026/TT-BCA#D5.P1 và 23 nút khác
+thi đường trường,sát hạch lái xe trên đường,Có,Có,Đúng,,AI: «sát hạch lái xe trên đường» ở 108/2026/TT-BCA#D8.K2.b và 10 nút khác
+thi lại,sát hạch lại,Có,Có,Đúng,,AI: «sát hạch lại» ở 108/2026/TT-BCA#D12.K1.d và 8 nút khác
+thi trượt,sát hạch; không đạt,Có,Có,Đúng,,AI: «sát hạch» ở 108/2026/TT-BCA#MD và 863 nút khác; «không đạt» ở 108/2026/TT-BCA#D8.K6 và 25 nút khác
+thi rớt,sát hạch; không đạt,Có,Có,Đúng,,AI: «sát hạch» ở 108/2026/TT-BCA#MD và 863 nút khác; «không đạt» ở 108/2026/TT-BCA#D8.K6 và 25 nút khác. cách nói ở miền Nam
+người thi,thí sinh,Có,Có,Đúng,,AI: «thí sinh» ở 108/2026/TT-BCA#D4.K1.c và 241 nút khác
+học lái xe,đào tạo lái xe,Có,Có,Đúng,,AI: «đào tạo lái xe» ở 108/2026/TT-BCA#D6.K5.g và 35 nút khác
+sân thi,sân sát hạch,Có,Có,Đúng,,AI: «sân sát hạch» ở 108/2026/TT-BCA#D6.K5.d và 17 nút khác
+trung tâm thi,trung tâm sát hạch,Có,Có,Đúng,,AI: «trung tâm sát hạch» ở 108/2026/TT-BCA#D3.K8.a và 65 nút khác
+gộp bằng,tích hợp giấy phép lái xe,Có,Có,Đúng,,AI: «tích hợp giấy phép lái xe» ở 108/2026/TT-BCA#D18.K3 và 7 nút khác. Thêm ngày 17/12/2026 sau lượt đo độ phủ của bước tìm: «gộp bằng» là cách nói thường ngày
+gộp bằng lái,tích hợp giấy phép lái xe,Có,Có,Đúng,,AI: «tích hợp giấy phép lái xe» ở 108/2026/TT-BCA#D18.K3 và 7 nút khác. Thêm ngày 17/12/2026 sau lượt đo độ phủ của bước tìm: «gộp bằng» là cách nói thường ngày

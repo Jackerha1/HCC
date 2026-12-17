@@ -134,6 +134,14 @@ def sha256_file(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+AT_APPROVAL = "tree-at-approval.json"  # the nodes an approved set refers to, as approved: not an act tree
+
+
+def tree_files(folder: Path) -> list[Path]:
+    """The clause trees exported from the knowledge base (tree-<act>.json), one per act, in name order."""
+    return sorted(p for p in Path(folder).glob("tree-*.json") if p.name != AT_APPROVAL)
+
+
 def computed_problem(computed: dict, gold_sha256: str, kb_revision: int) -> str | None:
     """Why a computed file cannot be used with this gold set and knowledge base revision (None when it can)."""
     if not computed:

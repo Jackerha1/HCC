@@ -22,6 +22,8 @@ FAILED = []
 
 import gold_common as common  # noqa: E402
 
+TREES_REVISION = json.loads(common.tree_files(TREES)[0].read_text(encoding="utf-8"))["kb_revision"]
+
 
 def load(name, file):
     spec = importlib.util.spec_from_file_location(name, HERE / file)
@@ -211,6 +213,35 @@ def test_wrong_subject_article_fails():
 def test_missing_required_node_is_incomplete():
     problems = graded(tr=trace(cited=[K7C, K7]))
     check("6 the points clause not cited is incomplete", "incomplete" in categories(problems), str(problems))
+
+
+def test_not_in_force_names_the_provision_asked():
+    """A not-in-force answer quotes the effect sentence and names the provision asked about in an effect note on its node;
+    that provision is never quoted or cited. Naming it satisfies the required node; naming another one does not."""
+    rule = f"{D168}#D53.K1"
+    turn = gold_turn(expected="not_in_force", required_nodes=[K7C, rule], required_facts=[])
+
+    def parts_naming(key):
+        return [
+            part("as_of", "Áp dụng quy định có hiệu lực tại ngày 20/12/2026 (ngày hỏi)."),
+            part("effect_note", "Tại mốc ngày 20/12/2026 (ngày hỏi), quy định phù hợp chưa được áp dụng."),
+            part("effect_note", "Quy định được hỏi: điểm c khoản 7 Điều 7 (chưa được áp dụng tại mốc ngày này).", key),
+            part("quote", "> «1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.»", rule),
+            part("label", "Nguồn: khoản 1 Điều 53 Nghị định 168/2024/NĐ-CP", rule),
+        ]
+
+    named = grader.grade_turn(turn, trace(outcome="not_in_force", cited=[rule], parts=parts_naming(K7C), facts=[]), ALLOWED)
+    check("6 a not-in-force answer naming the provision asked has every required node", "incomplete" not in categories(named), str(named))
+    other = grader.grade_turn(turn, trace(outcome="not_in_force", cited=[rule], parts=parts_naming(K7), facts=[]), ALLOWED)
+    check("6 naming another provision leaves the asked one missing", "incomplete" in categories(other), str(other))
+
+
+def test_open_ended_fact_line_matches_facts_shown():
+    """A fact with no lower end ("dưới 12 tuổi": low null, high 12) printed on its line is the same fact as recorded."""
+    line = part("facts", "Độ tuổi nêu trong quy định: dưới 12 tuổi.", K7C)
+    tr = trace(parts=answer_parts(extra=[line]), facts=[*trace()["facts_shown"], shown(None, 12, "tuổi", K7C, kind="age")])
+    problems = graded(tr=tr)
+    check("8 an open-ended age shown matches its fact line", not [p for p in problems if "lệch nhau" in p["detail"]], str(problems))
 
 
 def test_required_and_forbidden_facts():
@@ -440,13 +471,14 @@ def run_main(argv, traces):
 def test_sealed_mode_prints_no_question_text():
     with tempfile.TemporaryDirectory() as folder, tempfile.TemporaryDirectory() as out:
         path = sealed_file(pathlib.Path(folder))
-        code, output, _made = run_main(["--sealed", str(path), "--out", out, "--trees", str(TREES), "--repeat", "1"], lambda q, n: trace())
+        live = trace(revision=TREES_REVISION)  # the revision the trees were exported from, as the app would report it
+        code, output, _made = run_main(["--sealed", str(path), "--out", out, "--trees", str(TREES), "--repeat", "1"], lambda q, n: live)
         check("16 a sealed run with a wrong question fails", code == 1, output)
         check("16 the screen names the failed id and the error type", "N-001" in output and "wrong_content" in output, output)
         check("16 the screen holds no question or answer text", "BÍ MẬT" not in output and "4.000.000" not in output, output)
         check("16 the detailed results are in --out", any(pathlib.Path(out).glob("results-*.json")))
         code, output, _made = run_main(
-            ["--sealed", str(path), "--out", str(TREES), "--trees", str(TREES), "--repeat", "1"], lambda q, n: trace()
+            ["--sealed", str(path), "--out", str(TREES), "--trees", str(TREES), "--repeat", "1"], lambda q, n: live
         )
         check("16 --out inside the project is refused", code == 2, output)
 

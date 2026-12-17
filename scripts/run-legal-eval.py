@@ -9,7 +9,8 @@ mode); its answer is graded from the trace (GET /v1/legal/traces/<message_id>):
 
 - behaviour: the outcome the expected behaviour takes ("answer" takes answered or quote_only); refusing a question the
   knowledge base answers is a wrong refusal;
-- nodes: every required node cited, every cited node in the turn's allowed set computed by gold-precheck.py (a
+- nodes: every required node cited (in a not-in-force answer, cited or named in an effect note on its node), every
+  cited node in the turn's allowed set computed by gold-precheck.py (a
   near-duplicate of a required node is a wrong subject, another node a wrong source), a merged wording with its amending
   statements;
 - facts: each required (value, unit[, whom]) in facts_shown, or in the pairs read from the claim and quote parts; no
@@ -88,12 +89,14 @@ def _number(value) -> int | float:
 
 
 def _shown(facts_shown: list[dict]) -> list[tuple[tuple, str, str, str]]:
-    """(values, unit, whom, node) of each fact the trace records as shown."""
+    """(values, unit, whom, node) of each fact the trace records as shown. A fact open at its lower end ("dưới 12
+    tuổi": low null) is its upper end alone, as its line prints it."""
     out = []
     for f in facts_shown or []:
-        if f.get("low") is None:
+        if f.get("low") is None and f.get("high") is None:
             continue
-        low, high = _number(f["low"]), _number(f.get("high", f["low"]))
+        high = _number(f["high"] if f.get("high") is not None else f["low"])
+        low = high if f.get("low") is None else _number(f["low"])
         out.append(
             (
                 (low,) if low == high else (low, high),
@@ -160,7 +163,9 @@ def grade_turn(turn: dict, trace: dict | None, computed_turn: dict) -> list[dict
     if outcome not in (*ANSWERED, "not_in_force"):
         return out
     allowed, near = set(computed_turn.get("allowed_computed") or []), set(computed_turn.get("near_duplicates") or [])
-    out += [problem("incomplete", f"thiếu nút bắt buộc {k}") for k in turn.get("required_nodes") or [] if k not in cited]
+    # a not-in-force answer names the provision asked about in an effect note on its node, never quoting or citing it
+    named = {p.get("node_key") for p in parts if p["kind"] == "effect_note"} if outcome == "not_in_force" else set()
+    out += [problem("incomplete", f"thiếu nút bắt buộc {k}") for k in turn.get("required_nodes") or [] if k not in cited and k not in named]
     for key in cited:
         if key not in allowed:
             out.append(problem("wrong_subject" if key in near else "wrong_source", key))

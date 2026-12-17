@@ -497,7 +497,7 @@ def import_review(
     }
     out.write_text(json.dumps(approved, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     snap = precheck.snapshot(questions, trees)
-    out.with_name("tree-at-approval.json").write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    out.with_name(common.AT_APPROVAL).write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return True, set_problems
 
 

@@ -496,7 +496,7 @@ def test_source_stamp_and_computed():
         )
         changed = folder / "trees"
         changed.mkdir()
-        for file in TREES.glob("tree-*.json"):
+        for file in common.tree_files(TREES):
             tree = json.loads(file.read_text(encoding="utf-8"))
             if tree["doc"] == D168:
                 tree["version"]["corrections_sha256"] = "0" * 64
@@ -510,6 +510,18 @@ def test_source_stamp_and_computed():
             code == 1 and "sources_changed" in output and "O-002" in output and "O-001" not in output,
             output,
         )
+
+
+def test_trees_beside_an_approved_set():
+    """The approved set and its tree at approval sit beside the act trees: only the act trees are read as trees."""
+    with tempfile.TemporaryDirectory() as folder:
+        folder = pathlib.Path(folder)
+        for file in common.tree_files(TREES):
+            (folder / file.name).write_bytes(file.read_bytes())
+        (folder / "tree-at-approval.json").write_text(json.dumps({"format": 1, "nodes": {}}), encoding="utf-8")
+        loaded = precheck.Trees.load(folder)
+        same = sorted(loaded.headers) == sorted(trees.headers)
+        check("15 the tree at approval is not read as an act tree", same, str(sorted(loaded.headers)))
 
 
 def test_group_behaviours():
@@ -569,6 +581,7 @@ TESTS = [
     test_allowed_computed,
     test_applies_to,
     test_source_stamp_and_computed,
+    test_trees_beside_an_approved_set,
     test_group_behaviours,
     test_sealed_computed_file,
 ]
