@@ -2,13 +2,13 @@
  "MO-001#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D6.K9.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -18,13 +18,13 @@
  "MO-002#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng.",
     "refs": [
      "168#D6.K11.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D6.K15.c"
     ]
@@ -34,13 +34,13 @@
  "MO-003#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
     "refs": [
      "168#D6.K6.c"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -50,13 +50,13 @@
  "MO-004#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô chạy quá tốc độ quy định trên mức đó bị phạt tiền.",
+    "text": "Người điều khiển xe ô tô chạy quá tốc độ quy định trên 35 km/h bị phạt tiền từ 12.000.000 đồng đến 14.000.000 đồng.",
     "refs": [
      "168#D6.K7.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D6.K16.c"
     ]
@@ -66,13 +66,13 @@
  "MO-005#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chạy quá tốc độ quy định trên mức này bị phạt tiền.",
+    "text": "Người điều khiển xe chạy quá tốc độ quy định trên 20 km/h đến 35 km/h bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
     "refs": [
      "168#D6.K6.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -82,13 +82,13 @@
  "MO-006#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện đang di chuyển trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện đang di chuyển trên đường bộ bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D6.K5.h"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -98,7 +98,7 @@
  "MO-007#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không thắt dây đai an toàn khi điều khiển xe chạy trên đường bị phạt tiền.",
+    "text": "Người điều khiển xe không thắt dây đai an toàn khi điều khiển xe chạy trên đường bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D6.K3.k"
     ]
@@ -108,13 +108,13 @@
  "MO-008#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe quay đầu xe trên đường cao tốc bị phạt tiền, trừ các xe ưu tiên đang đi làm nhiệm vụ khẩn cấp.",
+    "text": "Người điều khiển xe quay đầu xe trên đường cao tốc bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng, trừ các xe ưu tiên đang đi làm nhiệm vụ khẩn cấp.",
     "refs": [
      "168#D6.K11.đ"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D6.K16.d"
     ]
@@ -124,13 +124,13 @@
  "MO-009#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe thực hiện hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe thực hiện hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng.",
     "refs": [
      "168#D6.K12"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 10 tháng đến 12 tháng.",
     "refs": [
      "168#D6.K15.b"
     ]
@@ -140,13 +140,13 @@
  "MO-010#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe đi trên vỉa hè bị phạt tiền, trừ trường hợp điều khiển xe đi qua vỉa hè để vào nhà, cơ quan.",
+    "text": "Người điều khiển xe đi trên vỉa hè bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng, trừ trường hợp điều khiển xe đi qua vỉa hè để vào nhà, cơ quan.",
     "refs": [
      "168#D6.K6.d"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -156,13 +156,13 @@
  "MO-011#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không chấp hành yêu cầu kiểm tra về chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng của người thi hành công vụ bị phạt tiền.",
+    "text": "Người điều khiển xe không chấp hành yêu cầu kiểm tra về chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng của người thi hành công vụ bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng.",
     "refs": [
      "168#D6.K11.d"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D6.K15.c"
     ]
@@ -172,13 +172,13 @@
  "MO-012#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không đủ điều kiện để thu phí theo hình thức điện tử tự động không dừng mà đi vào làn đường dành riêng thu phí theo hình thức này bị phạt tiền.",
+    "text": "Người điều khiển xe không đủ điều kiện để thu phí theo hình thức điện tử tự động không dừng mà đi vào làn đường dành riêng thu phí theo hình thức này bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
     "refs": [
      "168#D6.K4.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D6.K16.a"
     ]
@@ -188,7 +188,7 @@
  "MO-013#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở người ngồi trên xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách bị phạt tiền, trừ các trường hợp chở người bệnh đi cấp cứu hoặc trẻ em dưới tuổi quy định.",
+    "text": "Người điều khiển xe chở người ngồi trên xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách bị phạt tiền từ 400.000 đồng đến 600.000 đồng, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 06 tuổi, áp giải người có hành vi vi phạm pháp luật.",
     "refs": [
      "168#D7.K2.i"
     ]
@@ -198,13 +198,13 @@
  "MO-014#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D7.K7.c"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D7.K13.b"
     ]
@@ -214,13 +214,13 @@
  "MO-015#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D7.K9.d"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D7.K12.c"
     ]
@@ -230,13 +230,13 @@
  "MO-016#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
     "refs": [
      "168#D7.K8.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D7.K13.d"
     ]
@@ -246,13 +246,13 @@
  "MO-017#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe mô tô chở theo từ số người quy định trở lên trên xe bị phạt tiền.",
+    "text": "Người điều khiển xe mô tô chở theo từ 03 người trở lên trên xe bị phạt tiền từ 600.000 đồng đến 800.000 đồng.",
     "refs": [
      "168#D7.K3.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D7.K13.a"
     ]
@@ -262,13 +262,13 @@
  "MO-018#1": {
   "claims": [
    {
-    "text": "Người đang điều khiển xe sử dụng ô, thiết bị âm thanh (trừ thiết bị trợ thính), dùng tay cầm và sử dụng điện thoại bị phạt tiền.",
+    "text": "Người đang điều khiển xe sử dụng ô, thiết bị âm thanh (trừ thiết bị trợ thính), dùng tay cầm và sử dụng điện thoại bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D7.K4.đ"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D7.K13.b"
     ]
@@ -278,13 +278,13 @@
  "MO-019#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe mô tô đi vào đường cao tốc bị phạt tiền, trừ xe phục vụ việc quản lý, bảo trì đường cao tốc.",
+    "text": "Người điều khiển xe mô tô đi vào đường cao tốc bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng, trừ xe phục vụ việc quản lý, bảo trì đường cao tốc.",
     "refs": [
      "168#D7.K7.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D7.K13.c"
     ]
@@ -294,13 +294,13 @@
  "MO-020#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D7.K9.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 10 tháng đến 12 tháng.",
     "refs": [
      "168#D7.K12.b"
     ]
@@ -316,7 +316,7 @@
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D7.K12.c"
     ]
@@ -326,13 +326,13 @@
  "MO-022#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe sử dụng còi, rú ga (nẹt pô) liên tục trong khu đông dân cư bị phạt tiền, trừ các xe ưu tiên đang đi làm nhiệm vụ theo quy định.",
+    "text": "Người điều khiển xe sử dụng còi, rú ga (nẹt pô) liên tục trong khu đông dân cư bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng, trừ các xe ưu tiên đang đi làm nhiệm vụ theo quy định.",
     "refs": [
      "168#D7.K9.k"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 10 tháng đến 12 tháng.",
     "refs": [
      "168#D7.K12.b"
     ]
@@ -342,13 +342,13 @@
  "MO-023#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe mô tô chạy quá tốc độ quy định trên mức này bị phạt tiền.",
+    "text": "Người điều khiển xe mô tô chạy quá tốc độ quy định trên 20 km/h bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
     "refs": [
      "168#D7.K8.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D7.K13.b"
     ]
@@ -358,7 +358,7 @@
  "MO-024#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe đạp dùng tay cầm và sử dụng điện thoại hoặc chở người ngồi trên xe đạp sử dụng ô bị phạt tiền.",
+    "text": "Người điều khiển xe đạp dùng tay cầm và sử dụng điện thoại hoặc chở người ngồi trên xe đạp sử dụng ô bị phạt tiền từ 100.000 đồng đến 200.000 đồng.",
     "refs": [
      "168#D9.K1.h"
     ]
@@ -368,7 +368,7 @@
  "MO-025#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D9.K4.b"
     ]
@@ -378,7 +378,7 @@
  "MO-026#1": {
   "claims": [
    {
-    "text": "Người đi bộ đi qua đường không đúng nơi quy định bị phạt tiền.",
+    "text": "Người đi bộ đi qua đường không đúng nơi quy định bị phạt tiền từ 150.000 đồng đến 250.000 đồng.",
     "refs": [
      "168#D10.K1.a"
     ]
@@ -388,7 +388,7 @@
  "MO-027#1": {
   "claims": [
    {
-    "text": "Người đi bộ đi vào đường cao tốc bị phạt tiền, trừ người phục vụ việc quản lý, bảo trì đường cao tốc.",
+    "text": "Người đi bộ đi vào đường cao tốc bị phạt tiền từ 400.000 đồng đến 600.000 đồng, trừ người phục vụ việc quản lý, bảo trì đường cao tốc.",
     "refs": [
      "168#D10.K2.a"
     ]
@@ -398,7 +398,7 @@
  "MO-028#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D8.K9.a"
     ]
@@ -408,7 +408,7 @@
  "MO-029#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+    "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng.",
     "refs": [
      "168#D18.K5.a"
     ]
@@ -418,7 +418,7 @@
  "MO-030#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền.",
+    "text": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D18.K9.b"
     ]
@@ -428,7 +428,7 @@
  "MO-031#1": {
   "claims": [
    {
-    "text": "Điều khiển xe không gắn biển số đối với loại xe có quy định phải gắn biển số bị phạt tiền.",
+    "text": "Điều khiển xe không gắn biển số đối với loại xe có quy định phải gắn biển số bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D14.K3.a"
     ]
@@ -440,7 +440,7 @@
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D14.K8.b"
     ]
@@ -450,7 +450,7 @@
  "MO-032#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe sử dụng còi không đúng quy chuẩn kỹ thuật cho từng loại xe bị phạt tiền.",
+    "text": "Người điều khiển xe sử dụng còi không đúng quy chuẩn kỹ thuật cho từng loại xe bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
     "refs": [
      "168#D14.K2.đ"
     ]
@@ -466,7 +466,7 @@
  "MO-033#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe máy chuyên dùng không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe máy chuyên dùng không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng.",
     "refs": [
      "168#D8.K7.c"
     ]
@@ -476,7 +476,7 @@
  "MO-034#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá mức quy định bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở bị phạt tiền từ 100.000 đồng đến 200.000 đồng.",
     "refs": [
      "168#D9.K1.p"
     ]
@@ -486,13 +486,13 @@
  "MO-035#2": {
   "claims": [
    {
-    "text": "Người đang điều khiển xe sử dụng ô, thiết bị âm thanh (trừ thiết bị trợ thính), dùng tay cầm và sử dụng điện thoại bị phạt tiền.",
+    "text": "Người đang điều khiển xe sử dụng ô, thiết bị âm thanh (trừ thiết bị trợ thính), dùng tay cầm và sử dụng điện thoại bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D7.K4.đ"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D7.K13.b"
     ]
@@ -502,7 +502,7 @@
  "MO-036#2": {
   "claims": [
    {
-    "text": "Người đi bộ không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông bị phạt tiền.",
+    "text": "Người đi bộ không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông bị phạt tiền từ 150.000 đồng đến 250.000 đồng.",
     "refs": [
      "168#D10.K1.c"
     ]
@@ -512,13 +512,13 @@
  "MO-037#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô đi ngược chiều của đường một chiều, đi ngược chiều trên đường có biển cấm đi ngược chiều bị phạt tiền, trừ các trường hợp xe ưu tiên đang đi làm nhiệm vụ khẩn cấp theo quy định.",
+    "text": "Người điều khiển xe ô tô đi ngược chiều của đường một chiều, đi ngược chiều trên đường có biển cấm đi ngược chiều bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng, trừ các trường hợp xe ưu tiên đang đi làm nhiệm vụ khẩn cấp theo quy định.",
     "refs": [
      "168#D6.K9.d"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -528,7 +528,7 @@
  "MO-038#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe chạy quá tốc độ quy định trong khoảng này bị phạt tiền.",
+    "text": "Người điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D7.K4.a"
     ]
@@ -538,7 +538,7 @@
  "MO-039#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe đạp máy không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi tham gia giao thông trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe đạp máy không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi tham gia giao thông trên đường bộ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D9.K4.d"
     ]
@@ -548,7 +548,7 @@
  "MO-040#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe đạp lạng lách, đánh võng hoặc đuổi nhau trên đường bị phạt tiền.",
+    "text": "Người điều khiển xe đạp lạng lách, đánh võng hoặc đuổi nhau trên đường bị phạt tiền từ 300.000 đồng đến 400.000 đồng.",
     "refs": [
      "168#D9.K3.a"
     ]
@@ -558,7 +558,7 @@
  "MO-041#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi điều khiển xe tham gia giao thông trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi điều khiển xe tham gia giao thông trên đường bộ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D7.K2.h"
     ]
@@ -568,7 +568,7 @@
  "MO-042#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở theo người trên xe bị phạt tiền, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới tuổi quy định, người già yếu hoặc người khuyết tật, áp giải người có hành vi vi phạm pháp luật.",
+    "text": "Người điều khiển xe chở theo 02 người trên xe bị phạt tiền từ 400.000 đồng đến 600.000 đồng, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật, áp giải người có hành vi vi phạm pháp luật.",
     "refs": [
      "168#D7.K2.g"
     ]
@@ -578,7 +578,7 @@
  "MO-043#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô có giấy phép lái xe nhưng đã hết hạn sử dụng dưới mức này bị phạt tiền.",
+    "text": "Người điều khiển xe ô tô có giấy phép lái xe nhưng đã hết hạn sử dụng dưới 01 năm bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D18.K8.a"
     ]
@@ -588,7 +588,7 @@
  "MO-044#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+    "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng.",
     "refs": [
      "168#D18.K5.a"
     ]
@@ -598,13 +598,13 @@
  "MO-045#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá mức này bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D6.K9.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D6.K16.d"
     ]
@@ -614,7 +614,7 @@
  "MO-046#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chuyển hướng không có tín hiệu báo hướng rẽ hoặc không quan sát, không giảm tốc độ, không bảo đảm khoảng cách an toàn với xe phía sau bị phạt tiền, trừ trường hợp điều khiển xe đi theo hướng cong của đoạn đường.",
+    "text": "Người điều khiển xe chuyển hướng không có tín hiệu báo hướng rẽ hoặc không quan sát, không giảm tốc độ, không bảo đảm khoảng cách an toàn với xe phía sau bị phạt tiền từ 600.000 đồng đến 800.000 đồng, trừ trường hợp điều khiển xe đi theo hướng cong của đoạn đường.",
     "refs": [
      "168#D7.K3.a"
     ]
@@ -624,7 +624,7 @@
  "MO-047#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe đỗ, để xe ở lòng đường, vỉa hè trái phép bị phạt tiền.",
+    "text": "Người điều khiển xe đỗ, để xe ở lòng đường, vỉa hè trái phép bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D7.K2.d"
     ]
@@ -634,7 +634,7 @@
  "MO-048#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không sử dụng hoặc sử dụng không đủ đèn chiếu sáng trong thời gian quy định từ ngày hôm trước đến ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn bị phạt tiền.",
+    "text": "Người điều khiển xe không sử dụng hoặc sử dụng không đủ đèn chiếu sáng trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D6.K3.g"
     ]
@@ -644,13 +644,13 @@
  "MO-049#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe đi vào khu vực cấm, đường có biển báo hiệu có nội dung cấm đi vào đối với loại phương tiện đang điều khiển hoặc có quy định cấm của cấp có thẩm quyền bị phạt tiền, trừ các trường hợp được loại trừ theo quy định.",
+    "text": "Người điều khiển xe đi vào khu vực cấm, đường có biển báo hiệu có nội dung cấm đi vào đối với loại phương tiện đang điều khiển hoặc có quy định cấm của cấp có thẩm quyền bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng, trừ các trường hợp được loại trừ theo quy định.",
     "refs": [
      "168#D7.K6.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D7.K13.a"
     ]
@@ -660,13 +660,13 @@
  "MO-050#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe dừng xe, đỗ xe trên cầu bị phạt tiền, trừ trường hợp tổ chức giao thông cho phép.",
+    "text": "Người điều khiển xe dừng xe, đỗ xe trên cầu bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng, trừ trường hợp tổ chức giao thông cho phép.",
     "refs": [
      "168#D6.K4.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D6.K16.a"
     ]
@@ -676,7 +676,7 @@
  "MO-051#1": {
   "claims": [
    {
-    "text": "Người đi bộ đu, bám vào phương tiện giao thông đang chạy bị phạt tiền.",
+    "text": "Người đi bộ đu, bám vào phương tiện giao thông đang chạy bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D10.K2.c"
     ]
@@ -686,13 +686,13 @@
  "MO-052#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe thực hiện hành vi vi phạm gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay bị phạt tiền.",
+    "text": "Người điều khiển xe thực hiện hành vi vi phạm gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay bị phạt tiền từ 16.000.000 đồng đến 18.000.000 đồng.",
     "refs": [
      "168#D6.K8"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D6.K16.c"
     ]
@@ -702,13 +702,13 @@
  "MO-053#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay bị phạt tiền.",
+    "text": "Người điều khiển xe gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D7.K9.c"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D7.K13.c"
     ]
@@ -718,13 +718,13 @@
  "MO-054#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền từ 10.000.000 đồng đến 14.000.000 đồng.",
     "refs": [
      "168#D7.K10.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D7.K13.d"
     ]
@@ -734,13 +734,13 @@
  "MO-055#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô vi phạm quy định tại một trong các điểm, khoản sau của Điều này mà gây tai nạn giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe ô tô vi phạm quy định tại một trong các điểm, khoản sau của Điều này mà gây tai nạn giao thông bị phạt tiền từ 20.000.000 đồng đến 22.000.000 đồng.",
     "refs": [
      "168#D6.K10.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D6.K16.d"
     ]
@@ -756,13 +756,13 @@
     ]
    },
    {
-    "text": "Người điều khiển xe thực hiện hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe thực hiện hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng.",
     "refs": [
      "168#D6.K12"
     ]
    },
    {
-    "text": "Người tái phạm hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Người tái phạm hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D6.K15.c"
     ]
@@ -772,13 +772,13 @@
  "MO-057#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe thực hiện hành vi lạng lách, đánh võng mà gây tai nạn giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe thực hiện hành vi lạng lách, đánh võng mà gây tai nạn giao thông bị phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng.",
     "refs": [
      "168#D6.K13"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D6.K15.c"
     ]
@@ -794,13 +794,13 @@
     ]
    },
    {
-    "text": "Hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền.",
+    "text": "Hành vi điều khiển xe lạng lách, đánh võng trên đường bộ bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D7.K9.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe.",
+    "text": "Hành vi này còn bị tước quyền sử dụng giấy phép lái xe từ 22 tháng đến 24 tháng.",
     "refs": [
      "168#D7.K12.c"
     ]
@@ -810,7 +810,7 @@
  "MO-059#1": {
   "claims": [
    {
-    "text": "Chủ xe tự ý thay đổi nhãn hiệu, màu sơn của xe không đúng với chứng nhận đăng ký xe bị phạt tiền.",
+    "text": "Chủ xe là cá nhân tự ý thay đổi nhãn hiệu, màu sơn của xe không đúng với chứng nhận đăng ký xe bị phạt tiền từ 200.000 đồng đến 300.000 đồng.",
     "refs": [
      "168#D32.K1.a"
     ]
@@ -826,7 +826,7 @@
  "MO-060#1": {
   "claims": [
    {
-    "text": "Tổ chức là chủ xe đưa xe cơ giới không có tem kiểm định an toàn kỹ thuật và bảo vệ môi trường (đối với loại xe có quy định phải kiểm định) hoặc có nhưng đã hết hiệu lực từ mức này trở lên tham gia giao thông bị phạt tiền.",
+    "text": "Tổ chức là chủ xe đưa xe cơ giới không có tem kiểm định an toàn kỹ thuật và bảo vệ môi trường (đối với loại xe có quy định phải kiểm định) hoặc có nhưng đã hết hiệu lực từ 01 tháng trở lên tham gia giao thông bị phạt tiền từ 20.000.000 đồng đến 24.000.000 đồng.",
     "refs": [
      "168#D32.K11.a"
     ]
@@ -836,7 +836,7 @@
  "MO-061#1": {
   "claims": [
    {
-    "text": "Cá nhân là chủ xe mô tô, xe gắn máy giao xe hoặc để cho người không đủ điều kiện điều khiển xe tham gia giao thông bị phạt tiền.",
+    "text": "Cá nhân là chủ xe mô tô, xe gắn máy giao xe hoặc để cho người không đủ điều kiện điều khiển xe tham gia giao thông bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D32.K10"
     ]
@@ -846,7 +846,7 @@
  "MO-063#1": {
   "claims": [
    {
-    "text": "Cá nhân không làm thủ tục cấp chứng nhận đăng ký xe, biển số xe trong trường hợp thay đổi chủ xe theo quy định bị phạt tiền.",
+    "text": "Cá nhân không làm thủ tục cấp chứng nhận đăng ký xe, biển số xe trong trường hợp thay đổi chủ xe theo quy định bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D32.K7.h"
     ]
@@ -856,7 +856,7 @@
  "MO-064#1": {
   "claims": [
    {
-    "text": "Tổ chức thực hiện hành vi tổ chức tuyển sinh, đào tạo lái xe mà không có giấy phép đào tạo lái xe bị phạt tiền.",
+    "text": "Tổ chức thực hiện hành vi tổ chức tuyển sinh, đào tạo lái xe mà không có giấy phép đào tạo lái xe bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng.",
     "refs": [
      "168#D39.K6"
     ]
@@ -872,13 +872,13 @@
     ]
    },
    {
-    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D6.K9.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -888,7 +888,7 @@
  "MO-066#1": {
   "claims": [
    {
-    "text": "Người dự sát hạch mang điện thoại di động vào phòng sát hạch lý thuyết bị phạt tiền.",
+    "text": "Người dự sát hạch mang điện thoại di động vào phòng sát hạch lý thuyết bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D39.K3.k"
     ]
@@ -898,7 +898,7 @@
  "MO-067#1": {
   "claims": [
    {
-    "text": "Cá nhân sử dụng các giấy tờ, tài liệu không đúng sự thật để được sát hạch cấp mới giấy phép lái xe mà chưa đến mức bị truy cứu trách nhiệm hình sự bị phạt tiền.",
+    "text": "Cá nhân sử dụng các giấy tờ, tài liệu không đúng sự thật để được sát hạch cấp mới giấy phép lái xe mà chưa đến mức bị truy cứu trách nhiệm hình sự bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D39.K3.i"
     ]
@@ -914,13 +914,13 @@
  "MO-068#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không có thiết bị có chức năng cảnh báo, chống bỏ quên trẻ em trên xe bị phạt tiền.",
+    "text": "Người điều khiển xe không có thiết bị có chức năng cảnh báo, chống bỏ quên trẻ em trên xe bị phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng.",
     "refs": [
      "168#D27.K3.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D27.K4"
     ]
@@ -930,13 +930,13 @@
  "MO-069#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô chở hành khách bị phạt tiền trên mỗi người vượt quá quy định được phép chở của phương tiện nhưng tổng mức phạt tiền tối đa không vượt quá mức quy định.",
+    "text": "Người điều khiển xe ô tô chở hành khách chạy tuyến có cự ly lớn hơn 300 km chở quá số người quy định được phép chở của phương tiện bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng trên mỗi người vượt quá quy định được phép chở của phương tiện nhưng tổng mức phạt tiền tối đa không vượt quá 75.000.000 đồng.",
     "refs": [
      "168#D20.K4"
     ]
    },
    {
-    "text": "Chở vượt trên số người quy định được phép chở của phương tiện còn bị trừ điểm giấy phép lái xe.",
+    "text": "Chở vượt trên 50% đến 100% số người quy định được phép chở của phương tiện bị trừ điểm giấy phép lái xe 04 điểm; chở vượt trên 100% số người quy định được phép chở của phương tiện bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D20.K10.b",
      "168#D20.K10.d"
@@ -947,7 +947,7 @@
  "MO-069#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở vượt trên số người quy định được phép chở của phương tiện ở mức này bị trừ điểm giấy phép lái xe.",
+    "text": "Người điều khiển xe chở vượt trên 100% số người quy định được phép chở của phương tiện bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D20.K10.d"
     ]
@@ -957,13 +957,13 @@
  "MO-070#1": {
   "claims": [
    {
-    "text": "Đăng kiểm viên đưa ra các yêu cầu trái quy định về trình tự, thủ tục đăng kiểm đối với cá nhân, tổ chức bị phạt tiền.",
+    "text": "Đăng kiểm viên đưa ra các yêu cầu trái quy định về trình tự, thủ tục đăng kiểm đối với cá nhân, tổ chức bị phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D40.K1.c"
     ]
    },
    {
-    "text": "Hành vi này còn bị tước quyền sử dụng chứng chỉ đăng kiểm viên.",
+    "text": "Hành vi này còn bị tước quyền sử dụng chứng chỉ đăng kiểm viên từ 01 tháng đến 03 tháng.",
     "refs": [
      "168#D40.K6.a"
     ]
@@ -973,13 +973,13 @@
  "MO-071#1": {
   "claims": [
    {
-    "text": "Cơ sở đào tạo lái xe sử dụng xe tập lái không gắn biển xe tập lái trên xe theo quy định bị phạt tiền.",
+    "text": "Cơ sở đào tạo lái xe sử dụng xe tập lái không gắn biển xe tập lái trên xe theo quy định bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D39.K3.b"
     ]
    },
    {
-    "text": "Cơ sở đào tạo lái xe thực hiện hành vi này còn bị đình chỉ tuyển sinh.",
+    "text": "Cơ sở đào tạo lái xe thực hiện hành vi này còn bị đình chỉ tuyển sinh từ 01 tháng đến 03 tháng.",
     "refs": [
      "168#D39.K9.a"
     ]
@@ -989,13 +989,13 @@
  "MO-072#1": {
   "claims": [
    {
-    "text": "Trưởng đồn Công an có quyền phạt tiền đến mức quy định.",
+    "text": "Trưởng đồn Công an có quyền phạt tiền đến 22.500.000 đồng.",
     "refs": [
      "238#D14.Q1.D43.K3.b"
     ]
    },
    {
-    "text": "Trưởng đồn Công an có quyền tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức quy định.",
+    "text": "Trưởng đồn Công an có quyền tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 45.000.000 đồng.",
     "refs": [
      "238#D14.Q1.D43.K3.d"
     ]
@@ -1005,7 +1005,7 @@
  "MO-073#1": {
   "claims": [
    {
-    "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh có quyền phạt tiền đến mức quy định.",
+    "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh có quyền phạt tiền đến 75.000.000 đồng.",
     "refs": [
      "238#D13.Q1.D42.K2.b"
     ]
@@ -1015,7 +1015,7 @@
  "MO-074#1": {
   "claims": [
    {
-    "text": "Giám đốc Khu Quản lý đường bộ thuộc Cục Đường bộ Việt Nam có quyền phạt tiền đến mức quy định.",
+    "text": "Giám đốc Khu Quản lý đường bộ thuộc Cục Đường bộ Việt Nam có quyền phạt tiền đến 37.500.000 đồng.",
     "refs": [
      "238#D15.Q1.D44.K1.b"
     ]
@@ -1031,7 +1031,7 @@
     ]
    },
    {
-    "text": "Trong trường hợp phạt tiền, thẩm quyền xử phạt tổ chức gấp đôi thẩm quyền xử phạt cá nhân.",
+    "text": "Trong trường hợp phạt tiền, thẩm quyền xử phạt tổ chức gấp 02 lần thẩm quyền xử phạt cá nhân.",
     "refs": [
      "168#D45.K2"
     ]
@@ -1083,13 +1083,13 @@
     ]
    },
    {
-    "text": "Chủ phương tiện đưa phương tiện gắn biển số không đúng với chứng nhận đăng ký xe tham gia giao thông bị phạt tiền.",
+    "text": "Chủ phương tiện đưa phương tiện gắn biển số không đúng với chứng nhận đăng ký xe tham gia giao thông bị phạt tiền từ 20.000.000 đồng đến 26.000.000 đồng đối với cá nhân, từ 40.000.000 đồng đến 52.000.000 đồng đối với tổ chức.",
     "refs": [
      "168#D32.K13.d"
     ]
    },
    {
-    "text": "Chủ phương tiện là người trực tiếp điều khiển phương tiện còn bị trừ điểm giấy phép lái xe.",
+    "text": "Chủ phương tiện là người trực tiếp điều khiển phương tiện còn bị trừ điểm giấy phép lái xe 10 điểm.",
     "refs": [
      "168#D32.K21.g"
     ]
@@ -1115,7 +1115,7 @@
  "MO-080#1": {
   "claims": [
    {
-    "text": "Khi đủ thời hạn kể từ ngày bị trừ điểm giấy phép lái xe gần nhất, dữ liệu điểm giấy phép lái xe sẽ được tự động phục hồi đủ điểm, gồm cả giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng.",
+    "text": "Khi đủ thời hạn 12 tháng kể từ ngày bị trừ điểm giấy phép lái xe gần nhất, dữ liệu điểm giấy phép lái xe sẽ được tự động phục hồi đủ 12 điểm, gồm cả giấy phép lái xe đang trong thời hạn bị tước quyền sử dụng.",
     "refs": [
      "168#D51.K2.a"
     ]
@@ -1125,7 +1125,7 @@
  "MO-080#2": {
   "claims": [
    {
-    "text": "Sau khi người có giấy phép lái xe bị trừ hết điểm tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ và đạt yêu cầu, dữ liệu điểm giấy phép lái xe sẽ được phục hồi đủ điểm.",
+    "text": "Sau khi người có giấy phép lái xe bị trừ hết điểm tham gia kiểm tra nội dung kiến thức pháp luật về trật tự, an toàn giao thông đường bộ và đạt yêu cầu, dữ liệu điểm giấy phép lái xe sẽ được phục hồi đủ 12 điểm.",
     "refs": [
      "168#D51.K3.a"
     ]
@@ -1195,13 +1195,13 @@
  "MO-087#1": {
   "claims": [
    {
-    "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền.",
+    "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền từ 5.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "238#D11.K1.Q1.K9a.b"
     ]
    },
    {
-    "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với xe ô tô kinh doanh vận tải hành khách dưới số chỗ quy định, xe ô tô kinh doanh vận tải hàng hóa (trừ xe ô tô đầu kéo), xe vận tải nội bộ có hiệu lực thi hành từ ngày quy định.",
+    "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với xe ô tô kinh doanh vận tải hành khách dưới 08 chỗ (không kể chỗ của người lái xe), xe ô tô kinh doanh vận tải hàng hóa (trừ xe ô tô đầu kéo), xe vận tải nội bộ có hiệu lực thi hành từ ngày 01 tháng 01 năm 2028.",
     "refs": [
      "238#D18.Q1.K3"
     ]
@@ -1211,7 +1211,7 @@
  "MO-088#1": {
   "claims": [
    {
-    "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định hoặc làm sai lệch dữ liệu của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền.",
+    "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định hoặc làm sai lệch dữ liệu của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền từ 5.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "238#D11.K1.Q1.K9a.b"
     ]
@@ -1227,13 +1227,13 @@
  "MO-090#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô kinh doanh vận tải hành khách từ số chỗ quy định trở lên không lắp thiết bị ghi nhận hình ảnh khoang chở khách hoặc có lắp nhưng không có tác dụng trong quá trình xe tham gia giao thông theo quy định hoặc làm sai lệch dữ liệu của thiết bị ghi nhận hình ảnh khoang chở khách lắp trên xe ô tô bị phạt tiền.",
+    "text": "Người điều khiển xe ô tô kinh doanh vận tải hành khách từ 08 chỗ trở lên (không kể chỗ của người lái xe) không lắp thiết bị ghi nhận hình ảnh khoang chở khách hoặc có lắp nhưng không có tác dụng trong quá trình xe tham gia giao thông theo quy định hoặc làm sai lệch dữ liệu của thiết bị ghi nhận hình ảnh khoang chở khách lắp trên xe ô tô bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng.",
     "refs": [
      "238#D7.K1.d.Q1.n"
     ]
    },
    {
-    "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực thi hành từ ngày quy định và theo quy định của pháp luật có liên quan.",
+    "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh khoang chở khách có hiệu lực thi hành từ ngày 01 tháng 01 năm 2029 và theo quy định của pháp luật về thiết bị ghi nhận hình ảnh khoang chở khách trên phương tiện giao thông đường bộ.",
     "refs": [
      "238#D18.Q1.K4"
     ]
@@ -1253,7 +1253,7 @@
  "MO-093#1": {
   "claims": [
    {
-    "text": "Chủ phương tiện đưa phương tiện không có giấy chứng nhận kiểm định khí thải xe mô tô, xe gắn máy hoặc có nhưng đã hết hạn sử dụng bị phạt tiền.",
+    "text": "Chủ phương tiện đưa phương tiện không có giấy chứng nhận kiểm định khí thải xe mô tô, xe gắn máy hoặc có nhưng đã hết hạn sử dụng bị phạt tiền từ 200.000 đồng đến 300.000 đồng đối với cá nhân, từ 400.000 đồng đến 600.000 đồng đối với tổ chức.",
     "refs": [
      "168#D32.K1.b"
     ]
@@ -1269,7 +1269,7 @@
  "MO-095#1": {
   "claims": [
    {
-    "text": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ là một năm.",
+    "text": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ là 01 năm.",
     "refs": [
      "168#D4.K1"
     ]
@@ -1322,7 +1322,7 @@
  "MO-100#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe ô tô chở trẻ em dưới tuổi và chiều cao quy định trên xe mà không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định bị phạt cảnh cáo, trừ xe ô tô kinh doanh vận tải hành khách.",
+    "text": "Người điều khiển xe ô tô chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe mà không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định bị phạt cảnh cáo, trừ xe ô tô kinh doanh vận tải hành khách.",
     "refs": [
      "238#D2.K1.Q1.K1a"
     ]
@@ -1332,13 +1332,13 @@
  "MO-101#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá mức này vẫn bị phạt tiền.",
+    "text": "Người điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở vẫn bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
     "refs": [
      "168#D7.K6.a"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D7.K13.b"
     ]
@@ -1348,13 +1348,13 @@
  "MO-102#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền.",
+    "text": "Người điều khiển xe không chấp hành hiệu lệnh của đèn tín hiệu giao thông bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D6.K9.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 04 điểm.",
     "refs": [
      "168#D6.K16.b"
     ]
@@ -1364,7 +1364,7 @@
  "MO-103#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chạy quá tốc độ quy định ở mức này bị phạt tiền.",
+    "text": "Người điều khiển xe chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D7.K2.b"
     ]
@@ -1374,7 +1374,7 @@
  "MO-104#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi điều khiển xe tham gia giao thông trên đường bộ bị phạt tiền.",
+    "text": "Người điều khiển xe không đội mũ bảo hiểm hoặc đội mũ bảo hiểm không cài quai đúng quy cách khi điều khiển xe tham gia giao thông trên đường bộ bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D7.K2.h"
     ]
@@ -1384,7 +1384,7 @@
  "MO-105#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở trẻ em dưới tuổi và chiều cao quy định trên xe ô tô ngồi cùng hàng ghế với người lái xe (trừ loại xe ô tô chỉ có một hàng ghế) hoặc không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định bị phạt tiền.",
+    "text": "Người điều khiển xe chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô ngồi cùng hàng ghế với người lái xe (trừ loại xe ô tô chỉ có một hàng ghế) hoặc không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng.",
     "refs": [
      "168#D6.K3.m"
     ]
@@ -1394,7 +1394,7 @@
  "MO-106#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở trẻ em dưới tuổi và chiều cao quy định trên xe ô tô ngồi cùng hàng ghế với người lái xe bị phạt tiền, trừ xe ô tô chỉ có một hàng ghế.",
+    "text": "Người điều khiển xe chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô ngồi cùng hàng ghế với người lái xe bị phạt tiền từ 800.000 đồng đến 1.000.000 đồng, trừ xe ô tô chỉ có một hàng ghế.",
     "refs": [
      "238#D2.K2.Q1.m"
     ]
@@ -1404,13 +1404,13 @@
  "MO-107#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe gắn biển số không rõ chữ, số hoặc sử dụng chất liệu khác sơn, dán lên chữ, số của biển số xe bị phạt tiền.",
+    "text": "Người điều khiển xe gắn biển số không rõ chữ, số hoặc sử dụng chất liệu khác sơn, dán lên chữ, số của biển số xe bị phạt tiền từ 20.000.000 đồng đến 26.000.000 đồng.",
     "refs": [
      "168#D13.K8.b"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D13.K13.b"
     ]
@@ -1426,7 +1426,7 @@
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D13.K13.b"
     ]
@@ -1436,7 +1436,7 @@
  "MO-109#1": {
   "claims": [
    {
-    "text": "Người từ đủ tuổi quy định đến dưới tuổi quy định điều khiển xe mô tô có dung tích xi-lanh từ mức quy định trở lên bị phạt tiền.",
+    "text": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô có dung tích xi-lanh từ 50 cm3 trở lên hoặc có công suất động cơ điện từ 04 kW trở lên bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "168#D18.K4.a"
     ]
@@ -1446,7 +1446,7 @@
  "MO-110#1": {
   "claims": [
    {
-    "text": "Người từ đủ tuổi quy định đến dưới tuổi quy định điều khiển xe mô tô và các loại xe tương tự xe mô tô bị phạt tiền.",
+    "text": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô và các loại xe tương tự xe mô tô bị phạt tiền từ 400.000 đồng đến 600.000 đồng.",
     "refs": [
      "238#D6.Q1.a"
     ]
@@ -1456,7 +1456,7 @@
  "MO-111#1": {
   "claims": [
    {
-    "text": "Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền phạt tiền đến mức quy định.",
+    "text": "Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền phạt tiền đến 500.000 đồng.",
     "refs": [
      "168#D43.K1.b"
     ]
@@ -1466,7 +1466,7 @@
  "MO-112#1": {
   "claims": [
    {
-    "text": "Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền phạt tiền đến mức quy định.",
+    "text": "Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền phạt tiền đến 7.500.000 đồng.",
     "refs": [
      "238#D14.Q1.D43.K1.b"
     ]
@@ -1476,7 +1476,7 @@
  "MO-113#1": {
   "claims": [
    {
-    "text": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt tiền đến mức quy định.",
+    "text": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt tiền đến 5.000.000 đồng.",
     "refs": [
      "168#D42.K1.b"
     ]
@@ -1486,7 +1486,7 @@
  "MO-114#1": {
   "claims": [
    {
-    "text": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt tiền đến mức quy định.",
+    "text": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt tiền đến 37.500.000 đồng.",
     "refs": [
      "238#D13.Q1.D42.K1.b"
     ]
@@ -1536,13 +1536,13 @@
  "MO-119#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe để người đu bám ở cửa xe, bên ngoài thành xe khi xe đang chạy hoặc chở người trên nóc xe bị phạt tiền.",
+    "text": "Người điều khiển xe để người đu bám ở cửa xe, bên ngoài thành xe khi xe đang chạy hoặc chở người trên nóc xe bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D6.K5.p"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D6.K16.c"
     ]
@@ -1552,14 +1552,14 @@
  "MO-120#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe để người nằm, ngồi, đu bám bên ngoài xe khi xe đang chạy hoặc chở người trên thùng xe trái quy định bị phạt tiền.",
+    "text": "Người điều khiển xe để người nằm, ngồi, đu bám bên ngoài xe khi xe đang chạy hoặc chở người trên thùng xe trái quy định bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D6.K5.p",
      "238#D19.K10"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 06 điểm.",
     "refs": [
      "168#D6.K16.c"
     ]
@@ -1569,13 +1569,13 @@
  "MO-121#1": {
   "claims": [
    {
-    "text": "Trung tâm sát hạch lái xe không có hệ thống âm thanh thông báo công khai lỗi vi phạm của thí sinh sát hạch lái xe trong hình theo quy định bị phạt tiền.",
+    "text": "Trung tâm sát hạch lái xe không có hệ thống âm thanh thông báo công khai lỗi vi phạm của thí sinh sát hạch lái xe trong hình theo quy định bị phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng.",
     "refs": [
      "168#D39.K4.i"
     ]
    },
    {
-    "text": "Trung tâm sát hạch lái xe thực hiện hành vi này còn bị tước quyền sử dụng giấy phép sát hạch.",
+    "text": "Trung tâm sát hạch lái xe thực hiện hành vi này còn bị tước quyền sử dụng giấy phép sát hạch từ 01 tháng đến 03 tháng.",
     "refs": [
      "168#D39.K9.c"
     ]
@@ -1585,7 +1585,7 @@
  "MO-122#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe máy chuyên dùng gắn biển số không đúng với chứng nhận đăng ký xe hoặc gắn biển số không do cơ quan có thẩm quyền cấp bị phạt tiền.",
+    "text": "Người điều khiển xe máy chuyên dùng gắn biển số không đúng với chứng nhận đăng ký xe hoặc gắn biển số không do cơ quan có thẩm quyền cấp bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng.",
     "refs": [
      "168#D16.K2.d"
     ]
@@ -1601,13 +1601,13 @@
  "MO-123#1": {
   "claims": [
    {
-    "text": "Trung tâm sát hạch lái xe tự ý thay đổi phần mềm sát hạch khi chưa được sự chấp thuận của cơ quan quản lý nhà nước có thẩm quyền bị phạt tiền.",
+    "text": "Trung tâm sát hạch lái xe tự ý thay đổi phần mềm sát hạch khi chưa được sự chấp thuận của cơ quan quản lý nhà nước có thẩm quyền bị phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng.",
     "refs": [
      "168#D39.K7.a"
     ]
    },
    {
-    "text": "Trung tâm sát hạch lái xe thực hiện hành vi này còn bị tước quyền sử dụng giấy phép sát hạch.",
+    "text": "Trung tâm sát hạch lái xe thực hiện hành vi này còn bị tước quyền sử dụng giấy phép sát hạch từ 02 tháng đến 04 tháng.",
     "refs": [
      "168#D39.K9.d"
     ]
@@ -1617,7 +1617,7 @@
  "MO-124#1": {
   "claims": [
    {
-    "text": "Cơ sở thử nghiệm, chứng nhận xe cơ giới lưu trữ hồ sơ, tài liệu, dữ liệu chứng nhận không đúng quy định bị phạt tiền.",
+    "text": "Cơ sở thử nghiệm, chứng nhận xe cơ giới lưu trữ hồ sơ, tài liệu, dữ liệu chứng nhận không đúng quy định bị phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
     "refs": [
      "168#D40.K3.e"
     ]
@@ -1627,7 +1627,7 @@
  "MO-125#1": {
   "claims": [
    {
-    "text": "Người đạt kết quả kỳ sát hạch lái xe được Cục Cảnh sát giao thông cấp giấy phép lái xe điện tử và tích hợp vào hệ thống dữ liệu điện tử trong thời hạn quy định kể từ thời điểm kết thúc kỳ sát hạch lái xe.",
+    "text": "Người đạt kết quả kỳ sát hạch lái xe được Cục Cảnh sát giao thông cấp giấy phép lái xe điện tử và tích hợp vào hệ thống dữ liệu điện tử trong thời hạn 02 giờ kể từ thời điểm kết thúc kỳ sát hạch lái xe.",
     "refs": [
      "108#D19.K1"
     ]
@@ -1637,7 +1637,7 @@
  "MO-125#2": {
   "claims": [
    {
-    "text": "Trường hợp người dân có nhu cầu cấp giấy phép lái xe bằng vật liệu PET, giấy phép lái xe được Cục Cảnh sát giao thông hoặc Phòng Cảnh sát giao thông tổ chức in và trả trong thời hạn quy định kể từ ngày kết thúc kỳ sát hạch lái xe.",
+    "text": "Trường hợp người dân có nhu cầu cấp giấy phép lái xe bằng vật liệu PET, giấy phép lái xe được Cục Cảnh sát giao thông hoặc Phòng Cảnh sát giao thông tổ chức in và trả trong thời hạn 3,5 ngày làm việc, kể từ ngày kết thúc kỳ sát hạch lái xe.",
     "refs": [
      "108#D19.K1"
     ]
@@ -1653,7 +1653,7 @@
  "MO-126#1": {
   "claims": [
    {
-    "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng trong khoảng thời gian quy định thì phải sát hạch lý thuyết để cấp giấy phép lái xe.",
+    "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng từ đủ 30 ngày đến dưới 01 năm kể từ ngày hết hạn đến thời điểm nộp đủ hồ sơ hợp lệ thì phải sát hạch lý thuyết để cấp giấy phép lái xe.",
     "refs": [
      "108#D19.K2.a.P1",
      "108#D19.K2"
@@ -1664,7 +1664,7 @@
  "MO-126#2": {
   "claims": [
    {
-    "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng lâu hơn khoảng thời gian đó thì phải sát hạch lý thuyết, thực hành lái xe trong hình và trên đường để cấp giấy phép lái xe.",
+    "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng từ đủ 01 năm trở lên kể từ ngày hết hạn thì phải sát hạch lý thuyết, thực hành lái xe trong hình và trên đường để cấp giấy phép lái xe.",
     "refs": [
      "108#D19.K2.a.P2",
      "108#D19.K2"
@@ -1718,7 +1718,7 @@
  "MO-131#2": {
   "claims": [
    {
-    "text": "Phòng Cảnh sát giao thông chuyển dữ liệu đến Cục Cảnh sát giao thông để cấp giấy phép lái xe, tích hợp giấy phép lái xe trên ứng dụng định danh Quốc gia trong thời hạn quy định kể từ thời điểm nhận đủ hồ sơ hợp lệ; trường hợp người dân có nhu cầu, giấy phép lái xe được in và trả trong thời hạn quy định kể từ ngày nhận đủ hồ sơ hợp lệ.",
+    "text": "Phòng Cảnh sát giao thông chuyển dữ liệu đến Cục Cảnh sát giao thông để cấp giấy phép lái xe, tích hợp giấy phép lái xe trên ứng dụng định danh Quốc gia trong thời hạn 01 ngày kể từ thời điểm nhận đủ hồ sơ hợp lệ; trường hợp người dân có nhu cầu, giấy phép lái xe được in và trả trong thời hạn 2,5 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ.",
     "refs": [
      "108#D21.K3.c"
     ]
@@ -1770,7 +1770,7 @@
  "MO-136#1": {
   "claims": [
    {
-    "text": "Người Việt Nam trong thời gian cư trú, học tập, làm việc ở nước ngoài liên tục từ mức thời gian quy định trở lên được cơ quan có thẩm quyền nước ngoài cấp giấy phép lái xe quốc gia, còn thời hạn sử dụng, nếu có nhu cầu lái xe tại Việt Nam được xét đổi sang hạng giấy phép lái xe tương ứng của Việt Nam.",
+    "text": "Người Việt Nam trong thời gian cư trú, học tập, làm việc ở nước ngoài liên tục từ 03 tháng trở lên được cơ quan có thẩm quyền nước ngoài cấp giấy phép lái xe quốc gia, còn thời hạn sử dụng, nếu có nhu cầu lái xe tại Việt Nam được xét đổi sang hạng giấy phép lái xe tương ứng của Việt Nam.",
     "refs": [
      "108#D24.K1.b"
     ]
@@ -1780,7 +1780,7 @@
  "MO-138#1": {
   "claims": [
    {
-    "text": "Người nước ngoài cư trú, làm việc, học tập tại Việt Nam có giấy phép lái xe quốc gia còn thời hạn sử dụng và có thẻ tạm trú còn thời hạn từ mức quy định trở lên, nếu có nhu cầu lái xe ở Việt Nam được xét đổi sang hạng giấy phép lái xe tương ứng của Việt Nam.",
+    "text": "Người nước ngoài cư trú, làm việc, học tập tại Việt Nam có giấy phép lái xe quốc gia còn thời hạn sử dụng và có thẻ tạm trú còn thời hạn từ 90 ngày trở lên, nếu có nhu cầu lái xe ở Việt Nam được xét đổi sang hạng giấy phép lái xe tương ứng của Việt Nam.",
     "refs": [
      "108#D24.K1.a"
     ]
@@ -1820,7 +1820,7 @@
  "MO-142#1": {
   "claims": [
    {
-    "text": "Người có hành vi vi phạm không được cấp giấy phép lái xe trong thời hạn quy định kể từ ngày phát hiện hành vi vi phạm; sau thời hạn này, nếu có nhu cầu cấp lại giấy phép lái xe phải học và sát hạch lại như trường hợp cấp giấy phép lái xe lần đầu.",
+    "text": "Người có hành vi vi phạm không được cấp giấy phép lái xe trong thời hạn 05 năm, kể từ ngày phát hiện hành vi vi phạm; sau thời hạn 05 năm, nếu có nhu cầu cấp lại giấy phép lái xe phải học và sát hạch lại như trường hợp cấp giấy phép lái xe lần đầu.",
     "refs": [
      "108#D25.K2.b"
     ]
@@ -1872,7 +1872,7 @@
  "MO-148#1": {
   "claims": [
    {
-    "text": "IDP được cấp trong thời hạn tính bằng ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+    "text": "IDP được cấp trong thời hạn 2,5 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
     "refs": [
      "108#D29.K2.c"
     ]
@@ -1892,7 +1892,7 @@
  "MO-149#2": {
   "claims": [
    {
-    "text": "Trường hợp hồ sơ không hợp lệ thì cơ quan tiếp nhận hồ sơ thông báo trực tiếp hoặc bằng văn bản những nội dung cần bổ sung hoặc sửa đổi cho cá nhân trong thời hạn tính bằng ngày làm việc, kể từ ngày tiếp nhận đề nghị.",
+    "text": "Trường hợp hồ sơ không hợp lệ thì cơ quan tiếp nhận hồ sơ thông báo trực tiếp hoặc bằng văn bản những nội dung cần bổ sung hoặc sửa đổi cho cá nhân trong thời hạn 02 ngày làm việc, kể từ ngày tiếp nhận đề nghị.",
     "refs": [
      "108#D29.K1.b.P2"
     ]
@@ -1952,7 +1952,7 @@
  "MO-158#1": {
   "claims": [
    {
-    "text": "Thí sinh được bảo lưu kết quả nội dung sát hạch lý thuyết đã đạt trong một thời gian kể từ ngày đạt kết quả sát hạch.",
+    "text": "Thí sinh được bảo lưu kết quả nội dung sát hạch lý thuyết đã đạt trong thời gian 01 năm kể từ ngày đạt kết quả sát hạch.",
     "refs": [
      "108#D12.K1.c"
     ]
@@ -1972,7 +1972,7 @@
  "MO-159#2": {
   "claims": [
    {
-    "text": "Người dự sát hạch mang điện thoại di động vào phòng sát hạch lý thuyết bị phạt tiền.",
+    "text": "Người dự sát hạch mang điện thoại di động vào phòng sát hạch lý thuyết bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.",
     "refs": [
      "168#D39.K3.k"
     ]
@@ -2024,7 +2024,7 @@
  "MO-163#2": {
   "claims": [
    {
-    "text": "Bài sát hạch số một có điểm đạt quy định.",
+    "text": "Bài sát hạch số 1 có điểm đạt từ 80 điểm trở lên.",
     "refs": [
      "108#PL1.B.III.5.2"
     ]
@@ -2034,7 +2034,7 @@
  "MO-164#1": {
   "claims": [
    {
-    "text": "Chạm chân xuống đất trong quá trình sát hạch thì mỗi lần bị trừ điểm.",
+    "text": "Chạm chân xuống đất trong quá trình sát hạch thì mỗi lần bị trừ 05 điểm.",
     "refs": [
      "108#PL1.B.III.3.5"
     ]
@@ -2044,19 +2044,19 @@
  "MO-168#1": {
   "claims": [
    {
-    "text": "Bài thi lý thuyết có thời gian làm bài quy định.",
+    "text": "Bài thi lý thuyết có thời gian làm bài 60 phút.",
     "refs": [
      "108#PL1.A.II.2.3.P1"
     ]
    },
    {
-    "text": "Đề thi được thiết kế gồm các câu hỏi trắc nghiệm, mỗi câu hỏi được tính điểm, thí sinh chọn ra đáp án đúng nhất.",
+    "text": "Đề thi được thiết kế gồm 30 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, thí sinh chọn ra đáp án đúng nhất.",
     "refs": [
      "108#PL1.A.II.2.3.P2"
     ]
    },
    {
-    "text": "Bài thi lý thuyết có điểm đạt yêu cầu.",
+    "text": "Bài thi lý thuyết có điểm đạt yêu cầu từ 27/30 điểm trở lên.",
     "refs": [
      "108#PL1.A.II.3.1"
     ]
@@ -2076,7 +2076,7 @@
  "MO-171#1": {
   "claims": [
    {
-    "text": "Sát hạch lái xe trên đường hạng B có điểm đạt quy định.",
+    "text": "Sát hạch lái xe trên đường hạng B có điểm đạt từ 80 điểm trở lên.",
     "refs": [
      "108#PL3.B.I.4.6.P2"
     ]
@@ -2086,7 +2086,7 @@
  "MO-173#1": {
   "claims": [
    {
-    "text": "Sát hạch lý thuyết hạng DE có điểm đạt yêu cầu.",
+    "text": "Sát hạch lý thuyết hạng DE có điểm đạt yêu cầu từ 81/90 điểm trở lên.",
     "refs": [
      "108#PL4.A.III.1"
     ]
@@ -2096,13 +2096,13 @@
  "MO-174#1": {
   "claims": [
    {
-    "text": "Đề thi lý thuyết hạng CE được thiết kế gồm các câu hỏi, mỗi câu hỏi được tính điểm.",
+    "text": "Đề thi lý thuyết hạng CE được thiết kế gồm 90 câu hỏi, mỗi câu hỏi được tính 01 điểm.",
     "refs": [
      "108#PL5.A.II.3.2"
     ]
    },
    {
-    "text": "Bài thi lý thuyết hạng CE có thời gian làm bài quy định.",
+    "text": "Bài thi lý thuyết hạng CE có thời gian làm bài 60 phút.",
     "refs": [
      "108#PL5.A.II.3.1"
     ]
@@ -2112,7 +2112,7 @@
  "MO-174#2": {
   "claims": [
    {
-    "text": "Sát hạch lý thuyết hạng CE có điểm đạt yêu cầu.",
+    "text": "Sát hạch lý thuyết hạng CE có điểm đạt yêu cầu từ 81/90 điểm trở lên.",
     "refs": [
      "108#PL5.A.III.1"
     ]
@@ -2190,7 +2190,7 @@
  "MO-183#1": {
   "claims": [
    {
-    "text": "Thông tư này có hiệu lực thi hành từ ngày quy định, trừ một số trường hợp có ngày áp dụng riêng.",
+    "text": "Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ một số trường hợp có ngày áp dụng riêng.",
     "refs": [
      "108#D41.K1"
     ]
@@ -2200,7 +2200,7 @@
  "MO-184#1": {
   "claims": [
    {
-    "text": "Việc cấp thẻ sát hạch viên điện tử áp dụng từ ngày quy định.",
+    "text": "Việc cấp thẻ sát hạch viên điện tử áp dụng từ ngày 01 tháng 7 năm 2027.",
     "refs": [
      "108#D41.K4"
     ]
@@ -2216,7 +2216,7 @@
     ]
    },
    {
-    "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày quy định; nội dung bài sát hạch số hai áp dụng từ một ngày sau đó.",
+    "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày 01 tháng 3 năm 2027; nội dung bài sát hạch số 2 áp dụng từ ngày 01 tháng 01 năm 2028.",
     "refs": [
      "108#D41.K2"
     ]
@@ -2226,7 +2226,7 @@
  "MO-187#1": {
   "claims": [
    {
-    "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày quy định; nội dung bài sát hạch số hai áp dụng từ một ngày sau đó.",
+    "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày 01 tháng 3 năm 2027; nội dung bài sát hạch số 2 áp dụng từ ngày 01 tháng 01 năm 2028.",
     "refs": [
      "108#D41.K2"
     ]
@@ -2284,7 +2284,7 @@
  "MO-191#1": {
   "claims": [
    {
-    "text": "Thời gian lưu trữ dữ liệu về sát hạch, cấp, đổi, cấp lại, thu hồi giấy phép lái xe tại Cục Cảnh sát giao thông có mức tối thiểu.",
+    "text": "Thời gian lưu trữ dữ liệu về sát hạch, cấp, đổi, cấp lại, thu hồi giấy phép lái xe tại Cục Cảnh sát giao thông tối thiểu là 50 năm.",
     "refs": [
      "108#D33.K2"
     ]
@@ -2294,7 +2294,7 @@
  "MO-191#2": {
   "claims": [
    {
-    "text": "Thời gian lưu trữ dữ liệu về sát hạch lái xe tại trung tâm sát hạch lái xe có mức tối thiểu.",
+    "text": "Thời gian lưu trữ dữ liệu về sát hạch lái xe tại trung tâm sát hạch lái xe tối thiểu là 02 năm.",
     "refs": [
      "108#D33.K1"
     ]
@@ -2324,7 +2324,7 @@
  "MO-199#1": {
   "claims": [
    {
-    "text": "Người điều khiển xe chở theo người trên xe bị phạt tiền, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới tuổi quy định, người già yếu hoặc người khuyết tật, áp giải người có hành vi vi phạm pháp luật.",
+    "text": "Người điều khiển xe chở theo 02 người trên xe bị phạt tiền từ 400.000 đồng đến 600.000 đồng, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật, áp giải người có hành vi vi phạm pháp luật.",
     "refs": [
      "168#D7.K2.g"
     ]
@@ -2334,7 +2334,7 @@
  "MO-200#1": {
   "claims": [
    {
-    "text": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ được quy định cụ thể.",
+    "text": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ là 01 năm.",
     "refs": [
      "168#D4.K1"
     ]
@@ -2362,13 +2362,13 @@
  "MO-200#2": {
   "claims": [
    {
-    "text": "Người điều khiển xe chạy quá tốc độ quy định bị phạt tiền.",
+    "text": "Người điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h bị phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng.",
     "refs": [
      "168#D6.K5.đ"
     ]
    },
    {
-    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+    "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 02 điểm.",
     "refs": [
      "168#D6.K16.a"
     ]
@@ -2388,13 +2388,13 @@
  "MO-165#1": {
   "claims": [
    {
-    "text": "Bài sát hạch số một phải hoàn thành trong thời gian không quá mức quy định.",
+    "text": "Bài sát hạch số 1 phải hoàn thành trong thời gian không quá 03 phút.",
     "refs": [
      "108#PL1.B.III.2.4"
     ]
    },
    {
-    "text": "Thời gian thực hiện các bài sát hạch quá mức quy định thì cứ quá một khoảng thời gian bị trừ điểm.",
+    "text": "Thời gian thực hiện các bài sát hạch quá 03 phút thì cứ quá 15 giây bị trừ 05 điểm.",
     "refs": [
      "108#PL1.B.III.3.8"
     ]

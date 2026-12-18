@@ -2,7 +2,7 @@
  "MO-029#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "lost_word:trừ"
@@ -12,7 +12,7 @@
  "MO-030#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền.",
+   "text": "Người điều khiển xe ô tô không có giấy phép lái xe bị phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "lost_word:trừ"
@@ -22,7 +22,7 @@
  "MO-032#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe sử dụng còi không đúng quy chuẩn kỹ thuật cho từng loại xe bị phạt tiền.",
+   "text": "Người điều khiển xe sử dụng còi không đúng quy chuẩn kỹ thuật cho từng loại xe bị phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "ungrounded:khiển"
@@ -38,7 +38,7 @@
  "MO-044#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền.",
+   "text": "Người điều khiển xe mô tô hai bánh không có giấy phép lái xe bị phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "lost_word:trừ"
@@ -48,7 +48,7 @@
  "MO-046#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe chuyển hướng không có tín hiệu báo hướng rẽ hoặc không quan sát, không giảm tốc độ, không bảo đảm khoảng cách an toàn với xe phía sau bị phạt tiền, trừ trường hợp điều khiển xe đi theo hướng cong của đoạn đường.",
+   "text": "Người điều khiển xe chuyển hướng không có tín hiệu báo hướng rẽ hoặc không quan sát, không giảm tốc độ, không bảo đảm khoảng cách an toàn với xe phía sau bị phạt tiền từ 600.000 đồng đến 800.000 đồng, trừ trường hợp điều khiển xe đi theo hướng cong của đoạn đường.",
    "status": "quote_only",
    "reasons": [
     "lost_word:cấm",
@@ -59,7 +59,7 @@
  "MO-054#1": [
   {
    "claim": 1,
-   "text": "Người điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền.",
+   "text": "Người điều khiển xe chạy quá tốc độ quy định gây tai nạn giao thông bị phạt tiền từ 10.000.000 đồng đến 14.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "lost_word:không",
@@ -68,7 +68,7 @@
   },
   {
    "claim": 2,
-   "text": "Hành vi này còn bị trừ điểm giấy phép lái xe.",
+   "text": "Hành vi này còn bị trừ điểm giấy phép lái xe 10 điểm.",
    "status": "checked",
    "reasons": []
   }
@@ -76,7 +76,7 @@
  "MO-067#1": [
   {
    "claim": 1,
-   "text": "Cá nhân sử dụng các giấy tờ, tài liệu không đúng sự thật để được sát hạch cấp mới giấy phép lái xe mà chưa đến mức bị truy cứu trách nhiệm hình sự bị phạt tiền.",
+   "text": "Cá nhân sử dụng các giấy tờ, tài liệu không đúng sự thật để được sát hạch cấp mới giấy phép lái xe mà chưa đến mức bị truy cứu trách nhiệm hình sự bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "lost_word:chỉ"
@@ -92,7 +92,7 @@
  "MO-072#1": [
   {
    "claim": 1,
-   "text": "Trưởng đồn Công an có quyền phạt tiền đến mức quy định.",
+   "text": "Trưởng đồn Công an có quyền phạt tiền đến 22.500.000 đồng.",
    "status": "quote_only",
    "reasons": [
     "ungrounded:quyền"
@@ -100,25 +100,9 @@
   },
   {
    "claim": 2,
-   "text": "Trưởng đồn Công an có quyền tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức quy định.",
+   "text": "Trưởng đồn Công an có quyền tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá 45.000.000 đồng.",
    "status": "checked",
    "reasons": []
-  }
- ],
- "MO-074#2": [
-  {
-   "claim": 1,
-   "text": "Thẩm quyền xử phạt của các chức danh này là thẩm quyền áp dụng đối với một hành vi vi phạm hành chính của cá nhân.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 2,
-   "text": "Trong trường hợp phạt tiền, thẩm quyền xử phạt tổ chức gấp đôi thẩm quyền xử phạt cá nhân.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:đôi"
-   ]
   }
  ],
  "MO-075#1": [
@@ -137,22 +121,6 @@
    "reasons": []
   }
  ],
- "MO-087#1": [
-  {
-   "claim": 1,
-   "text": "Chủ xe vận tải nội bộ là cá nhân đưa xe không lắp thiết bị ghi nhận hình ảnh người lái xe hoặc có lắp nhưng không ghi, không lưu trữ được dữ liệu theo quy định của thiết bị ghi nhận hình ảnh người lái xe lắp trên xe ô tô bị phạt tiền.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 2,
-   "text": "Quy định xử phạt vi phạm hành chính liên quan đến thiết bị ghi nhận hình ảnh người lái xe đối với xe ô tô kinh doanh vận tải hành khách dưới số chỗ quy định, xe ô tô kinh doanh vận tải hàng hóa (trừ xe ô tô đầu kéo), xe vận tải nội bộ có hiệu lực thi hành từ ngày quy định.",
-   "status": "quote_only",
-   "reasons": [
-    "lost_word:không"
-   ]
-  }
- ],
  "MO-097#1": [
   {
    "claim": 1,
@@ -163,55 +131,13 @@
    ]
   }
  ],
- "MO-103#1": [
-  {
-   "claim": 1,
-   "text": "Người điều khiển xe chạy quá tốc độ quy định ở mức này bị phạt tiền.",
-   "status": "quote_only",
-   "reasons": [
-    "lost_word:dưới"
-   ]
-  }
- ],
- "MO-126#1": [
-  {
-   "claim": 1,
-   "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng trong khoảng thời gian quy định thì phải sát hạch lý thuyết để cấp giấy phép lái xe.",
-   "status": "quote_only",
-   "reasons": [
-    "lost_word:dưới",
-    "ungrounded:khoảng gian"
-   ]
-  }
- ],
- "MO-126#2": [
-  {
-   "claim": 1,
-   "text": "Người có giấy phép lái xe ô tô các hạng, bao gồm cả người có giấy phép lái xe quân sự do Bộ Quốc phòng cấp, giấy phép lái xe trong Công an nhân dân khi thôi không còn làm nhiệm vụ quốc phòng, an ninh, mà giấy phép lái xe quá thời hạn sử dụng lâu hơn khoảng thời gian đó thì phải sát hạch lý thuyết, thực hành lái xe trong hình và trên đường để cấp giấy phép lái xe.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:lâu khoảng gian"
-   ]
-  }
- ],
- "MO-148#1": [
-  {
-   "claim": 1,
-   "text": "IDP được cấp trong thời hạn tính bằng ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:tính bằng"
-   ]
-  }
- ],
  "MO-149#2": [
   {
    "claim": 1,
-   "text": "Trường hợp hồ sơ không hợp lệ thì cơ quan tiếp nhận hồ sơ thông báo trực tiếp hoặc bằng văn bản những nội dung cần bổ sung hoặc sửa đổi cho cá nhân trong thời hạn tính bằng ngày làm việc, kể từ ngày tiếp nhận đề nghị.",
+   "text": "Trường hợp hồ sơ không hợp lệ thì cơ quan tiếp nhận hồ sơ thông báo trực tiếp hoặc bằng văn bản những nội dung cần bổ sung hoặc sửa đổi cho cá nhân trong thời hạn 02 ngày làm việc, kể từ ngày tiếp nhận đề nghị.",
    "status": "quote_only",
    "reasons": [
-    "lost_word:sau",
-    "ungrounded:tính"
+    "lost_word:sau"
    ]
   }
  ],
@@ -228,7 +154,7 @@
  "MO-158#1": [
   {
    "claim": 1,
-   "text": "Thí sinh được bảo lưu kết quả nội dung sát hạch lý thuyết đã đạt trong một thời gian kể từ ngày đạt kết quả sát hạch.",
+   "text": "Thí sinh được bảo lưu kết quả nội dung sát hạch lý thuyết đã đạt trong thời gian 01 năm kể từ ngày đạt kết quả sát hạch.",
    "status": "quote_only",
    "reasons": [
     "lost_word:không",
@@ -289,22 +215,6 @@
    ]
   }
  ],
- "MO-165#1": [
-  {
-   "claim": 1,
-   "text": "Bài sát hạch số một phải hoàn thành trong thời gian không quá mức quy định.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 2,
-   "text": "Thời gian thực hiện các bài sát hạch quá mức quy định thì cứ quá một khoảng thời gian bị trừ điểm.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:khoảng"
-   ]
-  }
- ],
  "MO-170#1": [
   {
    "claim": 1,
@@ -318,7 +228,7 @@
  "MO-173#1": [
   {
    "claim": 1,
-   "text": "Sát hạch lý thuyết hạng DE có điểm đạt yêu cầu.",
+   "text": "Sát hạch lý thuyết hạng DE có điểm đạt yêu cầu từ 81/90 điểm trở lên.",
    "status": "quote_only",
    "reasons": [
     "ungrounded:sát hạch"
@@ -328,7 +238,7 @@
  "MO-174#2": [
   {
    "claim": 1,
-   "text": "Sát hạch lý thuyết hạng CE có điểm đạt yêu cầu.",
+   "text": "Sát hạch lý thuyết hạng CE có điểm đạt yêu cầu từ 81/90 điểm trở lên.",
    "status": "quote_only",
    "reasons": [
     "ungrounded:sát hạch lý thuyết hạng"
@@ -348,65 +258,11 @@
  "MO-183#1": [
   {
    "claim": 1,
-   "text": "Thông tư này có hiệu lực thi hành từ ngày quy định, trừ một số trường hợp có ngày áp dụng riêng.",
+   "text": "Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ một số trường hợp có ngày áp dụng riêng.",
    "status": "quote_only",
    "reasons": [
     "ungrounded:riêng"
    ]
-  }
- ],
- "MO-186#1": [
-  {
-   "claim": 1,
-   "text": "Sát hạch các hạng B, C1, C, D1, D2, D thực hiện theo phụ lục ban hành kèm theo Thông tư này.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 2,
-   "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày quy định; nội dung bài sát hạch số hai áp dụng từ một ngày sau đó.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:hai sau"
-   ]
-  }
- ],
- "MO-187#1": [
-  {
-   "claim": 1,
-   "text": "Nội dung sát hạch lý thuyết, sát hạch thực hành lái xe trong hình, sát hạch thực hành lái xe trên đường áp dụng từ ngày quy định; nội dung bài sát hạch số hai áp dụng từ một ngày sau đó.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:hai sau"
-   ]
-  }
- ],
- "MO-200#1": [
-  {
-   "claim": 1,
-   "text": "Thời hiệu xử phạt vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ được quy định cụ thể.",
-   "status": "quote_only",
-   "reasons": [
-    "ungrounded:cụ thể"
-   ]
-  },
-  {
-   "claim": 2,
-   "text": "Thời hạn sử dụng kết quả thu thập được bằng phương tiện, thiết bị kỹ thuật nghiệp vụ để xác định cá nhân vi phạm được tính từ thời điểm phương tiện, thiết bị kỹ thuật nghiệp vụ ghi nhận được kết quả cho đến hết ngày cuối cùng của thời hiệu xử phạt vi phạm hành chính.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 3,
-   "text": "Đối với các hành vi vi phạm được phát hiện thông qua phương tiện, thiết bị kỹ thuật nghiệp vụ, thời điểm chấm dứt hành vi vi phạm được tính từ thời điểm phương tiện, thiết bị kỹ thuật nghiệp vụ ghi nhận hành vi vi phạm.",
-   "status": "checked",
-   "reasons": []
-  },
-  {
-   "claim": 4,
-   "text": "Quá thời hạn nêu trên mà người có thẩm quyền không ra quyết định xử phạt theo quy định thì kết quả thu thập được không còn giá trị sử dụng.",
-   "status": "checked",
-   "reasons": []
   }
  ],
  "MO-201#1": [
