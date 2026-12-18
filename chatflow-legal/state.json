@@ -5,7 +5,7 @@
   "app_id": "bb51aced-f454-4dda-8a1a-fcc9bb5a5ea2",
   "app_name": "Trợ lý pháp luật giao thông (thử)",
   "with_judge": false,
-  "prompt_hash": "2311e38961ec9165559250ab369a88306c97263bde4e5762bad66d621858ebc8",
+  "prompt_hash": "510d1572a9e3bb5437f30c3318e96fc4f7c83ac5fb51f4673f00c2ba49b3938d",
   "key_file": "../pilot-stack/.state/legal-app-key.json",
   "base": "http://localhost:8000"
 }
